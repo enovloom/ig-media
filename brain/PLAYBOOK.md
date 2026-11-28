@@ -25,6 +25,7 @@ Codex がこの手順どおりに動きます。2026-11-27、本人が担当をC
 3. `queue/state.json` と各 `auto/queue/*/render.json` を見て、前日に作った投稿が動画になり、投稿されたかを確かめる。失敗していたら原因を直す（台本の修正など）。
    - `auto/queue/` にあったはずの予約が消えていたり、`auto/hold.json` が元に戻っていたりしたら、PC の同期が `auto/` まで触り始めた可能性がある。日報の「要対応」に書く
 4. 健康チェック。当てはまるものがあれば、日報の**いちばん上**に「要対応」として書く:
+   - `python3 brain/tools/publication_check.py --repo .` で遅延・連続投稿・未公開の期限超過を確認。警告は非公開notesに残し、予約時刻と実公開時刻を区別する。これは監視用で、予約や公開処理を変更しない
    - `/tmp/ins/token.json` の `data_access_expires_at` まで 21 日を切った → Instagram のトークンの作り直しが必要（手順は `brain/README.md` の「トークンの作り直し」）
    - `token.json` の `is_valid` が false、または `meta.json` の `errors` が全体の半分以上 → トークンか権限の問題
    - `state.json` に `failed` / `missed` がある、`render.json` に `error` がある → 投稿か動画づくりの失敗（直せるものは直す）

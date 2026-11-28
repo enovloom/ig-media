@@ -1,9 +1,9 @@
 {
-  "checkedOn": "2026-11-27",
+  "checkedOn": "2026-11-29",
   "profile": {
     "username": "enovloom",
     "verifiedWebsite": "https://note.com/en_lab7504/n/nb6ddf5b13172",
-    "verifiedAt": "2026-11-26T20:32:13Z"
+    "verifiedAt": "2026-11-28T20:27:51Z"
   },
   "offers": {
     "note_delegation": {
@@ -23,10 +23,11 @@
       "consultationPriceJPY": 0,
       "pilotPriceJPY": 49800,
       "pilotTerm": "1店舗・30日・自動更新なし。適合確認と条件提示後に申し込む別の有料支援",
-      "availability": "相談受付。実サービスの開始・決済案内は最新の販売準備と受入枠を確認してから",
+      "availability": "相談受付。正式申込みは対象店舗・提供環境・支援日程・受入枠を確認して個別に案内する",
       "cta": "自店で使う相談はプロフィールのDMへ。直接の相談ページも案内できる",
-      "measurement": "相談→本人のデモ体験→条件提示→本番決済→利用開始を別々に確認"
+      "measurement": "相談→本人のデモ体験→条件提示→本番決済→利用開始を別々に確認",
+      "termsUrl": "https://kai-loop-gv3sltxs6zx24.azurewebsites.net/company",
+      "concurrentStoreLimit": 1
     }
   }
 }
-

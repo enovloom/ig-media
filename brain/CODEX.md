@@ -13,10 +13,13 @@ umask 077
 bash brain/tools/decrypt.sh /path/to/notes/brain/keys/insights.pem /tmp/ig-insights
 python3 brain/tools/snapshot.py --data /tmp/ig-insights --repo . --json /tmp/ig-posts.json
 python3 brain/tools/queue_check.py --repo .
+python3 brain/tools/publication_check.py --repo .
 python3 brain/tools/outreach.py --store /path/to/notes/brain/sales status
 ```
 
 売上の入力元をまだ読めなければ「購入未確認」。記録された入金 0 件と、全体の売上 0 円は違う。
+
+`publication_check.py` は実際の公開時刻から直近48時間の遅延・連続投稿と、未公開の期限超過を読み取る。既定の警告目安は60分超の遅延と10分未満の投稿間隔。配信を止めたり予約を変えたりする機能ではない。結果は非公開notesへ保存し、時刻が重なった投稿を独立した時刻比較の根拠にしない。Actionsの起動記録・ログも照合し、警告だけからInstagramやGitHub内部の原因を断定しない。
 
 ## 元の X 施策から何を移すか
 
