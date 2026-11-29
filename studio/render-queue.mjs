@@ -24,7 +24,11 @@ for (const { queue, media } of roots) for (const id of fs.readdirSync(queue).sor
   const dir = path.join(queue, id), scenes = path.join(dir, 'scenes.json');
   if (!fs.existsSync(scenes)) continue;
   if (['published', 'publishing'].includes(state[id]?.status)) continue;
-  const hash = crypto.createHash('sha256').update(read(scenes) + engine).digest('hex').slice(0, 16);
+  const source = read(scenes);
+  let prepared = false;
+  try { prepared = JSON.parse(source).visualFormat === 'prepared_v1'; } catch { /* renderer reports invalid JSON */ }
+  const selectedEngine = prepared ? read(path.join(studio, 'render-prepared.mjs')) : engine;
+  const hash = crypto.createHash('sha256').update(source + selectedEngine).digest('hex').slice(0, 16);
   const recordFile = path.join(dir, 'render.json');
   const record = fs.existsSync(recordFile) ? JSON.parse(read(recordFile)) : {};
   const video = path.join(media, id, 'video.mp4');
@@ -32,7 +36,7 @@ for (const { queue, media } of roots) for (const id of fs.readdirSync(queue).sor
 
   console.log(`rendering ${id}`);
   try {
-    const out = execFileSync('node', [path.join(studio, 'render.mjs'), scenes, video], { encoding: 'utf8', stdio: ['ignore', 'pipe', 'pipe'] });
+    const out = execFileSync('node', [path.join(studio, prepared ? 'render-prepared.mjs' : 'render.mjs'), scenes, video], { encoding: 'utf8', stdio: ['ignore', 'pipe', 'pipe'] });
     const info = JSON.parse(out.trim().split('\n').pop());
     const postFile = path.join(dir, 'post.json');
     const post = JSON.parse(read(postFile));

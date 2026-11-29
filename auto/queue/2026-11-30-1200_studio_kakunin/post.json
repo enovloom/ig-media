@@ -8,17 +8,18 @@
     "video.mp4"
   ],
   "captionFile": "caption.txt",
-  "thumbOffsetMs": 1550,
+  "thumbOffsetMs": 0,
   "brain": {
     "planner": "codex",
     "theme": "確認の頼み方",
     "hookType": "具体策の先出し",
     "length": "short",
-    "experiment": "E016",
-    "variant": "value_first_practice",
+    "experiment": "focus_layout_pilot_20261129",
+    "variant": "single_message",
     "cta": "save",
-    "contentRevision": "2026-11-29-value-first-v1",
+    "contentRevision": "2026-11-29-focus-v1",
     "qualityBaseline": "2026-11-27-all-future-v1",
-    "hypothesis": "本人指定の品質基準を空き枠の新作にも適用。具体策を冒頭から示し、会話例と一つの実践行動をそろえる。E016の継続であり新しい単一要因AB実験ではない"
+    "hypothesis": "一画面一論点・大きな文字・具体例1つで読む負担を減らす試作。旧E016から分離し、複数変更を一要因ABテストと扱わない。",
+    "visualFormat": "prepared_v1"
   }
 }
