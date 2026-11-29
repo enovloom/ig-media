@@ -56,6 +56,7 @@ Codex がこの手順どおりに動きます。2026-11-27、本人が担当をC
 `settings.json` の `paused` が `true` なら、この章は飛ばす。
 
 1. 予約を作る日と枠を決める:
+   - 日付をまたいで遅延公開された分も、実公開日（日本時間）の上限に含める。`queue_check.py` の `projectedDays` は実公開と残り予約の合計。超えるなら未公開のCodex予約だけを次の空き枠へ移し、同じIDを維持して重複を防ぐ。古い処理中で実公開不明のものは `uncertainPublishing` として別に照合し、再送しない
    - 今日から `planDaysAhead` 日先まで、`slots` の時刻のうち、まだ予約が無い枠
    - 1 日の本数は `postsPerDay` まで（`queue/` の PC 由来の予約も数に含める。`auto/hold.json` に入っているもの、`approved` も `autoApprove` も `false` のものは数えない）
    - `touchManualPosts` が `true` のときに限り、上限を超える PC 由来の予約（投稿前のもの）を `auto/hold.json` に足して止めてよい

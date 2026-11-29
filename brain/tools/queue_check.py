@@ -17,7 +17,8 @@ def check(repo, now):
     offers = read(repo / "brain/commerce.json", {}).get("offers", {})
     state = read(repo / "queue/state.json", {})
     held = set(read(repo / "auto/hold.json", {"hold": []})["hold"])
-    errors, active, scheduled, seen = [], [], [], set()
+    errors, active, scheduled = [], [], []
+    catalog, pending, uncertain_publishing = {}, [], []
     jst = ZoneInfo("Asia/Tokyo")
     today = now.astimezone(jst).date()
     for root in ("queue", "auto/queue"):
@@ -28,7 +29,17 @@ def check(repo, now):
                 at = datetime.fromisoformat(post["publishAt"])
                 if at.tzinfo is None:
                     raise ValueError("publishAt requires timezone")
+                item = {"id": ident, "at": at, "sales": bool(post.get("brain", {}).get("offerId"))}
+                if ident in catalog:
+                    errors.append(f"duplicate ID across queue roots: {ident}")
+                    continue
+                catalog[ident] = item
                 status = state.get(ident, {}).get("status")
+                if ident not in held and status not in ("published", "failed") and (post.get("approved") or post.get("autoApprove")):
+                    if status == "publishing" and at.astimezone(jst).date() < today:
+                        uncertain_publishing.append(ident)
+                    else:
+                        pending.append(item)
                 if ident in held or at.astimezone(jst).date() < today or status == "failed":
                     continue
                 if not (post.get("approved") or post.get("autoApprove")):
@@ -36,9 +47,6 @@ def check(repo, now):
                 scheduled.append({"id": ident, "at": at, "sales": bool(post.get("brain", {}).get("offerId"))})
                 if at <= now or status in ("published", "publishing"):
                     continue
-                if ident in seen:
-                    errors.append(f"duplicate ID across queue roots: {ident}")
-                seen.add(ident)
                 caption = (path.parent / post["captionFile"]).read_text(encoding="utf-8")
                 if len(caption) > 2200:
                     errors.append(f"caption exceeds 2200 chars: {ident}")
@@ -66,7 +74,48 @@ def check(repo, now):
     for day, count in sales.items():
         if count > 1:
             errors.append(f"sales CTA cap exceeded: {day}: {count}")
-    return {"ok": not errors, "futurePosts": len(active), "days": dict(days), "errors": errors}
+
+    # Delayed publications consume the actual local day's capacity, even if
+    # their original slot was yesterday or their source folder is now absent.
+    published_days, projected_days, projected_sales = Counter(), Counter(), Counter()
+    sales_unknown = []
+    for ident, event in state.items():
+        if event.get("status") != "published":
+            continue
+        try:
+            posted_at = datetime.fromisoformat(event["postedAt"])
+            if posted_at.tzinfo is None or posted_at > now:
+                raise ValueError("postedAt must be timezone-aware and not in the future")
+            day = posted_at.astimezone(jst).date()
+            if day < today:
+                continue
+            key = day.isoformat()
+            published_days[key] += 1
+            projected_days[key] += 1
+            if ident not in catalog:
+                sales_unknown.append(ident)
+            elif catalog[ident]["sales"]:
+                projected_sales[key] += 1
+        except (KeyError, ValueError, TypeError) as exc:
+            errors.append(f"invalid publication time {ident}: {exc}")
+    for item in pending:
+        # Unpublished overdue items can publish on the next run, not yesterday.
+        key = max(today, item["at"].astimezone(jst).date()).isoformat()
+        projected_days[key] += 1
+        if item["sales"]:
+            projected_sales[key] += 1
+    for day, count in projected_days.items():
+        if count > settings["postsPerDay"]:
+            errors.append(f"actual-day daily cap exceeded: {day}: {count}")
+    for day, count in projected_sales.items():
+        if count > 1:
+            errors.append(f"actual-day sales CTA cap exceeded: {day}: {count}")
+    if sales_unknown:
+        errors.append("cannot verify sales CTA cap for published IDs: " + ", ".join(sorted(sales_unknown)))
+    return {"ok": not errors, "futurePosts": len(active), "days": dict(days),
+            "publishedDays": dict(published_days), "projectedDays": dict(projected_days),
+            "projectedSalesDays": dict(projected_sales),
+            "uncertainPublishing": sorted(uncertain_publishing), "errors": errors}
 
 
 def main():
