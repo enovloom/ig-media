@@ -1,0 +1,24 @@
+{
+  "type": "reel",
+  "template": "studio_chat",
+  "publishAt": "2026-12-02T18:00:00+09:00",
+  "approved": false,
+  "autoApprove": true,
+  "media": [
+    "video.mp4"
+  ],
+  "captionFile": "caption.txt",
+  "thumbOffsetMs": 0,
+  "brain": {
+    "planner": "codex",
+    "theme": "経験者の迎え方",
+    "hookType": "具体策の先出し",
+    "length": "short",
+    "experiment": "focus_layout_pilot_20261129",
+    "variant": "single_message",
+    "cta": "save",
+    "contentRevision": "2026-12-02-focus-continuation-v1",
+    "qualityBaseline": "2026-11-27-all-future-v1",
+    "hypothesis": "一画面一論点・具体例1つ・18秒・保存CTAの同じ構成で別題材を観測する継続。初回1本を成功と扱わず、実公開から24/72時間以上と母数を確認する。単一要因ABテストではない"
+  }
+}
