@@ -5,7 +5,13 @@
     "2026-11-03-2100_chat_2shukan",
     "2026-11-04-0730_chat_okyakuyaku",
     "2026-11-04-1200_chat_shitsumon",
-    "2026-11-04-2100_chat_mane"
+    "2026-11-04-2100_chat_mane",
+    "2026-12-12-2100_studio_kikai",
+    "2026-12-14-2100_studio_rensen",
+    "2026-12-13-2100_studio_zangyou",
+    "2026-12-14-1200_studio_jijitsu",
+    "2026-12-12-1200_studio_junban",
+    "2026-12-13-1200_studio_yoyaku"
   ],
   "notes": "ここに書いた予約（queue/ のフォルダ名）は投稿しない。2026-11-02: 同じネタを新しい動画（auto/queue/*_studio_*）で作り直したため保留。queue/ は PC から同期されるので、保留はこのファイルで管理する"
 }

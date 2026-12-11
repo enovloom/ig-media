@@ -1,10 +1,8 @@
 {
   "paused": false,
-  "postsPerDay": 4,
+  "postsPerDay": 2,
   "slots": [
-    "12:00",
     "18:00",
-    "21:00",
     "22:00"
   ],
   "planDaysAhead": 3,
@@ -17,10 +15,11 @@
     "planDaysAhead": "何日先まで予約を作るか",
     "minHoursBeforePublish": "通常2時間以上の制作余裕を確保し、本番生成・配信先確認まで完了してから予約済みとする。間に合わない枠を遡って作らない。",
     "touchManualPosts": "true にすると、上限を超える手作りの予約（まだ投稿前のもの）を未承認に戻してよい",
-    "bufferDays": "直近の未来12枠を動画生成・承認済みで維持。inventory_check.pyで両queueと状態・実動画を照合する。",
-    "priority": "Instagram内での視聴・保存・共有・フォローを優先。note販売は必須にしない。"
+    "bufferDays": "未来6枠（1日2本×3日分）の完成在庫。Storiesは別に1日1枚。",
+    "priority": "最優先SCENEPALETTE.md。モニター希望→シート→プロフィール→shares→saved→views。"
   },
   "planner": "codex",
   "bufferDays": 3,
-  "priority": "instagram_growth"
+  "priority": "scenepalette_monitor",
+  "visualTheme": "lantern"
 }

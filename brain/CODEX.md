@@ -1,3 +1,5 @@
+最優先：SCENEPALETTE.md。現在は1日2本・在庫6本、lantern。旧note/KAILOOP案内は投稿に使わない。
+
 # GitHub 自動投稿を使う Codex の販売運用
 
 > 2026-12-12復旧指示（最優先）: Instagram自体の成長をnote販促より優先する。毎日12/18/21/22時JSTの4本、未来12枠（3日分）の完成動画在庫を維持。成績待ちを理由に在庫補充を止めない。具体手順は `brain/RECOVERY.md`（brain内からは `RECOVERY.md`）を読む。
