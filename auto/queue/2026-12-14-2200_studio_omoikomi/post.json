@@ -1,0 +1,24 @@
+{
+  "type": "reel",
+  "template": "studio_chat",
+  "publishAt": "2026-12-14T22:00:00+09:00",
+  "approved": false,
+  "autoApprove": true,
+  "media": [
+    "video.mp4"
+  ],
+  "captionFile": "caption.txt",
+  "thumbOffsetMs": 0,
+  "brain": {
+    "planner": "codex",
+    "theme": "ミスの初動",
+    "hookType": "具体的な一言を先出し",
+    "length": "short",
+    "experiment": "E017_quote_first_20261212",
+    "variant": "quote_first",
+    "cta": "save",
+    "contentRevision": "2026-12-12-growth-recovery-v1",
+    "qualityBaseline": "2026-11-27-all-future-v1",
+    "hypothesis": "18秒5画面を維持し、冒頭から使える一言を表示すると離脱を減らせるか。題材・公開条件の差を残し、24/72時間以上で評価する。因果は未確定。"
+  }
+}

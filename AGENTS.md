@@ -1,5 +1,7 @@
 # Codex による @enovloom の運用
 
+> 2026-12-12復旧指示（最優先）: Instagram自体の成長をnote販促より優先する。毎日12/18/21/22時JSTの4本、未来12枠（3日分）の完成動画在庫を維持。成績待ちを理由に在庫補充を止めない。具体手順は `brain/RECOVERY.md`（brain内からは `RECOVERY.md`）を読む。
+
 利用者は既存の GitHub 自動投稿を使い、Claude Code の運用を Codex に引き継ぎ、note の購入・KAILOOP の有料導入につなげたいと依頼している。2026-11-27に「Claudeではなくこっちで」と担当をCodexに一本化する意向を確認。運用室アプリは使わない。
 
 1. `brain/PLAYBOOK.md`、`brain/CODEX.md`、`brain/GROWTH.md`、`brain/brand.md`、`brain/commerce.json`、`brain/settings.json` を読む。制作時は `brain/format.md` も読む。本人の最新指示は、投稿の実改善を継続し、第一段階で収益化、第二段階で売上を拡大すること。金額目標・実績は非公開notesの `brain/sales/growth-plan.md` と `growth-state.json` を参照する。

@@ -7,16 +7,20 @@
     "21:00",
     "22:00"
   ],
-  "planDaysAhead": 1,
-  "minHoursBeforePublish": 6,
+  "planDaysAhead": 3,
+  "minHoursBeforePublish": 2,
   "touchManualPosts": false,
   "notes": {
     "paused": "true にすると、分析とレポートだけして新しい投稿は作らない",
     "postsPerDay": "1日に予約する本数の上限（手で作った予約も数に含める）",
     "slots": "投稿する時刻（日本時間）",
     "planDaysAhead": "何日先まで予約を作るか",
-    "minHoursBeforePublish": "動画づくりとページ公開の時間を見て、これより近い時刻には予約しない",
-    "touchManualPosts": "true にすると、上限を超える手作りの予約（まだ投稿前のもの）を未承認に戻してよい"
+    "minHoursBeforePublish": "通常2時間以上の制作余裕を確保し、本番生成・配信先確認まで完了してから予約済みとする。間に合わない枠を遡って作らない。",
+    "touchManualPosts": "true にすると、上限を超える手作りの予約（まだ投稿前のもの）を未承認に戻してよい",
+    "bufferDays": "直近の未来12枠を動画生成・承認済みで維持。inventory_check.pyで両queueと状態・実動画を照合する。",
+    "priority": "Instagram内での視聴・保存・共有・フォローを優先。note販売は必須にしない。"
   },
-  "planner": "codex"
+  "planner": "codex",
+  "bufferDays": 3,
+  "priority": "instagram_growth"
 }
