@@ -33,3 +33,5 @@ SCENEPALETTE.mdの条件で、18時はカルーセル、22時は声かけ→場�
 `scenepalette_v1`は `node studio/check.mjs <scenes.json>` の後、`node studio/render-scenepalette.mjs <scenes.json> /tmp/<id>/video.mp4` でプレビュー。既存renderが本番生成・承認する。Storiesも同じrender/autopostで生成・公開し、`auto/stories/state.json`で結果を確認する。フィードとStoriesは状態・在庫を分ける。各画像のaltTextはcarouselのpost.jsonへ入れる。
 
 分析は復号後のsnapshotに `python3 brain/tools/scenepalette_review.py --snapshot /tmp/rows.json --repo . --out <private-notes>/brain/scenepalette/<日付>-metrics.json` を実行。24/72時間ちょうどでない数字は取得時の経過時間を併記する。ボス報告のDM原票を上書きせず別に残す。
+
+2026-12-12の実API確認では、リールのprofile_visits/followsは「このmedia product typeでは未対応」と返った。0に置換しない。insightsは各回でこの可否を確認し、同じ未対応エラーを全履歴へ繰り返さずnullとして保持する。カルーセルは別に取得を続ける。

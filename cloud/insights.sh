@@ -59,6 +59,7 @@ feed_metrics="views reach saved shares likes comments total_interactions follows
 pick='def val: .values[0].value // .total_value.value; reduce (.data // [])[] as $d ({}; . + {($d.name): ($d | val)})'
 echo '{}' > "$out/media_insights.json"
 echo '{}' > "$out/comments.json"
+declare -A unsupported_reel_metric=()
 for row in $(jq -r '.data[]? | "\(.id)|\(.media_product_type)"' "$out/media.json"); do
   id=${row%%|*}; kind=${row#*|}
   metrics=$feed_metrics; [ "$kind" = "REELS" ] && metrics=$reel_metrics
@@ -76,7 +77,16 @@ for row in $(jq -r '.data[]? | "\(.id)|\(.media_product_type)"' "$out/media.json
   # never let one unsupported metric discard the available reach/share/watch metrics.
   if [ "$kind" = "REELS" ]; then
     for m in profile_visits follows; do
-      r=$(get "$id/insights" --data-urlencode "metric=$m")
+      if [ -n "${unsupported_reel_metric[$m]:-}" ]; then
+        r=${unsupported_reel_metric[$m]}
+      else
+        r=$(get "$id/insights" --data-urlencode "metric=$m")
+        # A product-type rejection applies to REELS, not to an individual post.
+        # Probe again next run, but do not repeat that same error for every historical reel.
+        if jq -e '.error.code == 100 and ((.error.message // "") | contains("does not support")) and ((.error.message // "") | contains("for this media product type"))' >/dev/null <<<"$r"; then
+          unsupported_reel_metric[$m]=$r
+        fi
+      fi
       one=$(jq --arg m "$m" --argjson r "$r" '. + {($m): ($r.data[0].values[0].value // $r.data[0].total_value.value // {error: ($r.error.message // "no value")})}' <<<"$one")
     done
   fi
