@@ -1,0 +1,29 @@
+{
+  "hash": "b6da3a6a820feaaf",
+  "files": {
+    "cover.jpg": "3d5b700a64f513c778c12a6a7b457eae2623785bcab487c8e6d632b4d16fea01",
+    "cover-b.jpg": "b6ef0abf26fc19973119fb7869c51550a6005ac67496f1550f886bdb0ab79270",
+    "story.jpg": "5aa444c0283ebd102199db053716d4f225594e92af1b2dcf0eb5df79e8025450"
+  },
+  "geometry": [
+    {
+      "name": "cover.jpg",
+      "width": 1080,
+      "height": 1350,
+      "safe": true
+    },
+    {
+      "name": "cover-b.jpg",
+      "width": 1080,
+      "height": 1350,
+      "safe": true
+    },
+    {
+      "name": "story.jpg",
+      "width": 1080,
+      "height": 1920,
+      "safe": true
+    }
+  ],
+  "renderedAt": "2026-12-12T22:21:40.255Z"
+}
