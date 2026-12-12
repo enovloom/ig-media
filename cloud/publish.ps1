@@ -20,6 +20,22 @@ $storyStateFile = Join-Path $repo 'auto/stories/state.json'
 $storyState = if (Test-Path $storyStateFile) { Get-Content $storyStateFile -Raw | ConvertFrom-Json -AsHashtable } else { @{} }
 $now = [DateTimeOffset]::UtcNow
 $late = [TimeSpan]::FromHours([double]$cfg.lateLimitHours)
+$settingsFile = Join-Path $repo 'brain/settings.json'
+$policy = if (Test-Path $settingsFile) { Get-Content $settingsFile -Raw | ConvertFrom-Json } else { $null }
+$dailyCap = if ($policy.postsPerDay) { [int]$policy.postsPerDay } else { 4 }
+$jst = [TimeSpan]::FromHours(9)
+$today = $now.ToOffset($jst).ToString('yyyy-MM-dd')
+function Published-Today($events) {
+  $count = 0
+  foreach ($event in $events.Values) {
+    if ($event.status -eq 'published') {
+      if (-not $event.postedAt) { throw 'Published entry missing postedAt; daily limit cannot be verified' }
+      $posted = [DateTimeOffset]$event.postedAt
+      if ($posted.ToOffset($jst).ToString('yyyy-MM-dd') -eq $today) { $count++ }
+    }
+  }
+  return $count
+}
 
 function Save-State {
   $feedState | ConvertTo-Json -Depth 8 | Set-Content $stateFile -Encoding utf8
@@ -81,12 +97,22 @@ foreach ($item in ($items | Sort-Object { $_.Dir.Name })) {
   # pwsh 7 turns ISO strings into DateTime while parsing JSON, so accept either form
   $at = if ($p.publishAt -is [datetime]) { [DateTimeOffset]$p.publishAt } else { [DateTimeOffset]::Parse([string]$p.publishAt) }
   $slot = $at.ToUniversalTime().ToString('yyyy-MM-ddTHH:mm:ssZ')
+  $today = [DateTimeOffset]::UtcNow.ToOffset($jst).ToString('yyyy-MM-dd')
   $e = $state[$id]
   if ($e -and $e.status -in @('published', 'publishing', 'missed', 'failed')) {
     if (-not ($e.status -eq 'missed' -and $e.scheduledFor -ne $slot)) { continue }
   }
   if ($dry) { Log ("{0}: {1} at {2:yyyy-MM-dd HH:mm} JST from {3}" -f $id, $(if ($at -gt $now) { 'scheduled' } else { 'due now' }), $at.ToOffset([TimeSpan]::FromHours(9)), $item.Media); continue }
   if ($at -gt $now) { continue }
+  # Do not turn a missed evening into an off-slot post on the following morning.
+  # Keep the ID and state intact so the planner can move it to an available slot.
+  if ($at.ToOffset($jst).ToString('yyyy-MM-dd') -ne $today) {
+    Log "$($id): deferred (earlier JST day; reschedule required)"; $failed = $true; continue
+  }
+  $limit = if ($item.Media -eq 'auto/stories/media') { 1 } else { $dailyCap }
+  if ((Published-Today $state) -ge $limit) {
+    Log "$($id): deferred (actual-day limit $limit reached)"; $failed = $true; continue
+  }
   if (-not $e) { $e = @{ attempts = 0 }; $state[$id] = $e }
   if ($now - $at -gt $late) { $e.status = 'missed'; $e.scheduledFor = $slot; Save-State; Log "$($id): missed (more than $($cfg.lateLimitHours)h late)"; $failed = $true; continue }
 
@@ -122,6 +148,11 @@ foreach ($item in ($items | Sort-Object { $_.Dir.Name })) {
     } else {
       $container = (IG POST "$ig/media" @{ image_url = $urls[0]; caption = $caption }).id
       Wait-Ready $container 300
+    }
+    # Container processing may cross midnight; recheck immediately before publication.
+    $today = [DateTimeOffset]::UtcNow.ToOffset($jst).ToString('yyyy-MM-dd')
+    if ($at.ToOffset($jst).ToString('yyyy-MM-dd') -ne $today -or (Published-Today $state) -ge $limit) {
+      throw 'Publication deferred: JST day or daily capacity changed while processing'
     }
     # mark before publishing so a crash can never cause a double post
     $e.status = 'publishing'; $e.containerId = $container; Save-State

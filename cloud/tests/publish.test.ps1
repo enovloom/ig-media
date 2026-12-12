@@ -1,9 +1,10 @@
 # Network-free end-to-end publisher test. Every HTTP operation is mocked.
 $ErrorActionPreference = 'Stop'
 $temp = Join-Path ([IO.Path]::GetTempPath()) ([guid]::NewGuid().ToString())
-New-Item -ItemType Directory -Force "$temp/cloud", "$temp/queue", "$temp/auto/queue", "$temp/auto/stories/queue" | Out-Null
+New-Item -ItemType Directory -Force "$temp/cloud", "$temp/queue", "$temp/auto/queue", "$temp/auto/stories/queue", "$temp/brain" | Out-Null
 Copy-Item "$PSScriptRoot/../publish.ps1" "$temp/cloud/publish.ps1"
 @{apiVersion='v26.0';igUserId='test-user';pagesBaseUrl='https://example.invalid';lateLimitHours=12} | ConvertTo-Json | Set-Content "$temp/cloud/config.json"
+@{postsPerDay=2} | ConvertTo-Json | Set-Content "$temp/brain/settings.json"
 $when=[DateTimeOffset]::UtcNow.AddMinutes(-1).ToString('o')
 function Add-Post($root,$id,$post) {
  New-Item -ItemType Directory -Force "$root/$id" | Out-Null
@@ -48,6 +49,21 @@ try {
  $stories=@($global:Requests|Where-Object {$_.body.media_type -eq 'STORIES'})
  if ($stories.Count -ne 1 -or $stories[0].body.ContainsKey('alt_text')) {throw 'Wrong story payload'}
  Write-Host 'PASS: carousel alt_text, reel cover, story payload/state, held/publishing protection'
+ $sent=$global:Requests.Count
+ $beforeFeed=Get-Content "$temp/queue/state.json" -Raw
+ $beforeStory=Get-Content "$temp/auto/stories/state.json" -Raw
+ Add-Post "$temp/auto/queue" 'test-third' @{type='reel';media=@('video.mp4')}
+ Add-Post "$temp/auto/queue" 'test-overdue' @{type='reel';media=@('video.mp4')}
+ $overdue=Get-Content "$temp/auto/queue/test-overdue/post.json" -Raw|ConvertFrom-Json -AsHashtable
+ $overdue.publishAt=[DateTimeOffset]::UtcNow.AddDays(-1).ToString('o')
+ $overdue|ConvertTo-Json -Depth 8|Set-Content "$temp/auto/queue/test-overdue/post.json"
+ Add-Post "$temp/auto/stories/queue" 'test-story-second' @{type='story';media=@('story.jpg')}
+ & "$temp/cloud/publish.ps1"
+ if ($LASTEXITCODE -ne 1) {throw 'Blocked due posts must make the run observable as failed'}
+ if ($global:Requests.Count -ne $sent) {throw 'Daily cap or previous-day guard sent extra content'}
+ if ((Get-Content "$temp/queue/state.json" -Raw) -ne $beforeFeed -or (Get-Content "$temp/auto/stories/state.json" -Raw) -ne $beforeStory) {throw 'Deferred posts changed state'}
+ $global:LASTEXITCODE=0
+ Write-Host 'PASS: two-feed/one-story daily caps and previous-day deferral without API calls or state edits'
 } finally {
  $env:IG_PAGE_TOKEN=$oldToken;$env:AUTOPOST_DRY_RUN=$oldDry
  Remove-Item Function:global:Invoke-RestMethod,Function:global:Invoke-WebRequest
