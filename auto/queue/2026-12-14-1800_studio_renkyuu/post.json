@@ -2,7 +2,7 @@
   "type": "carousel",
   "template": "scenepalette",
   "publishAt": "2026-12-14T18:00:00+09:00",
-  "approved": false,
+  "approved": true,
   "autoApprove": true,
   "media": [
     "slide-1.jpg",
@@ -13,7 +13,6 @@
     "slide-6.jpg"
   ],
   "captionFile": "caption.txt",
-  "thumbOffsetMs": 0,
   "brain": {
     "painId": "P2",
     "hookType": "C",

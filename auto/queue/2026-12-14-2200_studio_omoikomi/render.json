@@ -1,6 +1,75 @@
 {
-  "hash": "7d08ab84da701d16",
-  "duration": 18,
+  "hash": "bdd5db1ff19b2a2d",
+  "duration": 19,
   "coverMs": 0,
-  "renderedAt": "2026-12-11T22:41:42.441Z"
+  "files": {
+    "cover.jpg": "5fd0271c928906c2ebcd77e7420de139eeb0eb2059d97ef97c0d6d33507831d3",
+    "cover-b.jpg": "91031c976e3ccd943fae9747e7e16d74a323784a48835f95022ea8443e82f79a",
+    "frame-0.jpg": "3f9921e02e8364482125c87e3562747e147073c723423bd3dd37d81c1cb4201a",
+    "frame-1.jpg": "60e24b58b090057770fcb4b45a2f586e172411f224f8616344f22448f0829752",
+    "frame-2.jpg": "cf9bdc3eb725dc06171be18f42f41c39fe70b83f8b058e556211f6aded79bef3",
+    "frame-3.jpg": "15de5df1dadb504001eb4d0400173bbd2d8491456f77fef3c8704a86e932854c",
+    "frame-4.jpg": "1be4ce5c1129be5a65e9c079eef7a21c25c35610027903d71fbeeac415d5d193",
+    "frame-5.jpg": "492af16b4d80d01bf2cb9fc66a387e3dbcbd187fb30388b9e3df010b67ee86d8",
+    "intro-b.jpg": "83060533850b4cbd7f142ef4baebee6e2f1c2461d59891ca12cb5a666b0b7e30",
+    "video.mp4": "1a5a77cae2c5d876e8149d8a0c7a1cdbc31dd3c289543da88b39f57611c98af5"
+  },
+  "geometry": [
+    {
+      "name": "cover.jpg",
+      "width": 1080,
+      "height": 1920,
+      "safe": true
+    },
+    {
+      "name": "cover-b.jpg",
+      "width": 1080,
+      "height": 1920,
+      "safe": true
+    },
+    {
+      "name": "frame-0.jpg",
+      "width": 1080,
+      "height": 1920,
+      "safe": true
+    },
+    {
+      "name": "frame-1.jpg",
+      "width": 1080,
+      "height": 1920,
+      "safe": true
+    },
+    {
+      "name": "frame-2.jpg",
+      "width": 1080,
+      "height": 1920,
+      "safe": true
+    },
+    {
+      "name": "frame-3.jpg",
+      "width": 1080,
+      "height": 1920,
+      "safe": true
+    },
+    {
+      "name": "frame-4.jpg",
+      "width": 1080,
+      "height": 1920,
+      "safe": true
+    },
+    {
+      "name": "frame-5.jpg",
+      "width": 1080,
+      "height": 1920,
+      "safe": true
+    },
+    {
+      "name": "intro-b.jpg",
+      "width": 1080,
+      "height": 1920,
+      "safe": true
+    }
+  ],
+  "audio": "silent",
+  "renderedAt": "2026-12-12T00:08:49.832Z"
 }
