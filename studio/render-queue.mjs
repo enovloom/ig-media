@@ -14,7 +14,10 @@ const studio = path.join(root, 'studio');
 const read = f => fs.readFileSync(f, 'utf8');
 const stateFile = path.join(root, 'queue', 'state.json');
 const state = fs.existsSync(stateFile) ? JSON.parse(read(stateFile).replace(/^\uFEFF/, '')) : {};
-const roots = [['queue', 'media'], ['auto/queue', 'auto/media']]
+const storyStateFile=path.join(root,'auto/stories/state.json');
+const storyState=fs.existsSync(storyStateFile)?JSON.parse(read(storyStateFile).replace(/^\uFEFF/,'')):{};
+const held=new Set(fs.existsSync(path.join(root,'auto/hold.json'))?JSON.parse(read(path.join(root,'auto/hold.json'))).hold:[]);
+const roots = [['queue', 'media'], ['auto/queue', 'auto/media'], ['auto/stories/queue','auto/stories/media']]
   .map(([q, m]) => ({ queue: path.join(root, q), media: path.join(root, m) }))
   .filter(r => fs.existsSync(r.queue));
 const engine = ['template.html', 'render.mjs', 'spec.mjs'].map(f => read(path.join(studio, f))).join('\n');
@@ -23,29 +26,33 @@ const rendered = [], failed = [];
 for (const { queue, media } of roots) for (const id of fs.readdirSync(queue).sort()) {
   const dir = path.join(queue, id), scenes = path.join(dir, 'scenes.json');
   if (!fs.existsSync(scenes)) continue;
-  if (['published', 'publishing'].includes(state[id]?.status)) continue;
+  const currentState=queue.endsWith(path.join('stories','queue'))?storyState:state;
+  if (held.has(id)||['published', 'publishing'].includes(currentState[id]?.status)) continue;
   const source = read(scenes);
-  let prepared = false;
-  try { prepared = JSON.parse(source).visualFormat === 'prepared_v1'; } catch { /* renderer reports invalid JSON */ }
-  const selectedEngine = prepared ? read(path.join(studio, 'render-prepared.mjs')) : engine;
+  let prepared = false, scenepalette = false;
+  try { prepared = JSON.parse(source).visualFormat === 'prepared_v1'; scenepalette=JSON.parse(source).visualFormat==='scenepalette_v1'; } catch { /* renderer reports invalid JSON */ }
+  const spEngine=['render-scenepalette.mjs','scenepalette-spec.mjs'].map(f=>read(path.join(studio,f))).join('\n')+['assets/scenepalette/clinic-scenes.png','assets/scenepalette/lantern.png','fonts/NotoSansJP.ttf'].map(f=>crypto.createHash('sha256').update(fs.readFileSync(path.join(studio,f))).digest('hex')).join('');
+  const selectedEngine = scenepalette ? spEngine : prepared ? read(path.join(studio, 'render-prepared.mjs')) : engine;
   const hash = crypto.createHash('sha256').update(source + selectedEngine).digest('hex').slice(0, 16);
   const recordFile = path.join(dir, 'render.json');
   const record = fs.existsSync(recordFile) ? JSON.parse(read(recordFile)) : {};
   const video = path.join(media, id, 'video.mp4');
-  if (record.hash === hash && !record.error && fs.existsSync(video)) continue;
+  const oldPost=JSON.parse(read(path.join(dir,'post.json')));
+  if (record.hash === hash && !record.error && (oldPost.media||['video.mp4']).every(f=>fs.existsSync(path.join(media,id,f)))) continue;
 
   console.log(`rendering ${id}`);
   try {
-    const out = execFileSync('node', [path.join(studio, prepared ? 'render-prepared.mjs' : 'render.mjs'), scenes, video], { encoding: 'utf8', stdio: ['ignore', 'pipe', 'pipe'] });
+    const out = execFileSync('node', [path.join(studio, scenepalette ? 'render-scenepalette.mjs' : prepared ? 'render-prepared.mjs' : 'render.mjs'), scenes, video], { encoding: 'utf8', stdio: ['ignore', 'pipe', 'pipe'] });
     const info = JSON.parse(out.trim().split('\n').pop());
     const postFile = path.join(dir, 'post.json');
     const post = JSON.parse(read(postFile));
-    post.type = 'reel';
-    post.media = ['video.mp4'];
+    post.type = info.type || 'reel';
+    post.media = info.media || ['video.mp4'];
+    if(info.coverFile)post.coverFile=info.coverFile;
     post.thumbOffsetMs = info.coverMs;
     if (post.autoApprove) post.approved = true;
     fs.writeFileSync(postFile, JSON.stringify(post, null, 2) + '\n');
-    fs.writeFileSync(recordFile, JSON.stringify({ hash, duration: info.duration, coverMs: info.coverMs, renderedAt: new Date().toISOString() }, null, 2) + '\n');
+    fs.writeFileSync(recordFile, JSON.stringify({ hash, duration: info.duration, coverMs: info.coverMs, files:info.files, geometry:info.geometry, audio:info.audio, renderedAt: new Date().toISOString() }, null, 2) + '\n');
     rendered.push(id);
   } catch (e) {
     const msg = String(e.stderr || e.message).trim().slice(0, 2000);

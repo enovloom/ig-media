@@ -38,8 +38,10 @@ def inventory(repo, now):
             scenes = path.parent / 'scenes.json'
             if scenes.exists():
                 spec = read(scenes)
-                engine_files = ['render-prepared.mjs'] if spec.get('visualFormat') == 'prepared_v1' else ['template.html', 'render.mjs', 'spec.mjs']
+                engine_files = ['render-scenepalette.mjs', 'scenepalette-spec.mjs'] if spec.get('visualFormat') == 'scenepalette_v1' else ['render-prepared.mjs'] if spec.get('visualFormat') == 'prepared_v1' else ['template.html', 'render.mjs', 'spec.mjs']
                 engine = '\n'.join((repo / 'studio' / f).read_text() for f in engine_files)
+                if spec.get('visualFormat') == 'scenepalette_v1':
+                    engine += ''.join(hashlib.sha256((repo / 'studio' / f).read_bytes()).hexdigest() for f in ['assets/scenepalette/clinic-scenes.png', 'assets/scenepalette/lantern.png', 'fonts/NotoSansJP.ttf'])
                 expected = hashlib.sha256((scenes.read_text() + engine).encode()).hexdigest()[:16]
                 ready = ready and not record.get('error') and record.get('hash') == expected
             media_root = 'auto/media' if root == 'auto/queue' else 'media'
@@ -48,6 +50,9 @@ def inventory(repo, now):
                 ready = ready and video.is_file() and video.stat().st_size > 0
                 if scenes.exists() and spec.get('visualFormat') == 'prepared_v1' and video.is_file():
                     ready = ready and hashlib.sha256(video.read_bytes()).hexdigest() == spec['prepared']['sha256']
+            for filename, expected_digest in record.get('files', {}).items():
+                asset = repo / media_root / ident / filename
+                ready = ready and asset.is_file() and hashlib.sha256(asset.read_bytes()).hexdigest() == expected_digest
             occupied.setdefault(at, []).append({'id': ident, 'status': status, 'ready': bool(ready)})
     slots = []
     for at in wanted:

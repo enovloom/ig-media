@@ -1,8 +1,8 @@
 {
   "type": "reel",
-  "template": "studio_chat",
+  "template": "scenepalette",
   "publishAt": "2026-12-14T22:00:00+09:00",
-  "approved": true,
+  "approved": false,
   "autoApprove": true,
   "media": [
     "video.mp4"
@@ -10,15 +10,29 @@
   "captionFile": "caption.txt",
   "thumbOffsetMs": 0,
   "brain": {
+    "painId": "P8",
+    "hookType": "A",
+    "shareReason": "店長あるある",
+    "shareReasonDetail": "施術も育成も担う店長仲間へ、同じ困りごとを整理して話せるから",
+    "saveReason": "none",
+    "hypothesis": "P8×型Aで、具体的な一言を見せるとshares÷reachが直近の同形式中央値を上回るかを、公開72時間以上で確かめる。",
+    "series": "シーンパレットの使い方 #01",
     "planner": "codex",
-    "theme": "ミスの初動",
-    "hookType": "具体的な一言を先出し",
-    "length": "short",
-    "experiment": "E017_quote_first_20261212",
-    "variant": "quote_first",
-    "cta": "save",
-    "contentRevision": "2026-12-12-growth-recovery-v1",
-    "qualityBaseline": "2026-11-27-all-future-v1",
-    "hypothesis": "18秒5画面を維持し、冒頭から使える一言を表示すると離脱を減らせるか。題材・公開条件の差を残し、24/72時間以上で評価する。因果は未確定。"
-  }
+    "theme": "アプリ①",
+    "experiment": "SP01_monitor_20261212",
+    "variant": "A",
+    "role": "アプリ①",
+    "offerId": "scenepalette_monitor",
+    "cta": "dm_monitor",
+    "contentRevision": "2026-12-12-scenepalette-v1"
+  },
+  "painId": "P8",
+  "hookType": "A",
+  "shareReason": "店長あるある",
+  "shareReasonDetail": "施術も育成も担う店長仲間へ、同じ困りごとを整理して話せるから",
+  "saveReason": "none",
+  "hypothesis": "P8×型Aで、具体的な一言を見せるとshares÷reachが直近の同形式中央値を上回るかを、公開72時間以上で確かめる。",
+  "series": "シーンパレットの使い方 #01",
+  "source": "https://www.instagram.com/enovloom/",
+  "coverFile": "cover.jpg"
 }

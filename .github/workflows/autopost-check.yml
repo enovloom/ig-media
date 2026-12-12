@@ -5,7 +5,7 @@ name: autopost-check
 on:
   push:
     branches: [main]
-    paths: ['cloud/publish.ps1', 'auto/hold.json', 'auto/queue/**/post.json', '.github/workflows/autopost-check.yml']
+    paths: ['cloud/publish.ps1', 'cloud/tests/**', 'auto/hold.json', 'auto/queue/**/post.json', 'auto/stories/queue/**/post.json', '.github/workflows/autopost-check.yml']
   workflow_dispatch:
 
 permissions:
@@ -22,9 +22,13 @@ jobs:
             cloud
             queue
             auto/queue
+            auto/stories
             auto/hold.json
           sparse-checkout-cone-mode: false
           filter: blob:none
+      - name: Offline payload and state tests
+        shell: pwsh
+        run: ./cloud/tests/publish.test.ps1
       - name: Dry run
         shell: pwsh
         env:

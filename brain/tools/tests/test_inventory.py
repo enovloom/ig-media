@@ -1,4 +1,4 @@
-import json,sys,tempfile,unittest
+import hashlib,json,sys,tempfile,unittest
 from pathlib import Path
 from datetime import datetime
 sys.path.insert(0,str(Path(__file__).resolve().parents[1]))
@@ -33,5 +33,24 @@ class InventoryTest(unittest.TestCase):
  def test_lead_time_and_publishing_do_not_duplicate(self):
   x=inventory(self.r,datetime.fromisoformat('2026-12-12T11:00:00+09:00'));self.assertFalse(x['slots'][0]['canCreate'])
   self.post();self.write('queue/state.json',{'one':{'status':'publishing'}});x=inventory(self.r,self.now);self.assertFalse(x['slots'][0]['missing']);self.assertFalse(x['slots'][0]['ready'])
+
+ def test_two_daily_carousel_inventory_rejects_corrupt_image(self):
+  self.write('brain/settings.json',dict(postsPerDay=2,slots=['18:00','22:00'],bufferDays=3,minHoursBeforePublish=2))
+  for f in ['render-scenepalette.mjs','scenepalette-spec.mjs','assets/scenepalette/clinic-scenes.png','assets/scenepalette/lantern.png','fonts/NotoSansJP.ttf']:
+   p=self.r/'studio'/f;p.parent.mkdir(parents=True,exist_ok=True);p.write_bytes(b'fixture')
+  engine='fixture\nfixture'+hashlib.sha256(b'fixture').hexdigest()*3
+  for day in [12,13,14]:
+   for hour in [18,22]:
+    ident=f'{day}-{hour}';q=f'auto/queue/{ident}'
+    self.write(q+'/post.json',dict(type='carousel',publishAt=f'2026-12-{day}T{hour}:00:00+09:00',approved=True,media=['1.jpg','2.jpg'],captionFile='caption.txt'))
+    (self.r/q/'caption.txt').write_text('例')
+    self.write(q+'/scenes.json',dict(visualFormat='scenepalette_v1'))
+    source=(self.r/q/'scenes.json').read_text()
+    self.write(q+'/render.json',dict(hash=hashlib.sha256((source+engine).encode()).hexdigest()[:16],files={f:hashlib.sha256(b'valid').hexdigest() for f in ['1.jpg','2.jpg']}))
+    for f in ['1.jpg','2.jpg']:
+     p=self.r/'auto/media'/ident/f;p.parent.mkdir(parents=True,exist_ok=True);p.write_bytes(b'valid')
+  x=inventory(self.r,self.now);self.assertTrue(x['ok']);self.assertEqual(x['target'],6);self.assertEqual(x['readyCount'],6)
+  (self.r/'auto/media/12-18/2.jpg').write_bytes(b'corrupt')
+  x=inventory(self.r,self.now);self.assertFalse(x['ok']);self.assertEqual(x['readyCount'],5)
 
 if __name__=='__main__':unittest.main()

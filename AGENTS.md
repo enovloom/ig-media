@@ -2,7 +2,7 @@
 
 # Codex による @enovloom の運用
 
-> 2026-12-12復旧指示（最優先）: Instagram自体の成長をnote販促より優先する。毎日12/18/21/22時JSTの4本、未来12枠（3日分）の完成動画在庫を維持。成績待ちを理由に在庫補充を止めない。具体手順は `brain/RECOVERY.md`（brain内からは `RECOVERY.md`）を読む。
+> 最新の運用：brain/SCENEPALETTE.md（brain内ではSCENEPALETTE.md）を優先。シーンパレットの無料モニター獲得、毎日18/22時JSTの2本、未来6本（3日分）、lantern。既存ActionsとRECOVERYの検証手順を使う。旧note/KAILOOP販売の記述は過去方針であり、投稿では使わない。
 
 利用者は既存の GitHub 自動投稿を使い、Claude Code の運用を Codex に引き継ぎ、note の購入・KAILOOP の有料導入につなげたいと依頼している。2026-11-27に「Claudeではなくこっちで」と担当をCodexに一本化する意向を確認。運用室アプリは使わない。
 

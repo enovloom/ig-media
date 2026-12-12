@@ -2,7 +2,7 @@
 
 # 2026-12-12からの復旧運用
 
-本人の最新指示を優先し、シーンパレットの無料モニター獲得を主目的にする。note/KAILOOPを投稿では案内しない。投稿は日本時間18・22時の4本。本人の出演や素材提供を待たず、既存の素材・生成・投稿システムを使う。
+本人の最新指示を優先し、シーンパレットの無料モニター獲得を主目的にする。note/KAILOOPを投稿では案内しない。投稿は日本時間18・22時の2本。本人の出演や素材提供を待たず、既存の素材・生成・投稿システムを使う。
 
 ## 毎朝の分析・補充
 
@@ -11,7 +11,7 @@
 3. 最新insightsを復号して24/72時間以上の成績を確認。30時間以上古い場合だけ既存insightsを1回dispatchし、完了後に取得。数値・鍵は公開repoへ保存しない。
 4. 空いている枠だけ新作を補充する。未来6枠を毎日確認し、通常は2本を足す。既存予約を同じIDのまま維持し、本人の方針変更時は未公開・非処理中・2時間以上先の予約を改訂する。実験の観測待ちでも在庫補充を止めない。14日以内の同じ話題を避ける。公開済み・処理中・人の予約は編集しない。未承認・held・failed・missedがある枠は原因を調べ、別IDの重複作成で解消しない。
 5. 生成余裕は2時間以上。間に合わない枠は遡って公開せず不足と記録する。`scenes.json`の検査、実MP4の全デコード、0秒・1.6秒・中盤・最後の目視を完了する。prepared_v1では本文・絵コンテ・MP4・SHA256を一致させる。
-6. push直前にmainを再取得してqueue_checkを再実行。競合時は枠を照合し直す。既存renderを実行し、承認状態とrender.jsonを読み戻す。Pages反映後、実配信先のpost.json・video.mp4を取得して一致を確認。inventoryのreadyCount=6を確認して補充完了とする。ローカル台本だけ・pushだけを予約完了としない。
+6. push直前にmainを再取得してqueue_checkを再実行。競合時は枠を照合し直す。既存renderを実行し、承認状態とrender.jsonを読み戻す。Pages反映後、実配信先のpost.json・MP4または全カルーセル画像を取得して一致を確認。inventoryのreadyCount=6を確認して補充完了とする。ローカル台本だけ・pushだけを予約完了としない。
 
 ## 各投稿枠の公開確認と復旧
 
@@ -28,3 +28,8 @@
 SCENEPALETTE.mdの条件で、18時はカルーセル、22時は声かけ→場面→アプリの順。実画像・動画、表紙9枚一覧、冒頭2案、キャプション、ハッシュを検証。カルーセルもrender.jsonと画像ごとのSHA256を検証する。Storiesはフィード在庫とは別カウント。
 
 旧E017は過去の分析資料。シーンパレット切替後は別群とし、成果・DMを混同しない。
+
+## シーンパレットの制作コマンド
+`scenepalette_v1`は `node studio/check.mjs <scenes.json>` の後、`node studio/render-scenepalette.mjs <scenes.json> /tmp/<id>/video.mp4` でプレビュー。既存renderが本番生成・承認する。Storiesも同じrender/autopostで生成・公開し、`auto/stories/state.json`で結果を確認する。フィードとStoriesは状態・在庫を分ける。各画像のaltTextはcarouselのpost.jsonへ入れる。
+
+分析は復号後のsnapshotに `python3 brain/tools/scenepalette_review.py --snapshot /tmp/rows.json --repo . --out <private-notes>/brain/scenepalette/<日付>-metrics.json` を実行。24/72時間ちょうどでない数字は取得時の経過時間を併記する。ボス報告のDM原票を上書きせず別に残す。

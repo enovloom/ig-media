@@ -87,4 +87,21 @@ creamに変更された時は背景#F3EDE3/文字#32242E/強調#B54C42、22時�
 API4項目の可否、次3日の日付/時刻/役割/painId/hookType/shareReason/冒頭/締め、9表紙一覧の場所、変更ファイルとカルーセル生成結果、直近の24/72時間以上の実測（取得分だけ）を報告する。
 
 ## API確認結果（2026-12-12）
-確認中。未確認の機能を利用済みとしない。公式取得資料に基づき実装後に確定する。
+Meta公式の現行リファレンスを2026-12-12に取得して確認。既存Graph API v26.0は維持（公式ページの例にはv27.0もある）。仕様上の対応と、このアカウントでの実公開確認は区別する。
+
+|機能|公式仕様|今回の扱い|
+|---|---|---|
+|ストーリーズ投稿|media_type=STORIESとimage_urlで画像投稿可能|既存render/autopostに画像Storiesを追加。毎日18時の表紙＋一言を予約。フィード在庫には含めない。実公開は予定時刻後にstateで確認|
+|画像の代替テキスト|alt_textは単一画像・カルーセルの画像子要素で対応、最大1000字。動画/Storiesは対象外|カルーセル全画像に内容と文字を説明するaltTextを設定。リール/Storiesへは送らない|
+|トライアルリール|media_type=REELSにtrial_params.graduation_strategy=MANUALまたはSS_PERFORMANCE|利用可能。今回の冒頭比較はカルーセルのため使わない。今後の型Bリールで明示した場合だけMANUAL。アカウントでの実投稿試験は未実施|
+|リールの音|MP4への音声組込みに加え、Audio APIのaudio_configurationで音声添付可能。Facebook/Unified Login対応、Instagram Login非対応|許可とライセンスをrepoへ記録できる音源がないため今回は無音。流行曲や許可不明の曲は検索・添付しない。Audio APIの実投稿試験は未実施|
+
+アンケート・質問箱・リンク等のストーリーズ用スタンプは、この投稿APIでは追加しない。月/水/金の手作業用の文だけauto/storiesに用意する。音源の管理はstudio/assets/scenepalette/ASSETS.md。
+
+公式出典：
+- [Content Publishing](https://developers.facebook.com/docs/instagram-platform/instagram-api-with-facebook-login/content-publishing/)
+- [IG User Media — alt_text / STORIES / trial_params / cover_url](https://developers.facebook.com/docs/instagram-platform/instagram-graph-api/reference/ig-user/media/)
+- [Instagram Audio API](https://developers.facebook.com/documentation/instagram-platform/content-publishing/audio-api)（公式更新日2026-06-16）
+
+
+画像仕様の補足：公式APIのフィード画像は4:5〜1.91:1のため、カルーセルは1080×1350（4:5）で生成。リール表紙は1080×1920（9:16）。プロフィール確認画像ではどちらも中央3:4へ表示して文字欠けを確認する。Storiesは1080×1920。

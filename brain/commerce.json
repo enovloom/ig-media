@@ -60,7 +60,8 @@
       "countsAsSales": false,
       "priceJPY": 0,
       "cta": "この振り返りシートがほしい方は、DMで「シート」と送ってください。手作業でお送りします",
-      "delivery": "ボスが手作業で送付。自動DMなし"
+      "delivery": "ボスが手作業で送付。自動DMなし",
+      "deliveryAsset": "auto/resources/scenepalette-reflection-sheet.pdf"
     }
   }
 }

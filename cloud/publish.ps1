@@ -15,10 +15,19 @@ $headers = @{ Authorization = "Bearer $token" }
 $queue = Join-Path $repo 'queue'
 $stateFile = Join-Path $queue 'state.json'
 $state = if (Test-Path $stateFile) { Get-Content $stateFile -Raw | ConvertFrom-Json -AsHashtable } else { @{} }
+$feedState = $state
+$storyStateFile = Join-Path $repo 'auto/stories/state.json'
+$storyState = if (Test-Path $storyStateFile) { Get-Content $storyStateFile -Raw | ConvertFrom-Json -AsHashtable } else { @{} }
 $now = [DateTimeOffset]::UtcNow
 $late = [TimeSpan]::FromHours([double]$cfg.lateLimitHours)
 
-function Save-State { $state | ConvertTo-Json -Depth 6 | Set-Content $stateFile -Encoding utf8 }
+function Save-State {
+  $feedState | ConvertTo-Json -Depth 8 | Set-Content $stateFile -Encoding utf8
+  if ($storyState.Count -gt 0) {
+    New-Item -ItemType Directory -Force (Split-Path $storyStateFile) | Out-Null
+    $storyState | ConvertTo-Json -Depth 8 | Set-Content $storyStateFile -Encoding utf8
+  }
+}
 function Log([string]$m) { Write-Host ("{0:yyyy-MM-dd HH:mm} {1}" -f [DateTimeOffset]::UtcNow.ToOffset([TimeSpan]::FromHours(9)), $m) }
 function IG([string]$method, [string]$path, $body) {
   if ($method -eq 'GET') { return Invoke-RestMethod -Uri "$api/$path" -Headers $headers }
@@ -53,7 +62,8 @@ $holdFile = Join-Path $repo 'auto/hold.json'
 $hold = @(if (Test-Path $holdFile) { (Get-Content $holdFile -Raw | ConvertFrom-Json).hold })
 $roots = @(
   @{ dir = $queue; media = 'media' },
-  @{ dir = (Join-Path $repo 'auto/queue'); media = 'auto/media' }
+  @{ dir = (Join-Path $repo 'auto/queue'); media = 'auto/media' },
+  @{ dir = (Join-Path $repo 'auto/stories/queue'); media = 'auto/stories/media' }
 )
 $items = foreach ($r in $roots) {
   if (Test-Path $r.dir) { Get-ChildItem $r.dir -Directory | ForEach-Object { [pscustomobject]@{ Dir = $_; Media = $r.media } } }
@@ -62,6 +72,7 @@ $items = foreach ($r in $roots) {
 foreach ($item in ($items | Sort-Object { $_.Dir.Name })) {
   $dir = $item.Dir
   $id = $dir.Name
+  $state = if ($item.Media -eq 'auto/stories/media') { $storyState } else { $feedState }
   $postFile = Join-Path $dir.FullName 'post.json'
   if (-not (Test-Path $postFile)) { continue }
   if ($hold -contains $id) { if ($dry) { Log "$($id): held" }; continue }
@@ -86,14 +97,28 @@ foreach ($item in ($items | Sort-Object { $_.Dir.Name })) {
     $urls | ForEach-Object { Wait-Url $_ }
     $ig = $cfg.igUserId
     if ($p.type -eq 'carousel') {
-      $children = foreach ($u in $urls) { (IG POST "$ig/media" @{ image_url = $u; is_carousel_item = $true }).id }
+      $children = for ($j = 0; $j -lt $urls.Count; $j++) {
+        $child = @{ image_url = $urls[$j]; is_carousel_item = $true }
+        if ($p.altText -and $p.altText.($p.media[$j])) { $child.alt_text = $p.altText.($p.media[$j]) }
+        (IG POST "$ig/media" $child).id
+      }
       $container = (IG POST "$ig/media" @{ media_type = 'CAROUSEL'; children = ($children -join ','); caption = $caption }).id
       Wait-Ready $container 300
     } elseif ($p.type -eq 'reel') {
       $req = @{ media_type = 'REELS'; video_url = $urls[0]; caption = $caption; share_to_feed = $true }
-      if ($p.thumbOffsetMs) { $req.thumb_offset = [int]$p.thumbOffsetMs }
+      if ($p.coverFile) {
+        $cover = "$($cfg.pagesBaseUrl.TrimEnd('/'))/$($item.Media)/$id/$($p.coverFile)"
+        Wait-Url $cover; $req.cover_url = $cover
+      } elseif ($p.thumbOffsetMs) { $req.thumb_offset = [int]$p.thumbOffsetMs }
+      if ($p.trialParams) {
+        if ($p.hookType -ne 'B' -or $p.trialParams.graduation_strategy -ne 'MANUAL') { throw 'Only reviewed B trial with MANUAL graduation is supported' }
+        $req.trial_params = @{ graduation_strategy = 'MANUAL' }
+      }
       $container = (IG POST "$ig/media" $req).id
       Wait-Ready $container 600
+    } elseif ($p.type -eq 'story') {
+      $container = (IG POST "$ig/media" @{ media_type = 'STORIES'; image_url = $urls[0] }).id
+      Wait-Ready $container 300
     } else {
       $container = (IG POST "$ig/media" @{ image_url = $urls[0]; caption = $caption }).id
       Wait-Ready $container 300

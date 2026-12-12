@@ -1,0 +1,15 @@
+{
+  "type": "story",
+  "publishAt": "2026-12-14T18:00:00+09:00",
+  "approved": false,
+  "autoApprove": true,
+  "media": [
+    "story.jpg"
+  ],
+  "captionFile": "caption.txt",
+  "sourcePost": "2026-12-14-1800_studio_renkyuu",
+  "brain": {
+    "planner": "codex",
+    "campaign": "scenepalette_monitor"
+  }
+}

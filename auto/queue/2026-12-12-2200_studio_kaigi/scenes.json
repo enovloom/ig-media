@@ -1,53 +1,63 @@
 {
-  "brand": "enovloom｜店長の任せ方",
-  "length": "short",
+  "visualFormat": "scenepalette_v1",
+  "type": "reel",
+  "theme": "lantern",
+  "role": "声かけ",
   "hook": [
-    "今日は、",
-    "*何を決める？*"
+    "施術後の注意の前に",
+    "この一言だけ聞いて"
   ],
-  "chat": {
-    "title": "ユイ（スタッフ）",
-    "problem": [
-      {
-        "who": "me",
-        "text": "話したけれど、"
-      },
-      {
-        "who": "them",
-        "text": "何も決まらなかった。"
-      }
-    ],
-    "ng": "一度に決めつける",
-    "ngAfter": 2,
-    "fixLabel": "こう伝える",
-    "fix": [
-      {
-        "who": "me",
-        "text": "「今日は受付の当番を\n決めます。共有だけの話は\n先にメモで渡します」"
-      }
-    ]
-  },
-  "outro": {
-    "title": [
-      "次の場面で",
-      "*一つ試す*"
-    ],
-    "question": "議題に、\n決めることを一つ書く。",
-    "cta": "保存して、使う前に見返す",
-    "save": ""
-  },
-  "visualFormat": "prepared_v1",
-  "prepared": {
-    "file": "2026-12-12-2200_studio_kaigi.mp4",
-    "sha256": "ad577e93cf3c8fe5a6a396c4923e8fb616f0c2cc397534cd1f34277743bf11f6",
-    "coverMs": 0,
-    "storyboard": [
-      "会議の前に / 今日は、 / *何を決める？*",
-      "こんな場面で / 話したけれど、 / 何も決まらなかった。",
-      "たとえば、こう伝える / 「今日は受付の当番を / 決めます。共有だけの話は / 先にメモで渡します」",
-      "今日のポイント / 議題に、 / *決めることを一つ書く。*",
-      "次に同じ場面になったら / *保存して、* / 使う前に見返す。"
-    ],
-    "authoringPlan": "studio/focus-plans/2026-12-12-2200_studio_kaigi.json"
-  }
+  "series": "店長の声かけ #01",
+  "coverTitle": "注意の前の一言",
+  "alternativeCoverTitle": "注意で空気が重い",
+  "alternativeHook": [
+    "施術後、注意する前に",
+    "まず困った所を聞いて"
+  ],
+  "scene": 1,
+  "audio": "silent",
+  "frames": [
+    {
+      "seconds": 2.2,
+      "lines": [
+        "施術後の注意の前に",
+        "この一言だけ聞いて"
+      ]
+    },
+    {
+      "seconds": 2.0,
+      "lines": [
+        "「なんでできないの？」は",
+        "いったん置いておく。"
+      ]
+    },
+    {
+      "seconds": 2.2,
+      "lines": [
+        "「今のご案内、",
+        "どこで迷った？」"
+      ]
+    },
+    {
+      "seconds": 2.0,
+      "lines": [
+        "迷った所が分かると、",
+        "次の一言を決めやすい。"
+      ]
+    },
+    {
+      "seconds": 3.0,
+      "lines": [
+        "DMで「モニター希望」と",
+        "一言ください。"
+      ]
+    },
+    {
+      "seconds": 1.6,
+      "lines": [
+        "同じ場面になったら、",
+        "注意を始める前に。"
+      ]
+    }
+  ]
 }

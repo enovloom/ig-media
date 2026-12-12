@@ -29,7 +29,7 @@ def check(repo, now):
                 at = datetime.fromisoformat(post["publishAt"])
                 if at.tzinfo is None:
                     raise ValueError("publishAt requires timezone")
-                item = {"id": ident, "at": at, "sales": bool(post.get("brain", {}).get("offerId"))}
+                item = {"id": ident, "at": at, "sales": bool(post.get("brain", {}).get("offerId")) and offers.get(post.get("brain", {}).get("offerId"), {}).get('countsAsSales', True)}
                 if ident in catalog:
                     errors.append(f"duplicate ID across queue roots: {ident}")
                     continue
@@ -44,7 +44,7 @@ def check(repo, now):
                     continue
                 if not (post.get("approved") or post.get("autoApprove")):
                     continue
-                scheduled.append({"id": ident, "at": at, "sales": bool(post.get("brain", {}).get("offerId"))})
+                scheduled.append({"id": ident, "at": at, "sales": bool(post.get("brain", {}).get("offerId")) and offers.get(post.get("brain", {}).get("offerId"), {}).get('countsAsSales', True)})
                 if at <= now or status in ("published", "publishing"):
                     continue
                 caption = (path.parent / post["captionFile"]).read_text(encoding="utf-8")
@@ -53,13 +53,15 @@ def check(repo, now):
                 brain = post.get("brain", {})
                 offer_id = brain.get("offerId")
                 if offer_id:
+                    if offer_id in offers and offers[offer_id].get('enabledForPosts') is False:
+                        errors.append(f'offer disabled for posts: {ident}: {offer_id}')
                     if offer_id not in offers:
                         errors.append(f"unknown offer: {ident}: {offer_id}")
                     elif post.get("source") != offers[offer_id]["url"]:
                         errors.append(f"offer URL mismatch: {ident}")
                     if offer_id == "kailoop_consult" and "プロフィールのリンク" in caption:
                         errors.append(f"profile link is not KAILOOP: {ident}")
-                active.append({"id": ident, "at": at, "sales": bool(offer_id)})
+                active.append({"id": ident, "at": at, "sales": bool(offer_id) and offers.get(offer_id, {}).get('countsAsSales', True)})
             except (KeyError, ValueError, OSError, TypeError) as exc:
                 errors.append(f"invalid queue item {ident}: {exc}")
     days = Counter(p["at"].astimezone(jst).date().isoformat() for p in scheduled)

@@ -72,6 +72,14 @@ for row in $(jq -r '.data[]? | "\(.id)|\(.media_product_type)"' "$out/media.json
   else
     one=$(jq "$pick" <<<"$r")
   fi
+  # Fetch optional reel profile/follow metrics independently. Unsupported values remain errors/null;
+  # never let one unsupported metric discard the available reach/share/watch metrics.
+  if [ "$kind" = "REELS" ]; then
+    for m in profile_visits follows; do
+      r=$(get "$id/insights" --data-urlencode "metric=$m")
+      one=$(jq --arg m "$m" --argjson r "$r" '. + {($m): ($r.data[0].values[0].value // $r.data[0].total_value.value // {error: ($r.error.message // "no value")})}' <<<"$one")
+    done
+  fi
   jq --arg id "$id" --argjson v "$one" '. + {($id): $v}' "$out/media_insights.json" > "$out/t" && mv "$out/t" "$out/media_insights.json"
   c=$(get "$id/comments" --data-urlencode 'fields=id,text,timestamp,username,like_count,replies{text,username,timestamp}' --data-urlencode 'limit=100')
   jq --arg id "$id" --argjson v "$c" '. + {($id): $v}' "$out/comments.json" > "$out/t" && mv "$out/t" "$out/comments.json"

@@ -1,0 +1,14 @@
+{
+  "theme": "lantern",
+  "hook": [
+    "施術後に話せないのは",
+    "聞くことが多いから"
+  ],
+  "series": "店長の振り返り #01",
+  "coverTitle": "施術後の振り返り",
+  "scene": 1,
+  "visualFormat": "scenepalette_v1",
+  "type": "story",
+  "storyLine": "18時の投稿で、振り返りの一言を紹介。",
+  "sourcePost": "2026-12-13-1800_studio_teian"
+}

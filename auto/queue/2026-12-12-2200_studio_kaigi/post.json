@@ -1,8 +1,8 @@
 {
   "type": "reel",
-  "template": "studio_chat",
+  "template": "scenepalette",
   "publishAt": "2026-12-12T22:00:00+09:00",
-  "approved": true,
+  "approved": false,
   "autoApprove": true,
   "media": [
     "video.mp4"
@@ -10,15 +10,29 @@
   "captionFile": "caption.txt",
   "thumbOffsetMs": 0,
   "brain": {
+    "painId": "P4",
+    "hookType": "C",
+    "shareReason": "言い方の見本",
+    "shareReasonDetail": "育成担当や新人スタッフへ、次の施術後に使う言葉をそのまま確認できるから",
+    "saveReason": "言い換え表",
+    "hypothesis": "P4×型Cで、具体的な一言を見せるとshares÷reachが直近の同形式中央値を上回るかを、公開72時間以上で確かめる。",
+    "series": "店長の声かけ #01",
     "planner": "codex",
-    "theme": "会議の目的",
-    "hookType": "具体的な一言を先出し",
-    "length": "short",
-    "experiment": "E017_quote_first_20261212",
-    "variant": "quote_first",
-    "cta": "save",
-    "contentRevision": "2026-12-12-growth-recovery-v1",
-    "qualityBaseline": "2026-11-27-all-future-v1",
-    "hypothesis": "18秒5画面を維持し、冒頭から使える一言を表示すると離脱を減らせるか。題材・公開条件の差を残し、24/72時間以上で評価する。因果は未確定。"
-  }
+    "theme": "声かけ",
+    "experiment": "SP01_monitor_20261212",
+    "variant": "C",
+    "role": "声かけ",
+    "offerId": "scenepalette_monitor",
+    "cta": "dm_monitor",
+    "contentRevision": "2026-12-12-scenepalette-v1"
+  },
+  "painId": "P4",
+  "hookType": "C",
+  "shareReason": "言い方の見本",
+  "shareReasonDetail": "育成担当や新人スタッフへ、次の施術後に使う言葉をそのまま確認できるから",
+  "saveReason": "言い換え表",
+  "hypothesis": "P4×型Cで、具体的な一言を見せるとshares÷reachが直近の同形式中央値を上回るかを、公開72時間以上で確かめる。",
+  "series": "店長の声かけ #01",
+  "source": "https://www.instagram.com/enovloom/",
+  "coverFile": "cover.jpg"
 }

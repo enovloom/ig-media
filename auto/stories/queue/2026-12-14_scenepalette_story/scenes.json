@@ -1,0 +1,14 @@
+{
+  "theme": "lantern",
+  "hook": [
+    "次回予約を促す前に",
+    "この一言だけ聞いて"
+  ],
+  "series": "施術後の一言 #01",
+  "coverTitle": "次回予約の一言",
+  "scene": 0,
+  "visualFormat": "scenepalette_v1",
+  "type": "story",
+  "storyLine": "18時の投稿で、振り返りの一言を紹介。",
+  "sourcePost": "2026-12-14-1800_studio_renkyuu"
+}

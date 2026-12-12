@@ -1,8 +1,8 @@
 {
   "type": "reel",
-  "template": "studio_chat",
+  "template": "scenepalette",
   "publishAt": "2026-12-13T22:00:00+09:00",
-  "approved": true,
+  "approved": false,
   "autoApprove": true,
   "media": [
     "video.mp4"
@@ -10,15 +10,29 @@
   "captionFile": "caption.txt",
   "thumbOffsetMs": 0,
   "brain": {
+    "painId": "P7",
+    "hookType": "B",
+    "shareReason": "スタッフに見せるだけで伝わる",
+    "shareReasonDetail": "教える担当スタッフへ、同じ場面と確認の順番を共有できるから",
+    "saveReason": "手順",
+    "hypothesis": "P7×型Bで、具体的な一言を見せるとshares÷reachが直近の同形式中央値を上回るかを、公開72時間以上で確かめる。",
+    "series": "施術後の現場 #01",
     "planner": "codex",
-    "theme": "不在時の連絡",
-    "hookType": "具体的な一言を先出し",
-    "length": "short",
-    "experiment": "E017_quote_first_20261212",
-    "variant": "quote_first",
-    "cta": "save",
-    "contentRevision": "2026-12-12-growth-recovery-v1",
-    "qualityBaseline": "2026-11-27-all-future-v1",
-    "hypothesis": "18秒5画面を維持し、冒頭から使える一言を表示すると離脱を減らせるか。題材・公開条件の差を残し、24/72時間以上で評価する。因果は未確定。"
-  }
+    "theme": "場面",
+    "experiment": "SP01_monitor_20261212",
+    "variant": "B",
+    "role": "場面",
+    "offerId": "scenepalette_monitor",
+    "cta": "dm_monitor",
+    "contentRevision": "2026-12-12-scenepalette-v1"
+  },
+  "painId": "P7",
+  "hookType": "B",
+  "shareReason": "スタッフに見せるだけで伝わる",
+  "shareReasonDetail": "教える担当スタッフへ、同じ場面と確認の順番を共有できるから",
+  "saveReason": "手順",
+  "hypothesis": "P7×型Bで、具体的な一言を見せるとshares÷reachが直近の同形式中央値を上回るかを、公開72時間以上で確かめる。",
+  "series": "施術後の現場 #01",
+  "source": "https://www.instagram.com/enovloom/",
+  "coverFile": "cover.jpg"
 }
