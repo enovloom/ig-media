@@ -1,0 +1,58 @@
+{
+  "hash": "6379474b62cfe1a2",
+  "files": {
+    "cover.jpg": "a0311b11c2d8855ede3082249a31bb6cd5da996da590d4e9b334c6a19b70a680",
+    "cover-b.jpg": "6a769f9ef951af9f1ccbfece47c9b1137aedee52e4123b6caa6568ed927e9360",
+    "slide-1.jpg": "a0311b11c2d8855ede3082249a31bb6cd5da996da590d4e9b334c6a19b70a680",
+    "slide-2.jpg": "2fe753521d499ae0925ef7975aaf3e67d70e4abe89083fc66367b180c6de3baf",
+    "slide-3.jpg": "d176b1a63051b7f02face9997654cdc7aaa626ff5bc51eb915386aa7aa8852ae",
+    "slide-4.jpg": "c63a3f3d6dbc6fcced66e747dd08de37331a5d08cd0d3a6aba39a4eddcee45fc",
+    "slide-5.jpg": "1212c7a36eba9f987ef484dc320f2eb90439e0a2966b40d98416e13875aa1ade",
+    "slide-6.jpg": "4548bf5d3cbf9a9045d4eff9df73d86789e1f6118837fdfdd0d110ca10eb8dd2"
+  },
+  "geometry": [
+    {
+      "name": "cover.jpg",
+      "width": 1080,
+      "height": 1350,
+      "safe": true
+    },
+    {
+      "name": "cover-b.jpg",
+      "width": 1080,
+      "height": 1350,
+      "safe": true
+    },
+    {
+      "name": "slide-2.jpg",
+      "width": 1080,
+      "height": 1350,
+      "safe": true
+    },
+    {
+      "name": "slide-3.jpg",
+      "width": 1080,
+      "height": 1350,
+      "safe": true
+    },
+    {
+      "name": "slide-4.jpg",
+      "width": 1080,
+      "height": 1350,
+      "safe": true
+    },
+    {
+      "name": "slide-5.jpg",
+      "width": 1080,
+      "height": 1350,
+      "safe": true
+    },
+    {
+      "name": "slide-6.jpg",
+      "width": 1080,
+      "height": 1350,
+      "safe": true
+    }
+  ],
+  "renderedAt": "2026-12-16T12:12:17.187Z"
+}

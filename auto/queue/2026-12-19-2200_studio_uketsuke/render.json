@@ -1,0 +1,75 @@
+{
+  "hash": "f7fefddd067e7e3f",
+  "duration": 12.799999999999999,
+  "coverMs": 0,
+  "files": {
+    "cover.jpg": "1356362b0efdcfac43b7d55e36155148532f07dcb68a0825c178ea44031b4123",
+    "cover-b.jpg": "5f862b7acadb8ab5eb4d866e31e94eb53c1275584447ea0362b30626f8973a33",
+    "frame-0.jpg": "e9db619333292ccb487f4909c688e88d5459923e57e1a869f27afddaccf32b28",
+    "frame-1.jpg": "6456ffba2949d5aa643447a4bb811dbc267d689c292706cc602cf890fc348f85",
+    "frame-2.jpg": "ef67bd895dc13e6d6f360ddddf3e7826a47f5d351c6e5f94f8f51ff3cd712c3e",
+    "frame-3.jpg": "b191e562c294d1833795bbeb98eeed61d5d41c89e41055240a975f55bdbe1230",
+    "frame-4.jpg": "e1829501b19952dda576d52300daee3c51faab42b369b54aa29165b607e3e808",
+    "frame-5.jpg": "08dd1405065fa11ebb515ae5a5a4c78d3390daf5e2ea14a36b67ba4a77c27ad7",
+    "intro-b.jpg": "3a346825a4dcc8f8150f71a9b8f5bf8d48969fb84e55d1954ad7463c5bf612a3",
+    "video.mp4": "ab6b298462839186dea766e601004002abd33aa4313f1eb4bfe2aeeb2d4013c1"
+  },
+  "geometry": [
+    {
+      "name": "cover.jpg",
+      "width": 1080,
+      "height": 1920,
+      "safe": true
+    },
+    {
+      "name": "cover-b.jpg",
+      "width": 1080,
+      "height": 1920,
+      "safe": true
+    },
+    {
+      "name": "frame-0.jpg",
+      "width": 1080,
+      "height": 1920,
+      "safe": true
+    },
+    {
+      "name": "frame-1.jpg",
+      "width": 1080,
+      "height": 1920,
+      "safe": true
+    },
+    {
+      "name": "frame-2.jpg",
+      "width": 1080,
+      "height": 1920,
+      "safe": true
+    },
+    {
+      "name": "frame-3.jpg",
+      "width": 1080,
+      "height": 1920,
+      "safe": true
+    },
+    {
+      "name": "frame-4.jpg",
+      "width": 1080,
+      "height": 1920,
+      "safe": true
+    },
+    {
+      "name": "frame-5.jpg",
+      "width": 1080,
+      "height": 1920,
+      "safe": true
+    },
+    {
+      "name": "intro-b.jpg",
+      "width": 1080,
+      "height": 1920,
+      "safe": true
+    }
+  ],
+  "audio": "silent",
+  "renderedAt": "2026-12-16T12:12:35.707Z"
+}
