@@ -2,8 +2,9 @@ name: autopost
 
 on:
   schedule:
-    # GitHub often skips or delays scheduled runs; asking every 5 minutes keeps posts closer to their time
-    - cron: '*/5 * * * *'
+    # UTC 09-14 = 18-23 JST. Check only during the delivery window.
+    # Avoid the top of the hour and common five-minute boundaries.
+    - cron: '2,13,28,43,53 9-14 * * *'
   workflow_dispatch:
 
 permissions:
@@ -19,6 +20,8 @@ jobs:
     timeout-minutes: 20
     steps:
       - uses: actions/checkout@v4
+        with:
+          ref: main
       - name: Publish due posts
         shell: pwsh
         env:
