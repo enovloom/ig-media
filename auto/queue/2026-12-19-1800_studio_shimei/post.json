@@ -1,0 +1,50 @@
+{
+  "type": "carousel",
+  "template": "scenepalette",
+  "publishAt": "2026-12-19T18:00:00+09:00",
+  "approved": false,
+  "autoApprove": true,
+  "media": [
+    "slide-1.jpg",
+    "slide-2.jpg",
+    "slide-3.jpg",
+    "slide-4.jpg",
+    "slide-5.jpg",
+    "slide-6.jpg"
+  ],
+  "captionFile": "caption.txt",
+  "brain": {
+    "painId": "P3",
+    "hookType": "B",
+    "shareReason": "スタッフに見せるだけで伝わる",
+    "shareReasonDetail": "新人と施術前の希望の聞き方をそのまま練習できるから",
+    "saveReason": "言い換え表",
+    "hypothesis": "指名の差を入口に施術前の一言を渡すと、公開72時間以降のシェア率が同枠のカルーセルの中央値を上回るか。",
+    "series": "施術後の一言 #02",
+    "planner": "codex",
+    "theme": "やり方",
+    "experiment": "SP02_conversation_20261219",
+    "variant": "B",
+    "role": "やり方",
+    "offerId": "scenepalette_sheet",
+    "cta": "dm_sheet",
+    "contentRevision": "2026-12-16-scenepalette-v2"
+  },
+  "painId": "P3",
+  "hookType": "B",
+  "shareReason": "スタッフに見せるだけで伝わる",
+  "shareReasonDetail": "新人と施術前の希望の聞き方をそのまま練習できるから",
+  "saveReason": "言い換え表",
+  "hypothesis": "指名の差を入口に施術前の一言を渡すと、公開72時間以降のシェア率が同枠のカルーセルの中央値を上回るか。",
+  "series": "施術後の一言 #02",
+  "source": "https://www.instagram.com/enovloom/",
+  "coverFile": "cover.jpg",
+  "altText": {
+    "slide-1.jpg": "施術店で会話する二人のイラスト。指名に悩む新人に、店長が言わない方がいいひと言。指名の差。",
+    "slide-2.jpg": "店長「もっと自分を売り込んでみて」。新人「何を話せばいいんですか？」 会話を増やしても、静かに休みたいお客様には負担かもしれません。",
+    "slide-3.jpg": "施術前の一言を一緒に考える。店長「ゆっくり休みたい方か、話したい方か、どう確かめてる？」 新人「いつも、こちらから話しかけていました」",
+    "slide-4.jpg": "次の一人にこう聞いてみる。「今日は静かに過ごされますか？ お話ししながらでも大丈夫です」 「少し眠りたいです」と返ってきたら、「ゆっくりお休みくださいね」。",
+    "slide-5.jpg": "続かないのは、決めたことが残らないから。施術後に、試した一言と返ってきた言葉をメモします。 次の出勤日に店長が聞くのは、「その返事を聞いて、どうした？」。",
+    "slide-6.jpg": "無料の振り返りシート、架空のお店の記入例。前回決めた一言、今日は静かに過ごされますか？。その一言、試せた？、できた。実際に起きたこと、「少し眠りたいです」と言われた。次の施術で試す一言、ゆっくりお休みくださいね。店長の欄、その返事を聞いて、どうした？。次に店長と話す日、次の出勤日の施術後。DMで「シート」と送ると手作業で届きます。"
+  }
+}

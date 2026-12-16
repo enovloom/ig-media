@@ -1,0 +1,63 @@
+{
+  "visualFormat": "scenepalette_v1",
+  "type": "reel",
+  "theme": "lantern",
+  "role": "声かけ",
+  "hook": [
+    "お会計で「急いでます」",
+    "受付で聞く一言は？"
+  ],
+  "series": "店長の声かけ #02",
+  "coverTitle": "聞き忘れを防ぐ",
+  "alternativeCoverTitle": "お会計で慌てない",
+  "alternativeHook": [
+    "お会計で慌てる前に",
+    "受付でこの一言"
+  ],
+  "scene": 0,
+  "audio": "silent",
+  "frames": [
+    {
+      "seconds": 1.8,
+      "lines": [
+        "「お帰りの時間、",
+        "決まってますか？」"
+      ]
+    },
+    {
+      "seconds": 2.2,
+      "lines": [
+        "新人「昨日は聞けたのに",
+        "今日は忘れました」"
+      ]
+    },
+    {
+      "seconds": 2.2,
+      "lines": [
+        "店長「受付票を渡す時に",
+        "聞いてみようか」"
+      ]
+    },
+    {
+      "seconds": 2.2,
+      "lines": [
+        "言う一言と、",
+        "言う場面をセットに。"
+      ]
+    },
+    {
+      "seconds": 2.8,
+      "lines": [
+        "DMで「モニター希望」と",
+        "一言ください。"
+      ]
+    },
+    {
+      "seconds": 1.6,
+      "lines": [
+        "次に受付票を",
+        "渡すときは…"
+      ]
+    }
+  ]
+}

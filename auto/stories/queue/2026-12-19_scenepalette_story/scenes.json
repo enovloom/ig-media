@@ -1,0 +1,14 @@
+{
+  "theme": "lantern",
+  "hook": [
+    "指名に悩む新人に、店長が",
+    "言わない方がいいひと言"
+  ],
+  "series": "施術後の一言 #02",
+  "coverTitle": "指名の差",
+  "scene": 1,
+  "visualFormat": "scenepalette_v1",
+  "type": "story",
+  "storyLine": "指名の差が気になる時、最初の一言をどう聞く？",
+  "sourcePost": "2026-12-19-1800_studio_shimei"
+}

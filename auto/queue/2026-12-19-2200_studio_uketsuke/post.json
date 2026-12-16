@@ -1,0 +1,38 @@
+{
+  "type": "reel",
+  "template": "scenepalette",
+  "publishAt": "2026-12-19T22:00:00+09:00",
+  "approved": false,
+  "autoApprove": true,
+  "media": [
+    "video.mp4"
+  ],
+  "captionFile": "caption.txt",
+  "thumbOffsetMs": 0,
+  "brain": {
+    "painId": "P1",
+    "hookType": "C",
+    "shareReason": "言い方の見本",
+    "shareReasonDetail": "受付担当と聞き忘れを防ぐ場面を共有できるから",
+    "saveReason": "手順",
+    "hypothesis": "指示より先に受付のセリフを出すと、72時間以降のスキップ率が同じ22時の声かけリール中央値を下回るか。",
+    "series": "店長の声かけ #02",
+    "planner": "codex",
+    "theme": "声かけ",
+    "experiment": "SP02_conversation_20261219",
+    "variant": "C",
+    "role": "声かけ",
+    "offerId": "scenepalette_monitor",
+    "cta": "dm_monitor",
+    "contentRevision": "2026-12-16-scenepalette-v2"
+  },
+  "painId": "P1",
+  "hookType": "C",
+  "shareReason": "言い方の見本",
+  "shareReasonDetail": "受付担当と聞き忘れを防ぐ場面を共有できるから",
+  "saveReason": "手順",
+  "hypothesis": "指示より先に受付のセリフを出すと、72時間以降のスキップ率が同じ22時の声かけリール中央値を下回るか。",
+  "series": "店長の声かけ #02",
+  "source": "https://www.instagram.com/enovloom/",
+  "coverFile": "cover.jpg"
+}
