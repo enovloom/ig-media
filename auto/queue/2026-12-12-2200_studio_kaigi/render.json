@@ -1,18 +1,18 @@
 {
-  "hash": "f1a956fde000d800",
-  "duration": 13,
+  "hash": "6e653d39b54460cc",
+  "duration": 14.799999999999997,
   "coverMs": 0,
   "files": {
-    "cover.jpg": "536ebc06db738e53401d88a7e4d17a4ea22c21aab6bfc1e34b3fe44bd8cc609d",
-    "cover-b.jpg": "b19124c26aa29c66410ab50ec1cf1889a6c5629ecf4bb1b03a187edff0d9fe85",
-    "frame-0.jpg": "ca349b27a3b32ea274bb2ed4cbf43d055f4b6cc9703b62592cff041a35ef7cf9",
-    "frame-1.jpg": "339129722c7aae2fad2b65140e8a6d6c31b1860fdd821d37a7279ce6464db205",
-    "frame-2.jpg": "f9c12bad3d51b4327a9aa90afd88119b83ea9922f38214a5006503b61f63890e",
-    "frame-3.jpg": "0534f3660c1e631dabcd0c24e8f88345e0815221dd59a93320ee264e61683fad",
-    "frame-4.jpg": "61dc6b657a3755374504313d87aef20bec788bd854dbfc47adace74a551a9d73",
-    "frame-5.jpg": "0d78647538bc6dd66714f2ff3a951c870197d8543282518ec66aedd446a3ca57",
-    "intro-b.jpg": "b74d78245830577f6ab407ca47fbb9d34ce2d4ef5023e7a43afec6924682295d",
-    "video.mp4": "9588e5adb9d2e70ddcc652f5003f7a3a1b3d3fcca7cd53c602b9e8af4946193c"
+    "cover.jpg": "b3526c1b0ce8737ae4279b2212b07b51e9b269aef78484ee3bbbcdf0cc3aa540",
+    "cover-b.jpg": "4fb992907cb82c53a0538c48e45ac450f59791fc0b84a2c00788750c653c2bde",
+    "frame-0.jpg": "875291338b946f1170e78ec951836e51a44a6f3df8783849741f3074fd8dec87",
+    "frame-1.jpg": "767b613cc8ddfb08c67a49a36752f2d137731055e1da54205f80b5f2fb6aa4b7",
+    "frame-2.jpg": "6fc29f46ec593bb422446282e562778e66da73f682276cd87c52ea5ec48b1486",
+    "frame-3.jpg": "504b9d4866068fc8828c624f75865ff48e2e6fb95894ea7d93721ad6f977c8c0",
+    "frame-4.jpg": "0c6918ec65644f9503a5ced8ec384f3dee4e173bff5561157052ae283682eb03",
+    "frame-5.jpg": "5e0444087fe2314551f489bd0acfc666de8b7b0c3f31660fed78746655c033f6",
+    "intro-b.jpg": "019ec6265bdbfe2f3dcb1d9b0e7f10b7a3b840515f16774e64a5f0d9344c9ee0",
+    "video.mp4": "f87c232b7cbc9e9d4f81503875afd9a855c2772ecc679e6e5884d48ac7aa5ee8"
   },
   "geometry": [
     {
@@ -71,5 +71,5 @@
     }
   ],
   "audio": "silent",
-  "renderedAt": "2026-12-12T22:20:35.086Z"
+  "renderedAt": "2026-12-16T05:02:21.594Z"
 }
