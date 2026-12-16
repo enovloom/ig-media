@@ -5,7 +5,7 @@ New-Item -ItemType Directory -Force "$temp/cloud", "$temp/queue", "$temp/auto/qu
 Copy-Item "$PSScriptRoot/../publish.ps1" "$temp/cloud/publish.ps1"
 @{apiVersion='v26.0';igUserId='test-user';pagesBaseUrl='https://example.invalid';lateLimitHours=12} | ConvertTo-Json | Set-Content "$temp/cloud/config.json"
 @{postsPerDay=2} | ConvertTo-Json | Set-Content "$temp/brain/settings.json"
-$when=[DateTimeOffset]::UtcNow.AddMinutes(-1).ToString('o')
+$when=[DateTimeOffset]::UtcNow.ToString('o')
 function Add-Post($root,$id,$post) {
  New-Item -ItemType Directory -Force "$root/$id" | Out-Null
  $post.publishAt=$when; $post.approved=$true; $post.captionFile='caption.txt'
@@ -27,14 +27,16 @@ function global:Invoke-RestMethod {
   $global:Requests.Add(@{uri=$Uri;body=$b})
   return @{id="test-$($global:Requests.Count)"}
  }
- if ($Uri -match 'fields=username') {return @{username='enovloom-test'}}
+ if ($Uri -match 'fields=username') {return @{username='enovloom'}}
  if ($Uri -match 'fields=status_code') {return @{status_code='FINISHED'}}
  if ($Uri -match 'fields=permalink') {return @{permalink='https://example.invalid/published'}}
  throw "Unexpected HTTP request: $Uri"
 }
 function global:Invoke-WebRequest {param($Uri,$Method,$TimeoutSec,[switch]$SkipHttpErrorCheck);return @{StatusCode=200}}
 $oldToken=$env:IG_PAGE_TOKEN; $oldDry=$env:AUTOPOST_DRY_RUN
+$oldActions=$env:GITHUB_ACTIONS
 try {
+ $env:GITHUB_ACTIONS=''
  $env:IG_PAGE_TOKEN='test-not-secret';$env:AUTOPOST_DRY_RUN=''
  & "$temp/cloud/publish.ps1"
  $feed=Get-Content "$temp/queue/state.json" -Raw|ConvertFrom-Json -AsHashtable
@@ -65,6 +67,7 @@ try {
  $global:LASTEXITCODE=0
  Write-Host 'PASS: two-feed/one-story daily caps and previous-day deferral without API calls or state edits'
 } finally {
+ $env:GITHUB_ACTIONS=$oldActions
  $env:IG_PAGE_TOKEN=$oldToken;$env:AUTOPOST_DRY_RUN=$oldDry
  Remove-Item Function:global:Invoke-RestMethod,Function:global:Invoke-WebRequest
  Remove-Item -Recurse -Force $temp

@@ -7,6 +7,11 @@
 $ErrorActionPreference = 'Stop'
 $dry = [bool]$env:AUTOPOST_DRY_RUN
 $repo  = Split-Path $PSScriptRoot -Parent
+$remoteLedger = -not $dry -and $env:GITHUB_ACTIONS -eq 'true'
+if ($remoteLedger) {
+  . (Join-Path $PSScriptRoot 'publication-ledger.ps1')
+  Sync-PublicationLedger
+}
 $cfg   = Get-Content (Join-Path $PSScriptRoot 'config.json') -Raw | ConvertFrom-Json
 $api   = "https://graph.facebook.com/$($cfg.apiVersion)"
 $token = $env:IG_PAGE_TOKEN
@@ -22,12 +27,19 @@ $now = [DateTimeOffset]::UtcNow
 $late = [TimeSpan]::FromHours([double]$cfg.lateLimitHours)
 $settingsFile = Join-Path $repo 'brain/settings.json'
 $policy = if (Test-Path $settingsFile) { Get-Content $settingsFile -Raw | ConvertFrom-Json } else { $null }
+if ($policy.paused -eq $true) { Write-Host 'Posting paused in settings'; return }
+if ($remoteLedger -and ($policy.paused -ne $false -or $policy.postsPerDay -notin @(1,2))) {
+  throw 'Cannot verify publication settings'
+}
 $dailyCap = if ($policy.postsPerDay) { [int]$policy.postsPerDay } else { 4 }
 $jst = [TimeSpan]::FromHours(9)
 $today = $now.ToOffset($jst).ToString('yyyy-MM-dd')
 function Published-Today($events) {
   $count = 0
   foreach ($event in $events.Values) {
+    if ($event.status -eq 'publishing' -and $event.startedAt) {
+      if (([DateTimeOffset]$event.startedAt).ToOffset($jst).ToString('yyyy-MM-dd') -eq $today) { $count++ }
+    }
     if ($event.status -eq 'published') {
       if (-not $event.postedAt) { throw 'Published entry missing postedAt; daily limit cannot be verified' }
       $posted = [DateTimeOffset]$event.postedAt
@@ -38,10 +50,11 @@ function Published-Today($events) {
 }
 
 function Save-State {
-  $feedState | ConvertTo-Json -Depth 8 | Set-Content $stateFile -Encoding utf8
-  if ($storyState.Count -gt 0) {
+  if ($item.Media -eq 'auto/stories/media') {
     New-Item -ItemType Directory -Force (Split-Path $storyStateFile) | Out-Null
     $storyState | ConvertTo-Json -Depth 8 | Set-Content $storyStateFile -Encoding utf8
+  } else {
+    $feedState | ConvertTo-Json -Depth 8 | Set-Content $stateFile -Encoding utf8
   }
 }
 function Log([string]$m) { Write-Host ("{0:yyyy-MM-dd HH:mm} {1}" -f [DateTimeOffset]::UtcNow.ToOffset([TimeSpan]::FromHours(9)), $m) }
@@ -69,6 +82,7 @@ function Wait-Url([string]$url) {
 
 if (-not $dry) {
   $me = IG GET "$($cfg.igUserId)?fields=username"
+  if ($me.username -ne 'enovloom') { throw 'Unexpected Instagram account' }
   Log "account @$($me.username)"
 }
 if (-not (Test-Path $queue)) { New-Item -ItemType Directory $queue | Out-Null }
@@ -102,6 +116,10 @@ foreach ($item in ($items | Sort-Object { $_.Dir.Name })) {
   if ($e -and $e.status -in @('published', 'publishing', 'missed', 'failed')) {
     if (-not ($e.status -eq 'missed' -and $e.scheduledFor -ne $slot)) { continue }
   }
+  if ($e -and ($e.attempts -gt 0 -or $e.containerId -or $e.mediaId -or $e.error)) {
+    Log "$($id): previous attempt needs review, no automatic retry"
+    continue
+  }
   if ($dry) { Log ("{0}: {1} at {2:yyyy-MM-dd HH:mm} JST from {3}" -f $id, $(if ($at -gt $now) { 'scheduled' } else { 'due now' }), $at.ToOffset([TimeSpan]::FromHours(9)), $item.Media); continue }
   if ($at -gt $now) { continue }
   # Do not turn a missed evening into an off-slot post on the following morning.
@@ -116,6 +134,7 @@ foreach ($item in ($items | Sort-Object { $_.Dir.Name })) {
   if (-not $e) { $e = @{ attempts = 0 }; $state[$id] = $e }
   if ($now - $at -gt $late) { $e.status = 'missed'; $e.scheduledFor = $slot; Save-State; Log "$($id): missed (more than $($cfg.lateLimitHours)h late)"; $failed = $true; continue }
 
+  $claimStarted = $false
   try {
     $e.attempts = [int]$e.attempts + 1
     $caption = (Get-Content (Join-Path $dir.FullName $p.captionFile) -Raw).Trim()
@@ -154,16 +173,26 @@ foreach ($item in ($items | Sort-Object { $_.Dir.Name })) {
     if ($at.ToOffset($jst).ToString('yyyy-MM-dd') -ne $today -or (Published-Today $state) -ge $limit) {
       throw 'Publication deferred: JST day or daily capacity changed while processing'
     }
-    # mark before publishing so a crash can never cause a double post
-    $e.status = 'publishing'; $e.containerId = $container; Save-State
+    if (-not $container) { throw 'Missing Instagram container ID' }
+    $claimStarted = $true
+    $e.status = 'publishing'; $e.containerId = $container
+    $e.startedAt = [DateTimeOffset]::UtcNow.ToString('o')
+    $e.scheduledFor = $slot
+    Save-State
+    if ($remoteLedger) { Write-PublicationLedger 'publishing' ($item.Media -eq 'auto/stories/media') }
     $mediaId = (IG POST "$ig/media_publish" @{ creation_id = $container }).id
+    if (-not $mediaId) { throw 'Missing Instagram publication ID' }
     $e.status = 'published'; $e.mediaId = $mediaId; $e.postedAt = [DateTimeOffset]::UtcNow.ToString('o'); $e.Remove('error')
     try { $e.permalink = (IG GET "$($mediaId)?fields=permalink").permalink } catch {}
     Save-State
     Log "$($id): published $($e.permalink)"
+    if ($remoteLedger) { Write-PublicationLedger 'published' ($item.Media -eq 'auto/stories/media') }
   } catch {
+    if ($remoteLedger -and $claimStarted) {
+      throw "$($id): publication or ledger update uncertain. Check the live account and logs. Do not resend."
+    }
     $msg = $_.ErrorDetails.Message; if (-not $msg) { $msg = $_.Exception.Message }
-    if ($e.status -ne 'publishing') { $e.error = $msg; if ($e.attempts -ge 3) { $e.status = 'failed' } }
+    if ($e.status -ne 'publishing') { $e.error = 'Preparation failed. Inspect the run before recovery.'; $e.status = 'failed' }
     Save-State
     Log "$($id): error: $msg"
     $failed = $true
