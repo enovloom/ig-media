@@ -2,19 +2,19 @@
   "visualFormat": "scenepalette_v1",
   "theme": "lantern",
   "hook": [
-    "施術後の会議を始める前に",
-    "この一言だけ聞いて"
+    "施術後「何かある？」",
+    "全員「特にないです」"
   ],
   "series": "店長の振り返り #02",
-  "coverTitle": "店長だけの会議",
-  "alternativeCoverTitle": "スタッフが話さない",
+  "coverTitle": "会議の最初の一言",
+  "alternativeCoverTitle": "新人が話せる質問",
   "alternativeHook": [
-    "施術後の会議が始まったら",
-    "まず、この一言を聞いて"
+    "施術後の会議で",
+    "店長が話し出す前に"
   ],
   "scene": 1,
   "audio": "silent",
   "type": "story",
   "role": "story",
-  "storyLine": "18時の投稿で、スタッフが話す順番を紹介。"
+  "storyLine": "「今日、返事に迷った一言は？」から始めてみる。"
 }
