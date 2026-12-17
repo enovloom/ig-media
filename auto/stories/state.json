@@ -14,5 +14,12 @@
     "mediaId": "18118604858272335",
     "containerId": "17884591104675689",
     "postedAt": "2026-12-16T11:49:43.8657501+00:00"
+  },
+  "2026-12-14_scenepalette_story": {
+    "scheduledFor": "2026-12-17T09:00:00Z",
+    "attempts": 1,
+    "containerId": "17884763703675689",
+    "startedAt": "2026-12-17T10:09:03.3487199+00:00",
+    "status": "publishing"
   }
 }
