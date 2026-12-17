@@ -1093,10 +1093,13 @@
     "postedAt": "2026-12-16T11:50:35.6517585+00:00"
   },
   "2026-12-14-1800_studio_renkyuu": {
-    "scheduledFor": "2026-12-17T09:00:00Z",
     "attempts": 1,
+    "status": "published",
+    "permalink": "https://www.instagram.com/p/DhC7juMGlz4/",
     "containerId": "17884764036675689",
-    "startedAt": "2026-12-17T10:09:40.0925970+00:00",
-    "status": "publishing"
+    "scheduledFor": "2026-12-17T09:00:00Z",
+    "postedAt": "2026-12-17T10:09:46.8452861+00:00",
+    "mediaId": "18132139261918867",
+    "startedAt": "2026-12-17T10:09:40.0925970+00:00"
   }
 }
