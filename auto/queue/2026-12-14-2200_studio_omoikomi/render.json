@@ -1,18 +1,20 @@
 {
-  "hash": "bdd5db1ff19b2a2d",
-  "duration": 19,
+  "hash": "132bb46e642e0ae2",
+  "duration": 20.2,
   "coverMs": 0,
   "files": {
-    "cover.jpg": "5fd0271c928906c2ebcd77e7420de139eeb0eb2059d97ef97c0d6d33507831d3",
-    "cover-b.jpg": "91031c976e3ccd943fae9747e7e16d74a323784a48835f95022ea8443e82f79a",
-    "frame-0.jpg": "3f9921e02e8364482125c87e3562747e147073c723423bd3dd37d81c1cb4201a",
-    "frame-1.jpg": "60e24b58b090057770fcb4b45a2f586e172411f224f8616344f22448f0829752",
-    "frame-2.jpg": "cf9bdc3eb725dc06171be18f42f41c39fe70b83f8b058e556211f6aded79bef3",
-    "frame-3.jpg": "15de5df1dadb504001eb4d0400173bbd2d8491456f77fef3c8704a86e932854c",
-    "frame-4.jpg": "1be4ce5c1129be5a65e9c079eef7a21c25c35610027903d71fbeeac415d5d193",
-    "frame-5.jpg": "492af16b4d80d01bf2cb9fc66a387e3dbcbd187fb30388b9e3df010b67ee86d8",
-    "intro-b.jpg": "83060533850b4cbd7f142ef4baebee6e2f1c2461d59891ca12cb5a666b0b7e30",
-    "video.mp4": "1a5a77cae2c5d876e8149d8a0c7a1cdbc31dd3c289543da88b39f57611c98af5"
+    "cover.jpg": "beee8bb5f4fbfe184fe186815e52572b52aa51e92ccb611f3cfe5e18ee549b80",
+    "cover-b.jpg": "8fb5013fe39b561b905b865d1c51fb53301aeb33690448e1add8879837aa8100",
+    "frame-0.jpg": "49e6744575612daf171229cc4516a914c0e73ac0c251ca59f8c19aac2e263d75",
+    "frame-1.jpg": "603d01339d746731509f597772e90cdb8047a5cebf4922c6b062950303e9a5bb",
+    "frame-2.jpg": "a025d78d0ad8a101a726f1647d6effe2f5b28f738b881e310c5723f9c26f6736",
+    "frame-3.jpg": "209935d398ad2e9fb6ae1b758bdf6b6aaf45d220a8f1e15a26c0f6f6a07b346e",
+    "frame-4.jpg": "0e2b95e2d894eb847c0253f00b8e8ec3fdecd12eeba37d8f590a941d58903f89",
+    "frame-5.jpg": "c48c47c878d431106d11673b1e843edfd60c9cdf4ce4bfc6d23040cf2636d475",
+    "frame-6.jpg": "9c3022d16529c088ee58fec1d5622af60eebb53b0502f2dcc1a527cdb90edd4b",
+    "frame-7.jpg": "60d44fb903bef9fb91e506b83b9c4de8fa33d081aea5a4eb89fd5961e4466aba",
+    "intro-b.jpg": "3d8c662339b71a9c1c236d21d4a0acd701cbf36e255546dabb3e9a75f0788e81",
+    "video.mp4": "5d398f9dc7a5ad693c6942d0b8934855778e8ea50ced07453ddd6e229edc0a2d"
   },
   "geometry": [
     {
@@ -64,6 +66,18 @@
       "safe": true
     },
     {
+      "name": "frame-6.jpg",
+      "width": 1080,
+      "height": 1920,
+      "safe": true
+    },
+    {
+      "name": "frame-7.jpg",
+      "width": 1080,
+      "height": 1920,
+      "safe": true
+    },
+    {
       "name": "intro-b.jpg",
       "width": 1080,
       "height": 1920,
@@ -71,5 +85,5 @@
     }
   ],
   "audio": "silent",
-  "renderedAt": "2026-12-16T12:11:51.274Z"
+  "renderedAt": "2026-12-17T13:31:12.097Z"
 }

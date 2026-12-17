@@ -1,0 +1,96 @@
+{
+  "hash": "95be9df2f09ea7fd",
+  "duration": 20.2,
+  "coverMs": 0,
+  "files": {
+    "cover.jpg": "9782b2261d1e0310582bd2a0f21ef3a61b1862cc276084914072cd11be351bd1",
+    "cover-b.jpg": "1e0643b064142fe4c6b9b22060c8d0337eaf0f588a775032c7d24c23e492ad55",
+    "frame-0.jpg": "860e74f1577705bc4652ecc4f5ffca0c3cc43b3ecff64448d660e5c4c9a19629",
+    "frame-1.jpg": "d7a67b818fcedaa8e5aee95ea5be26b4758f4d2d6c7187ace785d62fabf266b0",
+    "frame-2.jpg": "edbf9db4ae93b3f121733eda14ba9de129df37bdaf19b5e213a392e6fe6d74fb",
+    "frame-3.jpg": "8c6445cffd833f3a7dc16f288f0ad0acf089aea77d5a1ad30e5d91cf36fd39d6",
+    "frame-4.jpg": "75d6a0853f18ba15be1ece0e361ec6ad6a6501c64128e304fc40d65f58e414d3",
+    "frame-5.jpg": "99d0e9e991effe00b882023e390dd90a4a68af004c6936ec21a829b89ea55b28",
+    "frame-6.jpg": "ca5b5761bf6ed2fd33a6586f2c526c2f95988d9d18de5d30fe9050d51f442d96",
+    "frame-7.jpg": "2c3b755e407cf2dcac82345b4b893a37ba5fe3e78aaa4b434bd8672d840a53de",
+    "frame-8.jpg": "581404305bdf050181bd1c17ebe3eff9e9c05fe78c9ba96789f0b21b00321e8f",
+    "intro-b.jpg": "ad219572efac646c90fb6e4017c63e9713645b24dbc04a3151c9740b4dd9dd72",
+    "video.mp4": "04b7f6e7b831332fad364ad06eba3f983d4af4711c364303a8c8fb1dd796cbcb"
+  },
+  "geometry": [
+    {
+      "name": "cover.jpg",
+      "width": 1080,
+      "height": 1920,
+      "safe": true
+    },
+    {
+      "name": "cover-b.jpg",
+      "width": 1080,
+      "height": 1920,
+      "safe": true
+    },
+    {
+      "name": "frame-0.jpg",
+      "width": 1080,
+      "height": 1920,
+      "safe": true
+    },
+    {
+      "name": "frame-1.jpg",
+      "width": 1080,
+      "height": 1920,
+      "safe": true
+    },
+    {
+      "name": "frame-2.jpg",
+      "width": 1080,
+      "height": 1920,
+      "safe": true
+    },
+    {
+      "name": "frame-3.jpg",
+      "width": 1080,
+      "height": 1920,
+      "safe": true
+    },
+    {
+      "name": "frame-4.jpg",
+      "width": 1080,
+      "height": 1920,
+      "safe": true
+    },
+    {
+      "name": "frame-5.jpg",
+      "width": 1080,
+      "height": 1920,
+      "safe": true
+    },
+    {
+      "name": "frame-6.jpg",
+      "width": 1080,
+      "height": 1920,
+      "safe": true
+    },
+    {
+      "name": "frame-7.jpg",
+      "width": 1080,
+      "height": 1920,
+      "safe": true
+    },
+    {
+      "name": "frame-8.jpg",
+      "width": 1080,
+      "height": 1920,
+      "safe": true
+    },
+    {
+      "name": "intro-b.jpg",
+      "width": 1080,
+      "height": 1920,
+      "safe": true
+    }
+  ],
+  "audio": "silent",
+  "renderedAt": "2026-12-17T13:32:19.996Z"
+}
