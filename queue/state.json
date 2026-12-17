@@ -1091,5 +1091,12 @@
     "mediaId": "18148582927593994",
     "containerId": "17884591455675689",
     "postedAt": "2026-12-16T11:50:35.6517585+00:00"
+  },
+  "2026-12-14-1800_studio_renkyuu": {
+    "scheduledFor": "2026-12-17T09:00:00Z",
+    "attempts": 1,
+    "containerId": "17884764036675689",
+    "startedAt": "2026-12-17T10:09:40.0925970+00:00",
+    "status": "publishing"
   }
 }
