@@ -1,9 +1,9 @@
 {
-  "hash": "b6da3a6a820feaaf",
+  "hash": "b3de9d2795cec6b9",
   "files": {
-    "cover.jpg": "3d5b700a64f513c778c12a6a7b457eae2623785bcab487c8e6d632b4d16fea01",
-    "cover-b.jpg": "b6ef0abf26fc19973119fb7869c51550a6005ac67496f1550f886bdb0ab79270",
-    "story.jpg": "5aa444c0283ebd102199db053716d4f225594e92af1b2dcf0eb5df79e8025450"
+    "cover.jpg": "b2341b022dc4201ac0d94fbf88268bc8f8e4dc879451d8556ebea5bf5e7ef148",
+    "cover-b.jpg": "ae8c08633f8bbbc3520b40ce26d52b8890ba4aa75a1040c159a3ee999840473f",
+    "story.jpg": "e030c740985a39bf840369ed7709c3a1e58fe51ffacce527f8968cbaa7126000"
   },
   "geometry": [
     {
@@ -25,5 +25,5 @@
       "safe": true
     }
   ],
-  "renderedAt": "2026-12-12T22:21:40.255Z"
+  "renderedAt": "2026-12-17T22:41:53.150Z"
 }
