@@ -31,7 +31,9 @@ for (const { queue, media } of roots) for (const id of fs.readdirSync(queue).sor
   const source = read(scenes);
   let prepared = false, scenepalette = false;
   try { prepared = JSON.parse(source).visualFormat === 'prepared_v1'; scenepalette=JSON.parse(source).visualFormat==='scenepalette_v1'; } catch { /* renderer reports invalid JSON */ }
-  const spEngine=['render-scenepalette.mjs','scenepalette-spec.mjs'].map(f=>read(path.join(studio,f))).join('\n')+['assets/scenepalette/clinic-scenes.png','assets/scenepalette/lantern.png','fonts/NotoSansJP.ttf'].map(f=>crypto.createHash('sha256').update(fs.readFileSync(path.join(studio,f))).digest('hex')).join('');
+  const spAssets = ['assets/scenepalette/clinic-scenes.png','assets/scenepalette/lantern.png','fonts/NotoSansJP.ttf'];
+  const assetHashes = Object.fromEntries(spAssets.map(f=>[f,crypto.createHash('sha256').update(fs.readFileSync(path.join(studio,f))).digest('hex')]));
+  const spEngine=['render-scenepalette.mjs','scenepalette-spec.mjs'].map(f=>read(path.join(studio,f))).join('\n')+spAssets.map(f=>assetHashes[f]).join('');
   const selectedEngine = scenepalette ? spEngine : prepared ? read(path.join(studio, 'render-prepared.mjs')) : engine;
   const hash = crypto.createHash('sha256').update(source + selectedEngine).digest('hex').slice(0, 16);
   const recordFile = path.join(dir, 'render.json');
@@ -52,7 +54,7 @@ for (const { queue, media } of roots) for (const id of fs.readdirSync(queue).sor
     post.thumbOffsetMs = info.coverMs;
     if (post.autoApprove) post.approved = true;
     fs.writeFileSync(postFile, JSON.stringify(post, null, 2) + '\n');
-    fs.writeFileSync(recordFile, JSON.stringify({ hash, duration: info.duration, coverMs: info.coverMs, files:info.files, geometry:info.geometry, audio:info.audio, renderedAt: new Date().toISOString() }, null, 2) + '\n');
+    fs.writeFileSync(recordFile, JSON.stringify({ hash, assetHashes: scenepalette ? assetHashes : undefined, duration: info.duration, coverMs: info.coverMs, files:info.files, geometry:info.geometry, audio:info.audio, renderedAt: new Date().toISOString() }, null, 2) + '\n');
     rendered.push(id);
   } catch (e) {
     const msg = String(e.stderr || e.message).trim().slice(0, 2000);

@@ -25,6 +25,10 @@ function text(lines,top){const size=Math.min(76,Math.floor(790/Math.max(...lines
 async function shot(name,content,height=1920,extra=''){
  await page.setViewportSize({width:1080,height});await page.setContent(html(content,height,extra));await page.evaluate(async()=>{await document.fonts.load('850 76px JP');await document.fonts.ready;});
  const bad=await page.evaluate((h)=>[...document.querySelectorAll('.text,.body,.panel,.sheet,.sheetCta,.pain,footer,.series,.disclosure')].flatMap(e=>{const r=e.getBoundingClientRect();const issues=[];if(e.scrollWidth>e.clientWidth+2)issues.push(e.textContent);if(h===1920&&(r.top<192||r.bottom>1440||r.right>918))issues.push('unsafe: '+e.textContent);if(r.bottom>h)issues.push('bottom: '+e.textContent);if(h===1350&&e.classList.contains('body')&&r.bottom>1100)issues.push('body overlaps footer: '+e.textContent);return issues;}),height);
+ if (name==='cover.jpg'||name==='cover-b.jpg') {
+  const gap=await page.evaluate(()=>document.querySelector('.cover .art').getBoundingClientRect().top-document.querySelector('.cover .text').getBoundingClientRect().bottom);
+  if (gap<12) bad.push('insufficient spacing below cover text');
+ }
  if(bad.length)throw Error(name+': '+bad.join(' / '));
  await page.screenshot({path:path.join(out,name),type:'jpeg',quality:94});files[name]=crypto.createHash('sha256').update(fs.readFileSync(path.join(out,name))).digest('hex');geometry.push({name,width:1080,height,safe:true});
 }
@@ -33,7 +37,8 @@ try{
  // Two cover/first-frame alternatives are review assets, never extra queue items.
  for(const [i,title] of [s.coverTitle,s.alternativeCoverTitle||s.coverTitle].entries()){
   const reelCover=s.type==='reel';
-  const coverCss=reelCover?'.cover .series{top:300px}.cover .rule{top:362px}.cover .text{top:400px}.cover .art{top:650px;height:300px}.cover .pain{left:80px;top:1010px;width:810px}.cover .disclosure{top:1230px}.cover footer{top:1310px}':'';
+  // Leave room below two lines at the maximum title size on 4:5 covers.
+  const coverCss=reelCover?'.cover .series{top:300px}.cover .rule{top:362px}.cover .text{top:400px}.cover .art{top:650px;height:300px}.cover .pain{left:80px;top:1010px;width:810px}.cover .disclosure{top:1230px}.cover footer{top:1310px}':'.cover .text{top:252px;line-height:1.30}.cover .art{top:475px}';
   await shot(i?'cover-b.jpg':'cover.jpg',`<div class="cover">${series}${text(s.hook)}${illustration(s.scene)}<div class="pain" style="font-size:${Math.min(86,Math.floor((reelCover?790:870)/[...title].length))}px">${esc(title)}</div>${label}${footer}</div>`,reelCover?1920:1350,coverCss);
  }
  if(s.type==='reel'){
