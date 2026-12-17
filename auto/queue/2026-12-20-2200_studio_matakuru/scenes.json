@@ -1,0 +1,93 @@
+{
+  "visualFormat": "scenepalette_v1",
+  "type": "reel",
+  "theme": "lantern",
+  "role": "場面",
+  "series": "施術後の現場 #02",
+  "hook": [
+    "次回予約「また来るわ」",
+    "その直前、何て聞いた？"
+  ],
+  "alternativeHook": [
+    "次回予約を振り返る前に",
+    "ひとつ前のセリフを聞く"
+  ],
+  "coverTitle": "断られたのかな？",
+  "alternativeCoverTitle": "そのひとつ前は？",
+  "scene": 2,
+  "audio": "silent",
+  "frames": [
+    {
+      "seconds": 1.8,
+      "lines": [
+        "「また来るわ」って、",
+        "断られました。"
+      ],
+      "scene": 2
+    },
+    {
+      "seconds": 2.0,
+      "lines": [
+        "店長「そのひとつ前、",
+        "何て聞いた？」"
+      ],
+      "scene": 1
+    },
+    {
+      "seconds": 2.3,
+      "lines": [
+        "新人「来週も同じ時間で",
+        "いいですか？ って」"
+      ],
+      "scene": 2
+    },
+    {
+      "seconds": 2.3,
+      "lines": [
+        "店長「来週がいいかは",
+        "まだ聞いてないね」"
+      ],
+      "scene": 1
+    },
+    {
+      "seconds": 2.4,
+      "lines": [
+        "新人「次は、こう",
+        "聞いてみます」"
+      ],
+      "scene": 0
+    },
+    {
+      "seconds": 2.9,
+      "lines": [
+        "「次のご予約について、",
+        "今お話ししますか？」"
+      ],
+      "scene": 2
+    },
+    {
+      "seconds": 2.4,
+      "lines": [
+        "翌日、店長「どんな",
+        "返事があった？」"
+      ],
+      "scene": 1
+    },
+    {
+      "seconds": 2.5,
+      "lines": [
+        "DMで「モニター希望」と",
+        "一言ください。"
+      ],
+      "scene": 0
+    },
+    {
+      "seconds": 1.6,
+      "lines": [
+        "「断られた」と思った",
+        "あの一言は…"
+      ],
+      "scene": 2
+    }
+  ]
+}

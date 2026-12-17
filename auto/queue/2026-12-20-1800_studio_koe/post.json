@@ -1,0 +1,50 @@
+{
+  "type": "carousel",
+  "template": "scenepalette",
+  "publishAt": "2026-12-20T18:00:00+09:00",
+  "approved": false,
+  "autoApprove": true,
+  "media": [
+    "slide-1.jpg",
+    "slide-2.jpg",
+    "slide-3.jpg",
+    "slide-4.jpg",
+    "slide-5.jpg",
+    "slide-6.jpg"
+  ],
+  "captionFile": "caption.txt",
+  "brain": {
+    "painId": "P4",
+    "hookType": "B",
+    "shareReason": "スタッフに見せるだけで伝わる",
+    "shareReasonDetail": "先輩が新人に声量を注意する前に、その場で一緒に試す練習を再現できる。",
+    "saveReason": "手順",
+    "hypothesis": "立ち位置を変える実演を載せると、公開72時間以上の同形式で保存率とプロフィール訪問率が上がるか。",
+    "series": "店長の声かけ #03",
+    "planner": "codex",
+    "theme": "やり方",
+    "experiment": "SP04_manager_practice",
+    "variant": "B",
+    "role": "やり方",
+    "offerId": "scenepalette_sheet",
+    "cta": "dm_sheet",
+    "contentRevision": "2026-12-17-dialogue"
+  },
+  "painId": "P4",
+  "hookType": "B",
+  "shareReason": "スタッフに見せるだけで伝わる",
+  "shareReasonDetail": "先輩が新人に声量を注意する前に、その場で一緒に試す練習を再現できる。",
+  "saveReason": "手順",
+  "hypothesis": "立ち位置を変える実演を載せると、公開72時間以上の同形式で保存率とプロフィール訪問率が上がるか。",
+  "series": "店長の声かけ #03",
+  "source": "https://www.instagram.com/enovloom/",
+  "coverFile": "cover.jpg",
+  "altText": {
+    "slide-1.jpg": "店長とスタッフのイラスト。施術後「声、小さいよ」。新人が黙ったら？ 声量を注意する前に。",
+    "slide-2.jpg": "店長「もっと大きな声で」新人「すみません…」。施術後、荷物の場所をご案内した場面。 お客様は「え？」と聞き返しました。声の大きさだけが理由でしょうか。",
+    "slide-3.jpg": "「私がお客様役やるね」立ち位置を再現する。新人「お荷物はこちらです」 店長「今、私の後ろから声をかけてたね。正面からだとどうだろう？」",
+    "slide-4.jpg": "声の大きさはそのまま。立つ場所だけ変える。新人「お荷物はこちらです」 店長「今は顔も見えたね。次のお客様の反応を一緒に見てみよう」",
+    "slide-5.jpg": "続かないのは、決めたことが残らないから。今日のメモは「正面から荷物をご案内する」の一行。 明日の施術後、店長は「どこから声をかけた？ お客様の反応は？」と聞きます。",
+    "slide-6.jpg": "無料の振り返りシート。記入例・架空のお店。前回決めた一言は「お荷物はこちらです」。その一言、試せた？は「できた」。実際に起きたことは「お客様が振り向いて、うなずいた」。次の施術で試す一言は「お荷物はこちらです（正面から）」。店長の欄は「どの位置から声をかけた？」。次に店長と話す日は「明日の最初の施術後」。DMで「シート」と送ると手作業でお届けします。"
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "theme": "lantern",
+  "hook": [
+    "施術後「声、小さいよ」",
+    "新人が黙ったら？"
+  ],
+  "series": "店長の声かけ #03",
+  "coverTitle": "声量を注意する前に",
+  "scene": 1,
+  "visualFormat": "scenepalette_v1",
+  "alternativeCoverTitle": "黙った新人に何と聞く",
+  "type": "story",
+  "storyLine": "声の大きさは同じ。立つ場所を変えたら？",
+  "sourcePost": "2026-12-20-1800_studio_koe"
+}
