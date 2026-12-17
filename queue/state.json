@@ -1103,10 +1103,13 @@
     "startedAt": "2026-12-17T10:09:40.092597+00:00"
   },
   "2026-12-13-2200_studio_yasumi": {
-    "scheduledFor": "2026-12-17T13:00:00Z",
+    "startedAt": "2026-12-17T14:11:13.4525924+00:00",
     "attempts": 1,
-    "status": "publishing",
+    "permalink": "https://www.instagram.com/reel/DhDXJryAtc2/",
+    "postedAt": "2026-12-17T14:11:26.8463749+00:00",
+    "mediaId": "18144151420729140",
     "containerId": "17884808286675689",
-    "startedAt": "2026-12-17T14:11:13.4525924+00:00"
+    "scheduledFor": "2026-12-17T13:00:00Z",
+    "status": "published"
   }
 }
