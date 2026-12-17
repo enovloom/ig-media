@@ -1,9 +1,14 @@
 {
-  "hash": "6379474b62cfe1a2",
+  "hash": "ae0b01d51a48e546",
+  "assetHashes": {
+    "assets/scenepalette/clinic-scenes.png": "e5d1a78fbf78fe16c5147e95ba314e263a617d554d7c3126bee42c6f4eed8c20",
+    "assets/scenepalette/lantern.png": "1d25cf9f2b1a7217f8b04e3cb8d85a116347fe0c62acda6d163c6b22639ace40",
+    "fonts/NotoSansJP.ttf": "c2f3b4d463500a2ddcd3849cded1fceeb9fd6d1c32e6cbecd568453ba50fc68f"
+  },
   "files": {
-    "cover.jpg": "a0311b11c2d8855ede3082249a31bb6cd5da996da590d4e9b334c6a19b70a680",
-    "cover-b.jpg": "6a769f9ef951af9f1ccbfece47c9b1137aedee52e4123b6caa6568ed927e9360",
-    "slide-1.jpg": "a0311b11c2d8855ede3082249a31bb6cd5da996da590d4e9b334c6a19b70a680",
+    "cover.jpg": "1cbc20f4a3d09585f6e50c8385a85a08918515e0718e971d51868b446b856d62",
+    "cover-b.jpg": "cf1898e74fba98097db4cfe1b53222bd9bf20c18fd0a9db1567f752b2c2be539",
+    "slide-1.jpg": "1cbc20f4a3d09585f6e50c8385a85a08918515e0718e971d51868b446b856d62",
     "slide-2.jpg": "2fe753521d499ae0925ef7975aaf3e67d70e4abe89083fc66367b180c6de3baf",
     "slide-3.jpg": "d176b1a63051b7f02face9997654cdc7aaa626ff5bc51eb915386aa7aa8852ae",
     "slide-4.jpg": "c63a3f3d6dbc6fcced66e747dd08de37331a5d08cd0d3a6aba39a4eddcee45fc",
@@ -54,5 +59,5 @@
       "safe": true
     }
   ],
-  "renderedAt": "2026-12-17T22:41:03.696Z"
+  "renderedAt": "2026-12-17T22:45:21.243Z"
 }

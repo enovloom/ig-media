@@ -1,5 +1,10 @@
 {
-  "hash": "f7fefddd067e7e3f",
+  "hash": "c400f24a6c9c6ff9",
+  "assetHashes": {
+    "assets/scenepalette/clinic-scenes.png": "e5d1a78fbf78fe16c5147e95ba314e263a617d554d7c3126bee42c6f4eed8c20",
+    "assets/scenepalette/lantern.png": "1d25cf9f2b1a7217f8b04e3cb8d85a116347fe0c62acda6d163c6b22639ace40",
+    "fonts/NotoSansJP.ttf": "c2f3b4d463500a2ddcd3849cded1fceeb9fd6d1c32e6cbecd568453ba50fc68f"
+  },
   "duration": 12.799999999999999,
   "coverMs": 0,
   "files": {
@@ -71,5 +76,5 @@
     }
   ],
   "audio": "silent",
-  "renderedAt": "2026-12-17T22:41:18.475Z"
+  "renderedAt": "2026-12-17T22:45:40.933Z"
 }
