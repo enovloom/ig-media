@@ -19,6 +19,8 @@ def review(rows,repo):
   q=repo/'auto/queue'/r.get('queue_id','')/'post.json'
   p=json.loads(q.read_text()) if q.is_file() else {};b=p.get('brain',{})
   x={**r,**{k:p.get(k,b.get(k)) for k in ['painId','hookType','shareReason','hypothesis','series']},'slot':p.get('publishAt','')[11:16] or None,'shares_per_reach':ratio(r.get('shares'),r.get('reach')),'profile_visits_per_reach':ratio(r.get('profile_visits'),r.get('reach')),'checkpoint':'72時間以上' if r.get('age_h',0)>=72 else '24時間以上','checkpointExact':False,'hypothesisAssessment':'旧方針・分類なし' if not p.get('painId') else '比較母数と同等経過時間の基準待ち。効いたとは断定しない'}
+  x['follows_per_reach']=ratio(r.get('follows'),r.get('reach'))
+  x['saved_per_reach']=ratio(r.get('saved'),r.get('reach'))
   enriched.append(x)
   if b.get('comparisonPair'):pairs[b['comparisonPair']].append(x)
  comparisons=[]

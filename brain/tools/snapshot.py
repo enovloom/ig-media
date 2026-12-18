@@ -29,6 +29,31 @@ def num(v):
     return v if isinstance(v, (int, float)) and not isinstance(v, bool) else None
 
 
+def opening(scenes, kind):
+    """Mirror render-scenepalette.mjs. Covers and reel frame zero can differ."""
+    if not isinstance(scenes, dict) or scenes.get("visualFormat") != "scenepalette_v1":
+        return None
+
+    def lines(value):
+        if isinstance(value, list) and value and all(isinstance(x, str) for x in value):
+            return " / ".join(value).strip() or None
+        return None
+
+    cover = lines(scenes.get("hook"))
+    info = {"cover": cover, "cover_title": scenes.get("coverTitle"),
+            "text": None, "source": None, "seconds": None}
+    if kind == "REELS" and scenes.get("type") == "reel":
+        frames = scenes.get("frames")
+        if isinstance(frames, list) and frames and isinstance(frames[0], dict):
+            text = lines(frames[0].get("lines"))
+            if text:
+                info.update(text=text, source="frames[0].lines", seconds=num(frames[0].get("seconds")))
+    elif kind == "FEED" and scenes.get("type") == "carousel" and cover:
+        # The renderer copies cover.jpg directly to slide-1.jpg.
+        info.update(text=cover, source="hook")
+    return info
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--data", required=True)
@@ -55,7 +80,13 @@ def main():
         render = load(os.path.join(qdir, "render.json"), {}) if qdir else {}
         brain = post.get("brain", {}) if post else {}
         posted = datetime.strptime(m["timestamp"], "%Y-%m-%dT%H:%M:%S%z")
-        hook = " / ".join(x.replace("*", "") for x in scenes["hook"]) if scenes else (m.get("caption") or "").split("\n")[0][:40]
+        intro = opening(scenes, m.get("media_product_type"))
+        if intro is not None:
+            hook = intro["text"]
+        elif scenes and scenes.get("hook"):
+            hook = " / ".join(x.replace("*", "") for x in scenes["hook"])
+        else:
+            hook = (m.get("caption") or "").split("\n")[0][:40]
         duration = render.get("duration") or (26.0 if m.get("media_product_type") == "REELS" else None)
         avg_ms = num(i.get("ig_reels_avg_watch_time"))
         avg_s = round(avg_ms / 1000, 2) if avg_ms is not None else None
@@ -68,7 +99,7 @@ def main():
             "template": (post or {}).get("template") or ((post or {}).get("type") == "carousel" and "carousel") or ("reel_chat" if qid else "manual"),
             "theme": brain.get("theme", ""), "hook_type": brain.get("hookType", ""),
             "experiment": brain.get("experiment", ""), "variant": brain.get("variant", ""),
-            "hook": hook, "duration_s": duration,
+            "hook": hook, "opening": intro, "duration_s": duration,
             "views": num(i.get("views")), "reach": num(i.get("reach")),
             "skip_rate": num(i.get("reels_skip_rate")), "avg_watch_s": avg_s,
             "watch_ratio": round(avg_s / duration, 3) if avg_s is not None and duration else None,
@@ -99,7 +130,8 @@ def main():
             w = csv.DictWriter(fh, fieldnames=FIELDS)
             if new:
                 w.writeheader()
-            w.writerows(rows)
+            # Preserve the existing flat CSV format. Opening provenance is in JSON.
+            w.writerows({k: row[k] for k in FIELDS} for row in rows)
 
 
 if __name__ == "__main__":
