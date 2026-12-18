@@ -1,0 +1,21 @@
+{
+  "visualFormat": "scenepalette_v1",
+  "theme": "lantern",
+  "hook": [
+    "施術後、どこで見送る？",
+    "「受付」「いや、出口」"
+  ],
+  "coverTitle": "先輩で答えが違う",
+  "alternativeCoverTitle": "新人が困る二択",
+  "alternativeHook": [
+    "施術後のお見送りで",
+    "先輩の答えが割れたら？"
+  ],
+  "series": "施術後の現場 #03",
+  "scene": 1,
+  "audio": "silent",
+  "type": "story",
+  "role": "story",
+  "storyLine": "二人の先輩に「その時、受付には誰がいた？」",
+  "sourcePost": "2026-12-21-1800_studio_omiokuri"
+}

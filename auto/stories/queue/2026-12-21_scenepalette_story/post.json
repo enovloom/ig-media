@@ -1,0 +1,15 @@
+{
+  "type": "story",
+  "publishAt": "2026-12-21T18:00:00+09:00",
+  "approved": false,
+  "autoApprove": true,
+  "media": [
+    "story.jpg"
+  ],
+  "captionFile": "caption.txt",
+  "sourcePost": "2026-12-21-1800_studio_omiokuri",
+  "brain": {
+    "planner": "codex",
+    "campaign": "scenepalette_monitor"
+  }
+}

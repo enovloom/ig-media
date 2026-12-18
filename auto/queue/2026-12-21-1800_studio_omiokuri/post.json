@@ -1,0 +1,50 @@
+{
+  "type": "carousel",
+  "template": "scenepalette",
+  "publishAt": "2026-12-21T18:00:00+09:00",
+  "approved": false,
+  "autoApprove": true,
+  "media": [
+    "slide-1.jpg",
+    "slide-2.jpg",
+    "slide-3.jpg",
+    "slide-4.jpg",
+    "slide-5.jpg",
+    "slide-6.jpg"
+  ],
+  "captionFile": "caption.txt",
+  "brain": {
+    "painId": "P7",
+    "hookType": "C",
+    "shareReason": "スタッフに見せるだけで伝わる",
+    "shareReasonDetail": "先輩二人が受付の人数を確かめて、お見送りの基準をそろえる会話を共有できる。",
+    "saveReason": "手順",
+    "hypothesis": "受付の人数で教え方が分かれる例を示すと、同形式・同程度の経過でシェア率が上がるか。",
+    "series": "施術後の現場 #03",
+    "planner": "codex",
+    "theme": "やり方",
+    "experiment": "SP07_miokuri",
+    "variant": "C",
+    "role": "やり方",
+    "offerId": "scenepalette_sheet",
+    "cta": "dm_sheet",
+    "contentRevision": "2026-12-18"
+  },
+  "painId": "P7",
+  "hookType": "C",
+  "shareReason": "スタッフに見せるだけで伝わる",
+  "shareReasonDetail": "先輩二人が受付の人数を確かめて、お見送りの基準をそろえる会話を共有できる。",
+  "saveReason": "手順",
+  "hypothesis": "受付の人数で教え方が分かれる例を示すと、同形式・同程度の経過でシェア率が上がるか。",
+  "series": "施術後の現場 #03",
+  "source": "https://www.instagram.com/enovloom/",
+  "coverFile": "cover.jpg",
+  "altText": {
+    "slide-1.jpg": "整体店の店長とスタッフのイラスト。施術後、どこで見送る？「受付」「いや、出口」",
+    "slide-2.jpg": "新人「結局、どっちに合わせればいいですか？」先輩Ａ「出口まで送ろう」 先輩Ｂ「受付を離れないで」 店長は二人に、同じ質問をします。",
+    "slide-3.jpg": "「その時、受付にはほかに誰がいた？」Ａ「もう一人、受付にいました」 Ｂ「私一人で、次の方もお待ちでした」 二人が思い浮かべた場面が違いました。",
+    "slide-4.jpg": "店長「じゃあ、うちの店はこうしよう」受付を代わってもらえる時は、出口まで。 一人で次の方が待っている時は、受付でお礼を伝える。 新人「迷ったら、受付をお願いできるか聞いてみます」",
+    "slide-5.jpg": "続かないのは、決めたことが残らないから引き継ぎには「お見送りは出口まで」とだけ書くと、また迷います。 明日は「受付を代われる人はいた？ どこで見送った？」と聞きます。",
+    "slide-6.jpg": "無料の振り返りシート。記入例・架空のお店。前回決めた一言「今、受付をお願いできますか？」。その一言、試せた？「できた」。実際に起きたこと「先輩が受付に入り、自分は出口までお見送りした」。次の施術で試す一言「受付を離れる前に「今、代われますか？」」。店長の欄「一人で迷ったのはどんな時？」。次に店長と話す日「次の出勤日の施術後」。DMで「シート」と送ってください。手作業でお送りします。"
+  }
+}
