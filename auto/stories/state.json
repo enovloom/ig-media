@@ -26,10 +26,13 @@
     "startedAt": "2026-12-17T10:09:03.3487199+00:00"
   },
   "2026-12-15_scenepalette_story": {
-    "scheduledFor": "2026-12-18T09:00:00Z",
-    "startedAt": "2026-12-18T10:14:55.5727157+00:00",
-    "attempts": 1,
+    "status": "published",
+    "mediaId": "18134402821891367",
     "containerId": "17884971597675689",
-    "status": "publishing"
+    "attempts": 1,
+    "startedAt": "2026-12-18T10:14:55.5727157+00:00",
+    "scheduledFor": "2026-12-18T09:00:00Z",
+    "postedAt": "2026-12-18T10:15:00.5126911+00:00",
+    "permalink": "https://www.instagram.com/stories/enovloom/4054791973249073648"
   }
 }
