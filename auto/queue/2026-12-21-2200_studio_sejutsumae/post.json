@@ -1,0 +1,37 @@
+{
+  "type": "reel",
+  "template": "scenepalette",
+  "publishAt": "2026-12-21T22:00:00+09:00",
+  "approved": false,
+  "autoApprove": true,
+  "media": [
+    "video.mp4"
+  ],
+  "captionFile": "caption.txt",
+  "thumbOffsetMs": 0,
+  "brain": {
+    "painId": "P1",
+    "hookType": "C",
+    "shareReason": "言い方の見本",
+    "shareReasonDetail": "施術前の聞き方を新人と決める店長が、翌日も同じ問いで振り返れる。",
+    "saveReason": "手順",
+    "hypothesis": "店長の具体的な問いを冒頭に置くと、同じ経過時間のアプリ紹介リールに比べてスキップ率が下がるか。",
+    "series": "シーンパレットの使い方 #02",
+    "planner": "codex",
+    "theme": "アプリ②",
+    "experiment": "SP04_before_session",
+    "variant": "C",
+    "role": "アプリ②",
+    "offerId": "scenepalette_monitor",
+    "cta": "dm_monitor"
+  },
+  "painId": "P1",
+  "hookType": "C",
+  "shareReason": "言い方の見本",
+  "shareReasonDetail": "施術前の聞き方を新人と決める店長が、翌日も同じ問いで振り返れる。",
+  "saveReason": "手順",
+  "hypothesis": "店長の具体的な問いを冒頭に置くと、同じ経過時間のアプリ紹介リールに比べてスキップ率が下がるか。",
+  "series": "シーンパレットの使い方 #02",
+  "source": "https://www.instagram.com/enovloom/",
+  "coverFile": "cover.jpg"
+}
