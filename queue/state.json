@@ -1113,10 +1113,13 @@
     "status": "published"
   },
   "2026-12-15-1800_studio_kaigi_hitorigatari": {
-    "scheduledFor": "2026-12-18T09:00:00Z",
-    "startedAt": "2026-12-18T10:15:51.6216753+00:00",
-    "attempts": 1,
+    "status": "published",
+    "mediaId": "18124423913086526",
     "containerId": "17884971939675689",
-    "status": "publishing"
+    "attempts": 1,
+    "startedAt": "2026-12-18T10:15:51.6216753+00:00",
+    "scheduledFor": "2026-12-18T09:00:00Z",
+    "postedAt": "2026-12-18T10:15:57.9695537+00:00",
+    "permalink": "https://www.instagram.com/p/DhFhCASncRb/"
   }
 }
