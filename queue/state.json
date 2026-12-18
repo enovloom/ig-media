@@ -1121,5 +1121,12 @@
     "scheduledFor": "2026-12-18T09:00:00Z",
     "postedAt": "2026-12-18T10:15:57.9695537+00:00",
     "permalink": "https://www.instagram.com/p/DhFhCASncRb/"
+  },
+  "2026-12-14-2200_studio_omoikomi": {
+    "startedAt": "2026-12-18T14:14:22.2932647+00:00",
+    "status": "publishing",
+    "scheduledFor": "2026-12-18T13:00:00Z",
+    "containerId": "17885006076675689",
+    "attempts": 1
   }
 }
