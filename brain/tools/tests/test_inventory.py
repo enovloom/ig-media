@@ -2,7 +2,7 @@ import hashlib,json,sys,tempfile,unittest
 from pathlib import Path
 from datetime import datetime
 sys.path.insert(0,str(Path(__file__).resolve().parents[1]))
-from inventory_check import inventory
+from inventory_check import FONT, FONT_DIGESTS, inventory
 
 class InventoryTest(unittest.TestCase):
  def setUp(self):
@@ -34,6 +34,34 @@ class InventoryTest(unittest.TestCase):
   x=inventory(self.r,datetime.fromisoformat('2026-12-12T11:00:00+09:00'));self.assertFalse(x['slots'][0]['canCreate'])
   self.post();self.write('queue/state.json',{'one':{'status':'publishing'}});x=inventory(self.r,self.now);self.assertFalse(x['slots'][0]['missing']);self.assertFalse(x['slots'][0]['ready'])
 
+ def test_partial_checkout_needs_matching_font_and_media_proof(self):
+  self.post()
+  ident='auto/queue/one'
+  self.write(ident+'/scenes.json',dict(visualFormat='scenepalette_v1'))
+  for f in ['render-scenepalette.mjs','scenepalette-spec.mjs','assets/scenepalette/clinic-scenes.png','assets/scenepalette/lantern.png']:
+   p=self.r/'studio'/f;p.parent.mkdir(parents=True,exist_ok=True);p.write_bytes(b'fixture')
+  blob,digest=next(iter(FONT_DIGESTS.items()))
+  engine='fixture\nfixture'+hashlib.sha256(b'fixture').hexdigest()*2+digest
+  source=(self.r/ident/'scenes.json').read_text()
+  record=dict(hash=hashlib.sha256((source+engine).encode()).hexdigest()[:16],
+              assetHashes={FONT:digest},files={'video.mp4':hashlib.sha256(b'test').hexdigest()})
+  self.write(ident+'/render.json',record)
+  def count(pin=blob):
+   return inventory(self.r,self.now,font_blob=pin)['readyCount']
+  self.assertEqual(count(None),0)
+  self.assertEqual(count('unknown'),0)
+  self.assertEqual(count(),1)
+  for field in ('assetHashes','files'):
+   self.write(ident+'/render.json',{**record,field:{}})
+   self.assertEqual(count(),0)
+  self.write(ident+'/render.json',record)
+  font=self.r/'studio'/FONT
+  font.parent.mkdir(parents=True,exist_ok=True)
+  font.write_bytes(b'wrong')
+  self.assertEqual(count(),0)
+  font.unlink()
+  (self.r/'auto/media/one/video.mp4').write_bytes(b'corrupt')
+  self.assertEqual(count(),0)
  def test_two_daily_carousel_inventory_rejects_corrupt_image(self):
   self.write('brain/settings.json',dict(postsPerDay=2,slots=['18:00','22:00'],bufferDays=3,minHoursBeforePublish=2))
   for f in ['render-scenepalette.mjs','scenepalette-spec.mjs','assets/scenepalette/clinic-scenes.png','assets/scenepalette/lantern.png','fonts/NotoSansJP.ttf']:
