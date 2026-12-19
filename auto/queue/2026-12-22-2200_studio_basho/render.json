@@ -1,0 +1,80 @@
+{
+  "hash": "4aae11a8521e5b7b",
+  "assetHashes": {
+    "assets/scenepalette/clinic-scenes.png": "e5d1a78fbf78fe16c5147e95ba314e263a617d554d7c3126bee42c6f4eed8c20",
+    "assets/scenepalette/lantern.png": "1d25cf9f2b1a7217f8b04e3cb8d85a116347fe0c62acda6d163c6b22639ace40",
+    "fonts/NotoSansJP.ttf": "c2f3b4d463500a2ddcd3849cded1fceeb9fd6d1c32e6cbecd568453ba50fc68f"
+  },
+  "duration": 14.7,
+  "coverMs": 0,
+  "files": {
+    "cover.jpg": "36b054fd34e991dd71ab511eff1cb7f089dca6dc58d4d7a192b9cfd2bdc08399",
+    "cover-b.jpg": "78c1281e18ca5c28877775e4a551e84cd83a121880859373c4bb2772c93702b7",
+    "frame-0.jpg": "d789ff29166cc9510b8c0d41059c5db518a2b7c50621dfa209ec282d31bd8a66",
+    "frame-1.jpg": "34349f59907bec6815e0da38eacb88b7b95689ced1f96305e71b907b91d13a23",
+    "frame-2.jpg": "d2d71e2fa88bd746f3a6256e983efda8ffb11e3cd9f9684b97ab688986accff0",
+    "frame-3.jpg": "f6498b8d1f1fef4562c25392ddd9fd2e9f308d481ad42ac8cfb613c56c33431c",
+    "frame-4.jpg": "beb1c71abffb151813fd3d264cd5a3b26580a02a2870002377ab1945abefdc6f",
+    "frame-5.jpg": "f9fdcb8d7077d9ebec19be0b55e869e2ed06edd1133addc904ab57fbb7839870",
+    "intro-b.jpg": "77875f59eb26eae84dc56a402408413302ba32d49312cface7782fd68804fffd",
+    "video.mp4": "65e3bf3b9e8f7ada160bf756ccb478d8b327e9b8c8c749b045ee2f04cb042ab3"
+  },
+  "geometry": [
+    {
+      "name": "cover.jpg",
+      "width": 1080,
+      "height": 1920,
+      "safe": true
+    },
+    {
+      "name": "cover-b.jpg",
+      "width": 1080,
+      "height": 1920,
+      "safe": true
+    },
+    {
+      "name": "frame-0.jpg",
+      "width": 1080,
+      "height": 1920,
+      "safe": true
+    },
+    {
+      "name": "frame-1.jpg",
+      "width": 1080,
+      "height": 1920,
+      "safe": true
+    },
+    {
+      "name": "frame-2.jpg",
+      "width": 1080,
+      "height": 1920,
+      "safe": true
+    },
+    {
+      "name": "frame-3.jpg",
+      "width": 1080,
+      "height": 1920,
+      "safe": true
+    },
+    {
+      "name": "frame-4.jpg",
+      "width": 1080,
+      "height": 1920,
+      "safe": true
+    },
+    {
+      "name": "frame-5.jpg",
+      "width": 1080,
+      "height": 1920,
+      "safe": true
+    },
+    {
+      "name": "intro-b.jpg",
+      "width": 1080,
+      "height": 1920,
+      "safe": true
+    }
+  ],
+  "audio": "silent",
+  "renderedAt": "2026-12-19T23:10:24.090Z"
+}
