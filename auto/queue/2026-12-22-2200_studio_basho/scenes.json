@@ -1,0 +1,68 @@
+{
+  "visualFormat": "scenepalette_v1",
+  "type": "reel",
+  "theme": "lantern",
+  "role": "声かけ",
+  "series": "店長の声かけ #04",
+  "scene": 1,
+  "audio": "silent",
+  "hook": [
+    "「マットを敷く場所が…」",
+    "店長「椅子ならどうですか？」"
+  ],
+  "alternativeHook": [
+    "施術後「家にはマットを",
+    "敷く場所がなくて…」"
+  ],
+  "coverTitle": "家でやる場所がない",
+  "alternativeCoverTitle": "断られたらどう返す？",
+  "frames": [
+    {
+      "seconds": 2.3,
+      "lines": [
+        "「マットを敷く場所が…」",
+        "店長「椅子ならどうですか？」"
+      ],
+      "scene": 1
+    },
+    {
+      "seconds": 2.3,
+      "lines": [
+        "新人「そこで話が",
+        "終わっちゃいました」"
+      ],
+      "scene": 0
+    },
+    {
+      "seconds": 2.8,
+      "lines": [
+        "店長「椅子ならどうですか？",
+        "って聞いてみよう」"
+      ],
+      "scene": 0
+    },
+    {
+      "seconds": 2.7,
+      "lines": [
+        "翌日、店長「お返事は？」",
+        "新人「食卓なら、って」"
+      ],
+      "scene": 1
+    },
+    {
+      "seconds": 3.0,
+      "lines": [
+        "DMで「モニター希望」",
+        "利用開始は準備が整い次第"
+      ],
+      "scene": 2
+    },
+    {
+      "seconds": 1.6,
+      "lines": [
+        "きっかけは、この一言。"
+      ],
+      "scene": 1
+    }
+  ]
+}

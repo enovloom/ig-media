@@ -1,0 +1,38 @@
+{
+  "type": "reel",
+  "template": "scenepalette",
+  "publishAt": "2026-12-22T22:00:00+09:00",
+  "approved": false,
+  "autoApprove": true,
+  "media": [
+    "video.mp4"
+  ],
+  "captionFile": "caption.txt",
+  "thumbOffsetMs": 0,
+  "brain": {
+    "painId": "P2",
+    "hookType": "C",
+    "shareReason": "言い方の見本",
+    "shareReasonDetail": "ホームケアを断られると黙ってしまう新人に、家で使える場所を聞く例を渡せる。",
+    "saveReason": "言い換え表",
+    "hypothesis": "ホームケアをためらうお客様の言葉と店長の返しを冒頭で一緒に見せると、同程度の経過の声かけリールよりスキップ率が下がるか。",
+    "series": "店長の声かけ #04",
+    "planner": "codex",
+    "theme": "声かけ",
+    "experiment": "SP02_basho",
+    "variant": "C",
+    "role": "声かけ",
+    "offerId": "scenepalette_monitor",
+    "cta": "dm_monitor",
+    "contentRevision": "2026-12-20"
+  },
+  "painId": "P2",
+  "hookType": "C",
+  "shareReason": "言い方の見本",
+  "shareReasonDetail": "ホームケアを断られると黙ってしまう新人に、家で使える場所を聞く例を渡せる。",
+  "saveReason": "言い換え表",
+  "hypothesis": "ホームケアをためらうお客様の言葉と店長の返しを冒頭で一緒に見せると、同程度の経過の声かけリールよりスキップ率が下がるか。",
+  "series": "店長の声かけ #04",
+  "source": "https://www.instagram.com/enovloom/",
+  "coverFile": "cover.jpg"
+}

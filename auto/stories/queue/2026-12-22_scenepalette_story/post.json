@@ -1,0 +1,15 @@
+{
+  "type": "story",
+  "publishAt": "2026-12-22T18:00:00+09:00",
+  "approved": false,
+  "autoApprove": true,
+  "media": [
+    "story.jpg"
+  ],
+  "captionFile": "caption.txt",
+  "sourcePost": "2026-12-22-1800_studio_orikaeshi",
+  "brain": {
+    "planner": "codex",
+    "campaign": "scenepalette_monitor"
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "visualFormat": "scenepalette_v1",
+  "theme": "lantern",
+  "hook": [
+    "お会計で「折り返します」",
+    "店長「誰がかける？」"
+  ],
+  "coverTitle": "電話は誰がする？",
+  "alternativeCoverTitle": "店長が休みの日",
+  "alternativeHook": [
+    "お会計で「折り返します」",
+    "店長「引き継いだ？」"
+  ],
+  "series": "店長の振り返り #03",
+  "scene": 2,
+  "audio": "silent",
+  "type": "story",
+  "role": "story",
+  "storyLine": "メモを渡す時に「電話は私がします」",
+  "sourcePost": "2026-12-22-1800_studio_orikaeshi"
+}
