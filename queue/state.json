@@ -1131,5 +1131,12 @@
     "containerId": "17885006076675689",
     "attempts": 1,
     "mediaId": "18079540523758843"
+  },
+  "2026-12-19-1800_studio_shimei": {
+    "containerId": "17885256438675689",
+    "attempts": 1,
+    "scheduledFor": "2026-12-19T09:00:00Z",
+    "startedAt": "2026-12-19T14:55:55.4856620+00:00",
+    "status": "publishing"
   }
 }
