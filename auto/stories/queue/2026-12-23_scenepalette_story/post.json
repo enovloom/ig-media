@@ -1,0 +1,31 @@
+{
+  "type": "story",
+  "publishAt": "2026-12-23T18:00:00+09:00",
+  "approved": false,
+  "autoApprove": true,
+  "media": [
+    "story.jpg"
+  ],
+  "captionFile": "caption.txt",
+  "sourcePost": "2026-12-23-1800_studio_atode",
+  "brain": {
+    "planner": "codex",
+    "campaign": "scenepalette_monitor",
+    "painId": "P5",
+    "hookType": "C",
+    "shareReason": "言い方の見本",
+    "shareReasonDetail": "施術が続く時間帯に相談を受ける先輩に、話す時を決める返しを渡せる。",
+    "saveReason": "手順",
+    "hypothesis": "施術後に話すタイミングを決める店長の返しを表紙に出すと、近い経過のカルーセルよりシェア率が上がるか。",
+    "series": "店長の振り返り #04",
+    "experiment": "SP05_atode",
+    "contentRevision": "2026-12-20"
+  },
+  "painId": "P5",
+  "hookType": "C",
+  "shareReason": "言い方の見本",
+  "shareReasonDetail": "施術が続く時間帯に相談を受ける先輩に、話す時を決める返しを渡せる。",
+  "saveReason": "手順",
+  "hypothesis": "施術後に話すタイミングを決める店長の返しを表紙に出すと、近い経過のカルーセルよりシェア率が上がるか。",
+  "series": "店長の振り返り #04"
+}

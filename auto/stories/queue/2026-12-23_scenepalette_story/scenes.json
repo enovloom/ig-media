@@ -1,0 +1,21 @@
+{
+  "visualFormat": "scenepalette_v1",
+  "theme": "lantern",
+  "hook": [
+    "施術後「相談いいですか？」",
+    "店長「レジ締め前は？」"
+  ],
+  "alternativeHook": [
+    "施術後「相談いいですか？」",
+    "店長「いつ話せる？」"
+  ],
+  "coverTitle": "「あとで」はいつ？",
+  "alternativeCoverTitle": "話す時間がない",
+  "series": "店長の振り返り #04",
+  "scene": 1,
+  "audio": "silent",
+  "type": "story",
+  "role": "story",
+  "storyLine": "「あとで」の代わりに「レジ締め前に話せる？」",
+  "sourcePost": "2026-12-23-1800_studio_atode"
+}

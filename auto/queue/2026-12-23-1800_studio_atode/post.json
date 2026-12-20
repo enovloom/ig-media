@@ -1,0 +1,50 @@
+{
+  "type": "carousel",
+  "template": "scenepalette",
+  "publishAt": "2026-12-23T18:00:00+09:00",
+  "approved": false,
+  "autoApprove": true,
+  "media": [
+    "slide-1.jpg",
+    "slide-2.jpg",
+    "slide-3.jpg",
+    "slide-4.jpg",
+    "slide-5.jpg",
+    "slide-6.jpg"
+  ],
+  "captionFile": "caption.txt",
+  "brain": {
+    "painId": "P5",
+    "hookType": "C",
+    "shareReason": "言い方の見本",
+    "shareReasonDetail": "施術が続く時間帯に相談を受ける先輩に、話す時を決める返しを渡せる。",
+    "saveReason": "手順",
+    "hypothesis": "施術後に話すタイミングを決める店長の返しを表紙に出すと、近い経過のカルーセルよりシェア率が上がるか。",
+    "series": "店長の振り返り #04",
+    "planner": "codex",
+    "theme": "やり方",
+    "experiment": "SP05_atode",
+    "variant": "C",
+    "role": "やり方",
+    "offerId": "scenepalette_sheet",
+    "cta": "dm_sheet",
+    "contentRevision": "2026-12-20"
+  },
+  "painId": "P5",
+  "hookType": "C",
+  "shareReason": "言い方の見本",
+  "shareReasonDetail": "施術が続く時間帯に相談を受ける先輩に、話す時を決める返しを渡せる。",
+  "saveReason": "手順",
+  "hypothesis": "施術後に話すタイミングを決める店長の返しを表紙に出すと、近い経過のカルーセルよりシェア率が上がるか。",
+  "series": "店長の振り返り #04",
+  "source": "https://www.instagram.com/enovloom/",
+  "coverFile": "cover.jpg",
+  "altText": {
+    "slide-1.jpg": "整体店のイラスト。施術後「相談いいですか？」店長「レジ締め前は？」 「あとで」はいつ？",
+    "slide-2.jpg": "新人「店長、さっきの施術の相談、いいですか？」 店長「次のお客様が来たから、あとでいい？」 新人「はい」 そのまま、二人とも帰る時間に。",
+    "slide-3.jpg": "「あとで」に、二人が分かる目印をつける 店長「今日はレジ締め前に話せる？」 新人「はい。何を用意しておきますか？」",
+    "slide-4.jpg": "話すときは、お客様の言葉から始める 店長「気になった一言だけ、覚えておいて」 レジ締め前に、店長から声をかけます。 「さっき、お客様は何て言ってた？」",
+    "slide-5.jpg": "続かないのは、決めたことが残らないから 二人の予定に「レジ締め前に施術の相談」と記入。 翌日、店長「昨日、聞きそびれたことはある？」",
+    "slide-6.jpg": "無料の振り返りシート。記入例・架空のお店。前回決めた一言、レジ締め前に話せる？。その一言、試せた？、できた。実際に起きたこと、レジ締め前に新人と施術の相談をした。次の施術で試す一言、相談があれば、今日もレジ締め前に話そう。店長の欄、昨日、聞きそびれたことはある？。次に店長と話す日、明日の最初の施術後。DMで「シート」と送ってください。手作業でお送りします。"
+  }
+}
