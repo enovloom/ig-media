@@ -1,26 +1,27 @@
 {
-  "hash": "7afafbce32ac69c6",
+  "hash": "d69662a01870a976",
   "assetHashes": {
     "assets/scenepalette/clinic-scenes.png": "e5d1a78fbf78fe16c5147e95ba314e263a617d554d7c3126bee42c6f4eed8c20",
     "assets/scenepalette/lantern.png": "1d25cf9f2b1a7217f8b04e3cb8d85a116347fe0c62acda6d163c6b22639ace40",
     "fonts/NotoSansJP.ttf": "c2f3b4d463500a2ddcd3849cded1fceeb9fd6d1c32e6cbecd568453ba50fc68f"
   },
-  "duration": 20.2,
+  "duration": 25.4,
   "coverMs": 0,
   "files": {
-    "cover.jpg": "9782b2261d1e0310582bd2a0f21ef3a61b1862cc276084914072cd11be351bd1",
-    "cover-b.jpg": "1e0643b064142fe4c6b9b22060c8d0337eaf0f588a775032c7d24c23e492ad55",
-    "frame-0.jpg": "860e74f1577705bc4652ecc4f5ffca0c3cc43b3ecff64448d660e5c4c9a19629",
-    "frame-1.jpg": "d7a67b818fcedaa8e5aee95ea5be26b4758f4d2d6c7187ace785d62fabf266b0",
-    "frame-2.jpg": "edbf9db4ae93b3f121733eda14ba9de129df37bdaf19b5e213a392e6fe6d74fb",
-    "frame-3.jpg": "8c6445cffd833f3a7dc16f288f0ad0acf089aea77d5a1ad30e5d91cf36fd39d6",
-    "frame-4.jpg": "75d6a0853f18ba15be1ece0e361ec6ad6a6501c64128e304fc40d65f58e414d3",
-    "frame-5.jpg": "99d0e9e991effe00b882023e390dd90a4a68af004c6936ec21a829b89ea55b28",
-    "frame-6.jpg": "ca5b5761bf6ed2fd33a6586f2c526c2f95988d9d18de5d30fe9050d51f442d96",
-    "frame-7.jpg": "2c3b755e407cf2dcac82345b4b893a37ba5fe3e78aaa4b434bd8672d840a53de",
-    "frame-8.jpg": "581404305bdf050181bd1c17ebe3eff9e9c05fe78c9ba96789f0b21b00321e8f",
-    "intro-b.jpg": "ad219572efac646c90fb6e4017c63e9713645b24dbc04a3151c9740b4dd9dd72",
-    "video.mp4": "04b7f6e7b831332fad364ad06eba3f983d4af4711c364303a8c8fb1dd796cbcb"
+    "cover.jpg": "af606d3852bdc46352e0b0860d42bf2efb063b291b037df2791e75a00899f107",
+    "cover-b.jpg": "0120f572314a6b9d4474f491dbaf9decfd10acaab6d30af3064cace1c8805165",
+    "frame-0.jpg": "deec494ad179f1d1929c672d373f6e654c553d795ab875ac29a82ba97af11a54",
+    "frame-1.jpg": "2e8d547f67d263105ed539c7df6b9906ff0cdff9f788ba1ba1a9fd24ae52862d",
+    "frame-2.jpg": "1f10843be5512ac4ea6bd8f6e741386152209a228d01e7100cb94aee9eefd7aa",
+    "frame-3.jpg": "4f5e76418a41eb6aa0f393494ba616e3c02060893f56fa20eb7ee1a8a30119c5",
+    "frame-4.jpg": "5296327c6432d43ba7fc0c2c21f2c277523c96201516c5f2aed73cdffa5d4be6",
+    "frame-5.jpg": "7f61ca801f5567a2077d84ce1b6cb77c8edda5ee042d42497d174c23a04e8ad1",
+    "frame-6.jpg": "11294be60e093d6a21326120933dcd406e2fb5a32ff61499ed8002b90a59b6c3",
+    "frame-7.jpg": "422cb38235fb69f546d96f709b5d3d8d3a59579a7808a7037b41bc0b48bde7ec",
+    "frame-8.jpg": "37c5fb9d4ea70e87bb966e7d997bc391dfc2e50f3ab2c5fb0138e18e13f9f71f",
+    "frame-9.jpg": "37b69da15d92554bdde400073a80b9b3144419b9ccbc1e2a481032ca382402bf",
+    "intro-b.jpg": "845641ad8be47768ccf2f53a02fe6ff9d1879bf646e6cfff5eb6b74fec6de59b",
+    "video.mp4": "64daa3cd35d0e4e0348633787db4262c5db4ab8ad1ce5948607159759c5071b1"
   },
   "geometry": [
     {
@@ -90,6 +91,12 @@
       "safe": true
     },
     {
+      "name": "frame-9.jpg",
+      "width": 1080,
+      "height": 1920,
+      "safe": true
+    },
+    {
       "name": "intro-b.jpg",
       "width": 1080,
       "height": 1920,
@@ -97,5 +104,5 @@
     }
   ],
   "audio": "silent",
-  "renderedAt": "2026-12-20T13:03:44.855Z"
+  "renderedAt": "2026-12-20T23:04:22.730Z"
 }
