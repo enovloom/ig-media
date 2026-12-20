@@ -1,0 +1,91 @@
+{
+  "visualFormat": "scenepalette_v1",
+  "type": "reel",
+  "theme": "lantern",
+  "role": "場面",
+  "series": "施術後の現場 #04",
+  "scene": 2,
+  "audio": "silent",
+  "hook": [
+    "「前の方を指名したい」",
+    "店長「何がよかったって？」"
+  ],
+  "alternativeHook": [
+    "「前の方を指名したい」",
+    "店長「どうしたの？」"
+  ],
+  "coverTitle": "前の人を指名された",
+  "alternativeCoverTitle": "私じゃダメですか？",
+  "frames": [
+    {
+      "seconds": 2.4,
+      "scene": 2,
+      "lines": [
+        "「前の方を指名したい」",
+        "店長「何がよかったって？」"
+      ]
+    },
+    {
+      "seconds": 2.3,
+      "scene": 0,
+      "lines": [
+        "新人「私じゃダメかと",
+        "思って、聞けずに…」"
+      ]
+    },
+    {
+      "seconds": 2.5,
+      "scene": 1,
+      "lines": [
+        "店長「指名はそのまま",
+        "受けよう。まずは…」"
+      ]
+    },
+    {
+      "seconds": 2.1,
+      "scene": 2,
+      "lines": [
+        "「かしこまりました」"
+      ]
+    },
+    {
+      "seconds": 2.9,
+      "scene": 2,
+      "lines": [
+        "「前回、特によかった点は",
+        "ありますか？」"
+      ]
+    },
+    {
+      "seconds": 2.1,
+      "scene": 1,
+      "lines": [
+        "翌日、店長「何て",
+        "返ってきた？」"
+      ]
+    },
+    {
+      "seconds": 2.8,
+      "scene": 0,
+      "lines": [
+        "新人「着替えの前に",
+        "流れを教えてくれたって」"
+      ]
+    },
+    {
+      "seconds": 3,
+      "scene": 2,
+      "lines": [
+        "DMで「モニター希望」",
+        "利用開始は準備が整い次第"
+      ]
+    },
+    {
+      "seconds": 1.6,
+      "scene": 2,
+      "lines": [
+        "きっかけは、お会計の一言。"
+      ]
+    }
+  ]
+}
