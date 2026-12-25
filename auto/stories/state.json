@@ -44,5 +44,12 @@
     "permalink": "https://www.instagram.com/stories/enovloom/4055657817876355331",
     "mediaId": "17884938231553754",
     "status": "published"
+  },
+  "2026-12-21_scenepalette_story": {
+    "scheduledFor": "2026-12-25T09:00:00Z",
+    "status": "publishing",
+    "startedAt": "2026-12-25T09:16:50.0169235+00:00",
+    "attempts": 1,
+    "containerId": "17886462519675689"
   }
 }
