@@ -2,9 +2,15 @@ name: autopost
 
 on:
   schedule:
-    # UTC 09-14 = 18-23 JST. Check only during the delivery window.
-    # Avoid the top of the hour and common five-minute boundaries.
-    - cron: '2,13,28,43,53 9-14 * * *'
+    # UTC. Independent checks for the 18:00 and 22:00 JST slots plus recovery.
+    # Some scheduled runs have started hours late. Earlier checks can catch
+    # that lag. publish.ps1 always checks publishAt, JST day and the ledger.
+    - cron: '3,18,33,48 9 * * *'
+    - cron: '7,27,47 10-12 * * *'
+    - cron: '2,17,32,47 13 * * *'
+    - cron: '6,21,36,51 14 * * *'
+    - cron: '23 2-8 * * *'
+    - cron: '54 8,12 * * *'
   workflow_dispatch:
 
 permissions:
