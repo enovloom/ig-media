@@ -1153,10 +1153,13 @@
     "status": "published"
   },
   "2026-12-21-1800_studio_omiokuri": {
+    "postedAt": "2026-12-25T09:17:48.3157789+00:00",
+    "permalink": "https://www.instagram.com/p/DhXb8J5pRBT/",
+    "mediaId": "17933746737432510",
     "scheduledFor": "2026-12-25T09:00:00Z",
-    "status": "publishing",
-    "startedAt": "2026-12-25T09:17:42.1914817+00:00",
+    "status": "published",
     "attempts": 1,
+    "startedAt": "2026-12-25T09:17:42.1914817+00:00",
     "containerId": "17886462717675689"
   }
 }
