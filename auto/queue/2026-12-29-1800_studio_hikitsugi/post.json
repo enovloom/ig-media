@@ -1,0 +1,49 @@
+{
+  "publishAt": "2026-12-29T18:00:00+09:00",
+  "approved": false,
+  "autoApprove": true,
+  "captionFile": "caption.txt",
+  "painId": "P7",
+  "hookType": "C",
+  "shareReason": "言い方の見本",
+  "shareReasonDetail": "担当が替わるとき、最初に聞く一言をスタッフ同士で共有できる。",
+  "saveReason": "手順",
+  "hypothesis": "担当交代時に店長がすぐ使える問いを冒頭に置くと、同じ経過時間のカルーセルより保存率が上がるか。",
+  "series": "店長の振り返り #05",
+  "type": "carousel",
+  "template": "scenepalette",
+  "brain": {
+    "painId": "P7",
+    "hookType": "C",
+    "shareReason": "言い方の見本",
+    "shareReasonDetail": "担当が替わるとき、最初に聞く一言をスタッフ同士で共有できる。",
+    "saveReason": "手順",
+    "hypothesis": "担当交代時に店長がすぐ使える問いを冒頭に置くと、同じ経過時間のカルーセルより保存率が上がるか。",
+    "series": "店長の振り返り #05",
+    "planner": "codex",
+    "theme": "やり方",
+    "role": "やり方",
+    "experiment": "SP_hikitsugi_question",
+    "variant": "C",
+    "offerId": "scenepalette_sheet",
+    "cta": "dm_sheet"
+  },
+  "media": [
+    "slide-1.jpg",
+    "slide-2.jpg",
+    "slide-3.jpg",
+    "slide-4.jpg",
+    "slide-5.jpg",
+    "slide-6.jpg"
+  ],
+  "coverFile": "cover.jpg",
+  "altText": {
+    "slide-1.jpg": "整体店のイラスト。次の担当に、何を聞いてもらう？ 「肩がつらい」だけ？",
+    "slide-2.jpg": "新人「肩がつらいって、メモに残しました」 整体店で、次回は別のスタッフが担当。店長「そのメモを読んで、最初に何て聞く？」新人「肩の調子はどうですか、かな…」",
+    "slide-3.jpg": "お帰りの前に、ご本人に聞いてみる 新人「次回、何を一緒に確認しましょうか？」お客様「食器棚の上の段に、お皿を戻すときが気になります」",
+    "slide-4.jpg": "メモには、次の担当がそのまま聞ける一言を 「肩がつらい」に一行足します。次回の質問「棚にお皿を戻すとき、どうでしたか？」担当が替わっても、前回の話の続きから始められます。",
+    "slide-5.jpg": "続かないのは、決めたことが残らないから 明日の朝礼後、店長が次の担当に聞きます。「あのメモを見て、最初に何て聞く？」来店後は「どんな返事だった？」まで確認します。",
+    "slide-6.jpg": "無料の振り返りシート。記入例・架空のお店。前回決めた一言、次回、何を一緒に確認しましょうか？。その一言、試せた？、できた。実際に起きたこと、「棚にお皿を戻すとき」と教えてもらえた。次の施術で試す一言、棚にお皿を戻すとき、どうでしたか？。店長の欄、次の担当は何と聞いた？　返事は？。次に店長と話す日、明日の朝礼後。このシートを毎日アプリで回すのがシーンパレット。DMで「シート」と送ってください。手作業でお送りします。"
+  },
+  "source": "https://www.instagram.com/enovloom/"
+}

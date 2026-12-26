@@ -1,0 +1,29 @@
+{
+  "publishAt": "2026-12-29T18:00:00+09:00",
+  "approved": false,
+  "autoApprove": true,
+  "captionFile": "caption.txt",
+  "painId": "P7",
+  "hookType": "C",
+  "shareReason": "言い方の見本",
+  "shareReasonDetail": "担当が替わるとき、最初に聞く一言をスタッフ同士で共有できる。",
+  "saveReason": "手順",
+  "hypothesis": "担当交代時に店長がすぐ使える問いを冒頭に置くと、同じ経過時間のカルーセルより保存率が上がるか。",
+  "series": "店長の振り返り #05",
+  "type": "story",
+  "media": [
+    "story.jpg"
+  ],
+  "sourcePost": "2026-12-29-1800_studio_hikitsugi",
+  "brain": {
+    "painId": "P7",
+    "hookType": "C",
+    "shareReason": "言い方の見本",
+    "shareReasonDetail": "担当が替わるとき、最初に聞く一言をスタッフ同士で共有できる。",
+    "saveReason": "手順",
+    "hypothesis": "担当交代時に店長がすぐ使える問いを冒頭に置くと、同じ経過時間のカルーセルより保存率が上がるか。",
+    "series": "店長の振り返り #05",
+    "planner": "codex",
+    "campaign": "scenepalette_monitor"
+  }
+}

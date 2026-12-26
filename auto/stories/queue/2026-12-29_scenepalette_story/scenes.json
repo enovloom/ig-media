@@ -1,0 +1,21 @@
+{
+  "visualFormat": "scenepalette_v1",
+  "theme": "lantern",
+  "hook": [
+    "次の担当に、",
+    "何を聞いてもらう？"
+  ],
+  "alternativeHook": [
+    "店長「引き継ぎ、済んだ？」",
+    "新人「書きました！」"
+  ],
+  "coverTitle": "「肩がつらい」だけ？",
+  "alternativeCoverTitle": "メモは残したのに",
+  "series": "店長の振り返り #05",
+  "scene": 2,
+  "audio": "silent",
+  "type": "story",
+  "role": "story",
+  "storyLine": "引き継ぎメモに、次の担当が聞く一言を。",
+  "sourcePost": "2026-12-29-1800_studio_hikitsugi"
+}
