@@ -1161,5 +1161,12 @@
     "attempts": 1,
     "startedAt": "2026-12-25T09:17:42.1914817+00:00",
     "containerId": "17886462717675689"
+  },
+  "2026-12-23-1800_studio_atode": {
+    "attempts": 1,
+    "scheduledFor": "2026-12-27T09:00:00Z",
+    "status": "publishing",
+    "startedAt": "2026-12-27T09:06:00.8663469+00:00",
+    "containerId": "17886889479675689"
   }
 }
