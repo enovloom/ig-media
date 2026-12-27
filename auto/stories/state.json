@@ -54,5 +54,12 @@
     "attempts": 1,
     "startedAt": "2026-12-25T09:16:50.0169235+00:00",
     "containerId": "17886462519675689"
+  },
+  "2026-12-23_scenepalette_story": {
+    "attempts": 1,
+    "scheduledFor": "2026-12-27T09:00:00Z",
+    "status": "publishing",
+    "startedAt": "2026-12-27T09:05:27.4888478+00:00",
+    "containerId": "17886889323675689"
   }
 }
