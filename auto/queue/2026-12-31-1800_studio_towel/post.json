@@ -1,0 +1,49 @@
+{
+  "publishAt": "2026-12-31T18:00:00+09:00",
+  "approved": false,
+  "autoApprove": true,
+  "captionFile": "caption.txt",
+  "painId": "P1",
+  "hookType": "C",
+  "shareReason": "言い方の見本",
+  "shareReasonDetail": "毎回使うタオルを声かけの合図にする練習を新人と共有できる。",
+  "saveReason": "手順",
+  "hypothesis": "店長の返しを冒頭に置くと、同程度の公開経過のカルーセルに比べて保存率が上がるか。",
+  "series": "店長の振り返り #06",
+  "type": "carousel",
+  "template": "scenepalette",
+  "brain": {
+    "painId": "P1",
+    "hookType": "C",
+    "shareReason": "言い方の見本",
+    "shareReasonDetail": "毎回使うタオルを声かけの合図にする練習を新人と共有できる。",
+    "saveReason": "手順",
+    "hypothesis": "店長の返しを冒頭に置くと、同程度の公開経過のカルーセルに比べて保存率が上がるか。",
+    "series": "店長の振り返り #06",
+    "planner": "codex",
+    "theme": "やり方",
+    "role": "やり方",
+    "experiment": "SP_towel_cue",
+    "variant": "C",
+    "offerId": "scenepalette_sheet",
+    "cta": "dm_sheet"
+  },
+  "media": [
+    "slide-1.jpg",
+    "slide-2.jpg",
+    "slide-3.jpg",
+    "slide-4.jpg",
+    "slide-5.jpg",
+    "slide-6.jpg"
+  ],
+  "coverFile": "cover.jpg",
+  "altText": {
+    "slide-1.jpg": "整体店のイラスト。施術前「また忘れた…」店長「何を合図にする？」。タオルを広げたら",
+    "slide-2.jpg": "新人「今日も、寒くないか聞きそびれました」 整体店で施術が終わったあと。 店長「いつも施術の前に、必ずやることは？」 新人「足元にタオルをかけます」",
+    "slide-3.jpg": "店長「じゃあ、タオルを広げたときに何て聞く？」 新人「足元、冷えていませんか？」 店長「今ここで、私をお客様役にしてやってみよう」",
+    "slide-4.jpg": "タオルを広げながら一度、声に出してみる 新人「足元、冷えていませんか？」 店長がお客様役で「少し寒いです」 新人「もう一枚お持ちしましょうか？」",
+    "slide-5.jpg": "続かないのは、決めたことが残らないから シートには「タオルを広げたら、足元の冷えを聞く」と書きます。 明日の施術後、店長から「タオルのときに聞けた？ どんな返事だった？」",
+    "slide-6.jpg": "無料の振り返りシート。記入例・架空のお店。前回決めた一言、タオルを広げたら「足元、冷えていませんか？」。その一言、試せた？、できた。実際に起きたこと、「少し寒いです」と返ってきた。次の施術で試す一言、もう一枚お持ちしましょうか？。店長の欄、タオルのときに聞けた？ どんな返事だった？。次に店長と話す日、明日の施術後。このシートを毎日アプリで回すのがシーンパレット。DMで「シート」と送ってください。手作業でお送りします。"
+  },
+  "source": "https://www.instagram.com/enovloom/"
+}

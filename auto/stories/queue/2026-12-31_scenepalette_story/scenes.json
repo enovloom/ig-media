@@ -1,0 +1,21 @@
+{
+  "visualFormat": "scenepalette_v1",
+  "theme": "lantern",
+  "hook": [
+    "施術前「また忘れた…」",
+    "店長「何を合図にする？」"
+  ],
+  "alternativeHook": [
+    "施術前の声かけを",
+    "忘れる新人へ"
+  ],
+  "coverTitle": "タオルを広げたら",
+  "alternativeCoverTitle": "明日は忘れずに？",
+  "series": "店長の振り返り #06",
+  "scene": 1,
+  "audio": "silent",
+  "type": "story",
+  "role": "story",
+  "sourcePost": "2026-12-31-1800_studio_towel",
+  "storyLine": "タオルを広げたら「足元、冷えていませんか？」"
+}

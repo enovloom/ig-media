@@ -1,0 +1,29 @@
+{
+  "publishAt": "2026-12-31T18:00:00+09:00",
+  "approved": false,
+  "autoApprove": true,
+  "captionFile": "caption.txt",
+  "painId": "P1",
+  "hookType": "C",
+  "shareReason": "言い方の見本",
+  "shareReasonDetail": "毎回使うタオルを声かけの合図にする練習を新人と共有できる。",
+  "saveReason": "手順",
+  "hypothesis": "店長の返しを冒頭に置くと、同程度の公開経過のカルーセルに比べて保存率が上がるか。",
+  "series": "店長の振り返り #06",
+  "type": "story",
+  "media": [
+    "story.jpg"
+  ],
+  "sourcePost": "2026-12-31-1800_studio_towel",
+  "brain": {
+    "painId": "P1",
+    "hookType": "C",
+    "shareReason": "言い方の見本",
+    "shareReasonDetail": "毎回使うタオルを声かけの合図にする練習を新人と共有できる。",
+    "saveReason": "手順",
+    "hypothesis": "店長の返しを冒頭に置くと、同程度の公開経過のカルーセルに比べて保存率が上がるか。",
+    "series": "店長の振り返り #06",
+    "planner": "codex",
+    "campaign": "scenepalette_monitor"
+  }
+}
