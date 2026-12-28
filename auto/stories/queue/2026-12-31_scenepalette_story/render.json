@@ -1,0 +1,34 @@
+{
+  "hash": "f294e5d963743ba1",
+  "assetHashes": {
+    "assets/scenepalette/clinic-scenes.png": "e5d1a78fbf78fe16c5147e95ba314e263a617d554d7c3126bee42c6f4eed8c20",
+    "assets/scenepalette/lantern.png": "1d25cf9f2b1a7217f8b04e3cb8d85a116347fe0c62acda6d163c6b22639ace40",
+    "fonts/NotoSansJP.ttf": "c2f3b4d463500a2ddcd3849cded1fceeb9fd6d1c32e6cbecd568453ba50fc68f"
+  },
+  "files": {
+    "cover.jpg": "0fd205ff1dc414d27f9f23a01bdc3f52def2887d515c04e1fe83277398576f44",
+    "cover-b.jpg": "90dae2a19f77300053bce4f7a9eec17b530a62e9e609fa3242601a6fff1229f7",
+    "story.jpg": "0845977e66e5a92b6acf4507893fbaf3c20fa57e51f5f12d5404342a8cdead43"
+  },
+  "geometry": [
+    {
+      "name": "cover.jpg",
+      "width": 1080,
+      "height": 1350,
+      "safe": true
+    },
+    {
+      "name": "cover-b.jpg",
+      "width": 1080,
+      "height": 1350,
+      "safe": true
+    },
+    {
+      "name": "story.jpg",
+      "width": 1080,
+      "height": 1920,
+      "safe": true
+    }
+  ],
+  "renderedAt": "2026-12-28T09:12:10.795Z"
+}
