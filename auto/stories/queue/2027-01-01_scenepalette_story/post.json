@@ -1,0 +1,31 @@
+{
+  "publishAt": "2027-01-01T18:00:00+09:00",
+  "approved": false,
+  "autoApprove": true,
+  "captionFile": "caption.txt",
+  "painId": "P6",
+  "hookType": "C",
+  "shareReason": "言い方の見本",
+  "shareReasonDetail": "朝礼で待ち時間の伝え方を店長と新人が交代で試せる。",
+  "saveReason": "手順",
+  "hypothesis": "朝礼の説明をお客様の質問で始めると、公開後の経過が近い同形式に比べて保存率が上がるか。",
+  "series": "店長の振り返り #07",
+  "type": "story",
+  "media": [
+    "story.jpg"
+  ],
+  "sourcePost": "2027-01-01-1800_studio_machijikan",
+  "brain": {
+    "painId": "P6",
+    "hookType": "C",
+    "shareReason": "言い方の見本",
+    "shareReasonDetail": "朝礼で待ち時間の伝え方を店長と新人が交代で試せる。",
+    "saveReason": "手順",
+    "hypothesis": "朝礼の説明をお客様の質問で始めると、公開後の経過が近い同形式に比べて保存率が上がるか。",
+    "series": "店長の振り返り #07",
+    "planner": "codex",
+    "campaign": "scenepalette_monitor",
+    "experiment": "SP_waiting_time",
+    "offerId": "scenepalette_sheet"
+  }
+}

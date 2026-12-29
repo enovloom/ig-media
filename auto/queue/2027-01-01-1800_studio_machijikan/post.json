@@ -1,0 +1,49 @@
+{
+  "publishAt": "2027-01-01T18:00:00+09:00",
+  "approved": false,
+  "autoApprove": true,
+  "captionFile": "caption.txt",
+  "painId": "P6",
+  "hookType": "C",
+  "shareReason": "言い方の見本",
+  "shareReasonDetail": "朝礼で待ち時間の伝え方を店長と新人が交代で試せる。",
+  "saveReason": "手順",
+  "hypothesis": "朝礼の説明をお客様の質問で始めると、公開後の経過が近い同形式に比べて保存率が上がるか。",
+  "series": "店長の振り返り #07",
+  "type": "carousel",
+  "template": "scenepalette",
+  "brain": {
+    "painId": "P6",
+    "hookType": "C",
+    "shareReason": "言い方の見本",
+    "shareReasonDetail": "朝礼で待ち時間の伝え方を店長と新人が交代で試せる。",
+    "saveReason": "手順",
+    "hypothesis": "朝礼の説明をお客様の質問で始めると、公開後の経過が近い同形式に比べて保存率が上がるか。",
+    "series": "店長の振り返り #07",
+    "planner": "codex",
+    "theme": "やり方",
+    "role": "やり方",
+    "experiment": "SP_waiting_time",
+    "variant": "C",
+    "offerId": "scenepalette_sheet",
+    "cta": "dm_sheet"
+  },
+  "media": [
+    "slide-1.jpg",
+    "slide-2.jpg",
+    "slide-3.jpg",
+    "slide-4.jpg",
+    "slide-5.jpg",
+    "slide-6.jpg"
+  ],
+  "coverFile": "cover.jpg",
+  "altText": {
+    "slide-1.jpg": "整体店のイラスト。「施術まであと何分？」店長「何て返す？」 「もう少し」って何分？",
+    "slide-2.jpg": "朝礼で、店長がお客様役になる 店長「施術まであと何分ですか？」 新人「もう少しお待ちください」 店長「コンビニに行って戻れるかな？」",
+    "slide-3.jpg": "新人「それだと、私も分からないです」 店長「まだ開始時刻が分からないとき、何なら約束できる？」 新人「確認して、私がここに戻る時間です」",
+    "slide-4.jpg": "「もう少し」を次に声をかける時刻に 新人「担当に確認して、私が３時にここへお伝えに来ます」 店長「３時にまだ分からなかったら？」 新人「その時点の状況をお伝えします」",
+    "slide-5.jpg": "続かないのは、決めたことが残らないから シートに「次に声をかける時刻を伝える」と残します。 明日の朝礼で店長が聞くのは「約束した時刻に戻れた？ 何て言われた？」 機会がなければ、役を交代してもう一度。",
+    "slide-6.jpg": "無料の振り返りシート。記入例・架空のお店。前回決めた一言、「３時に私がここへお伝えに来ます」。その一言、試せた？、できた。実際に起きたこと、３時に戻ると「ここで待ちます」と言われた。次の施術で試す一言、こちらでお待ちになりますか？。店長の欄、約束した時刻に戻れた？ 何て言われた？。次に店長と話す日、明日の朝礼。このシートを毎日アプリで回すのがシーンパレット。DMで「シート」と送ってください。手作業でお送りします。"
+  },
+  "source": "https://www.instagram.com/enovloom/"
+}
