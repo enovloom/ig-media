@@ -1183,10 +1183,13 @@
     "status": "published"
   },
   "2026-12-29-1800_studio_hikitsugi": {
+    "postedAt": "2026-12-29T09:48:52.1237734+00:00",
+    "startedAt": "2026-12-29T09:48:45.8832997+00:00",
+    "containerId": "17887266705675689",
+    "mediaId": "18109648283655886",
+    "permalink": "https://www.instagram.com/p/DhhyrTIDTYx/",
     "attempts": 1,
     "scheduledFor": "2026-12-29T09:00:00Z",
-    "status": "publishing",
-    "startedAt": "2026-12-29T09:48:45.8832997+00:00",
-    "containerId": "17887266705675689"
+    "status": "published"
   }
 }
