@@ -1193,10 +1193,13 @@
     "status": "published"
   },
   "2026-12-22-1800_studio_orikaeshi": {
-    "scheduledFor": "2026-12-30T09:00:00Z",
+    "permalink": "https://www.instagram.com/p/DhkWh9yFjuP/",
     "startedAt": "2026-12-30T09:40:17.2357029+00:00",
-    "status": "publishing",
-    "containerId": "17887446159675689",
-    "attempts": 1
+    "postedAt": "2026-12-30T09:40:24.2769632+00:00",
+    "scheduledFor": "2026-12-30T09:00:00Z",
+    "status": "published",
+    "mediaId": "18159081664556453",
+    "attempts": 1,
+    "containerId": "17887446159675689"
   }
 }
