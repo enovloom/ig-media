@@ -1191,5 +1191,12 @@
     "attempts": 1,
     "scheduledFor": "2026-12-29T09:00:00Z",
     "status": "published"
+  },
+  "2026-12-22-1800_studio_orikaeshi": {
+    "scheduledFor": "2026-12-30T09:00:00Z",
+    "startedAt": "2026-12-30T09:40:17.2357029+00:00",
+    "status": "publishing",
+    "containerId": "17887446159675689",
+    "attempts": 1
   }
 }
