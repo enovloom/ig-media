@@ -1,0 +1,21 @@
+{
+  "visualFormat": "scenepalette_v1",
+  "theme": "lantern",
+  "hook": [
+    "施術後「一つでいいです」",
+    "店長「そこで何て返す？」"
+  ],
+  "alternativeHook": [
+    "施術後の説明が長い新人に",
+    "「もっと短く」の前に"
+  ],
+  "coverTitle": "どこで話を切る？",
+  "alternativeCoverTitle": "説明が長い新人に",
+  "series": "店長の振り返り #08",
+  "scene": 1,
+  "audio": "silent",
+  "type": "story",
+  "role": "story",
+  "sourcePost": "2027-01-02-1800_studio_hitotsudake",
+  "storyLine": "「一つでいいです」の続きだけ、店長と練習。"
+}

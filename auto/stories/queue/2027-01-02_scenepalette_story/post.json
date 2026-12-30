@@ -1,0 +1,33 @@
+{
+  "publishAt": "2027-01-02T18:00:00+09:00",
+  "approved": false,
+  "autoApprove": true,
+  "captionFile": "caption.txt",
+  "painId": "P4",
+  "hookType": "C",
+  "shareReason": "言い方の見本",
+  "shareReasonDetail": "説明が長くなった新人と、相手の一言で話を切り上げる練習ができる。",
+  "saveReason": "手順",
+  "hypothesis": "説明の長さを注意する前にお客様の言葉を示すと、公開後の経過が近いカルーセルに比べて保存率が上がるか。",
+  "series": "店長の振り返り #08",
+  "type": "story",
+  "media": [
+    "story.jpg"
+  ],
+  "sourcePost": "2027-01-02-1800_studio_hitotsudake",
+  "brain": {
+    "painId": "P4",
+    "hookType": "C",
+    "shareReason": "言い方の見本",
+    "shareReasonDetail": "説明が長くなった新人と、相手の一言で話を切り上げる練習ができる。",
+    "saveReason": "手順",
+    "hypothesis": "説明の長さを注意する前にお客様の言葉を示すと、公開後の経過が近いカルーセルに比べて保存率が上がるか。",
+    "series": "店長の振り返り #08",
+    "planner": "codex",
+    "experiment": "SP_one_at_a_time",
+    "offerId": "scenepalette_sheet",
+    "cta": "dm_sheet",
+    "variant": "C",
+    "campaign": "scenepalette_monitor"
+  }
+}
