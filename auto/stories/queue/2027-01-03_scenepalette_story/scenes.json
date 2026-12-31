@@ -1,0 +1,21 @@
+{
+  "visualFormat": "scenepalette_v1",
+  "theme": "lantern",
+  "hook": [
+    "施術後の報告「特になし」",
+    "店長「何か変えた？」"
+  ],
+  "alternativeHook": [
+    "店長が休みの日",
+    "何があったか分からない"
+  ],
+  "coverTitle": "「特になし」の中身",
+  "alternativeCoverTitle": "休みの日の報告",
+  "series": "店長の振り返り #09",
+  "scene": 0,
+  "audio": "silent",
+  "type": "story",
+  "role": "story",
+  "sourcePost": "2027-01-03-1800_studio_onryo",
+  "storyLine": "「特になし」の日に、音量を下げていた。"
+}

@@ -1,0 +1,33 @@
+{
+  "publishAt": "2027-01-03T18:00:00+09:00",
+  "approved": false,
+  "autoApprove": false,
+  "captionFile": "caption.txt",
+  "painId": "P8",
+  "hookType": "C",
+  "shareReason": "言い方の見本",
+  "shareReasonDetail": "店長が休みの日の小さな工夫を、翌日の報告で聞き出す例を共有できる。",
+  "saveReason": "手順",
+  "hypothesis": "「特になし」への店長の問いを冒頭に出すと、同じ経過時間のカルーセルより保存率が上がるか。",
+  "series": "店長の振り返り #09",
+  "type": "story",
+  "media": [
+    "story.jpg"
+  ],
+  "sourcePost": "2027-01-03-1800_studio_onryo",
+  "brain": {
+    "painId": "P8",
+    "hookType": "C",
+    "shareReason": "言い方の見本",
+    "shareReasonDetail": "店長が休みの日の小さな工夫を、翌日の報告で聞き出す例を共有できる。",
+    "saveReason": "手順",
+    "hypothesis": "「特になし」への店長の問いを冒頭に出すと、同じ経過時間のカルーセルより保存率が上がるか。",
+    "series": "店長の振り返り #09",
+    "planner": "codex",
+    "experiment": "SP_one_at_a_time",
+    "offerId": "scenepalette_sheet",
+    "cta": "dm_sheet",
+    "variant": "C",
+    "campaign": "scenepalette_monitor"
+  }
+}

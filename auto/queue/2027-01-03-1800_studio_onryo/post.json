@@ -1,0 +1,49 @@
+{
+  "publishAt": "2027-01-03T18:00:00+09:00",
+  "approved": false,
+  "autoApprove": false,
+  "captionFile": "caption.txt",
+  "painId": "P8",
+  "hookType": "C",
+  "shareReason": "言い方の見本",
+  "shareReasonDetail": "店長が休みの日の小さな工夫を、翌日の報告で聞き出す例を共有できる。",
+  "saveReason": "手順",
+  "hypothesis": "「特になし」への店長の問いを冒頭に出すと、同じ経過時間のカルーセルより保存率が上がるか。",
+  "series": "店長の振り返り #09",
+  "type": "carousel",
+  "template": "scenepalette",
+  "brain": {
+    "painId": "P8",
+    "hookType": "C",
+    "shareReason": "言い方の見本",
+    "shareReasonDetail": "店長が休みの日の小さな工夫を、翌日の報告で聞き出す例を共有できる。",
+    "saveReason": "手順",
+    "hypothesis": "「特になし」への店長の問いを冒頭に出すと、同じ経過時間のカルーセルより保存率が上がるか。",
+    "series": "店長の振り返り #09",
+    "planner": "codex",
+    "experiment": "SP_one_at_a_time",
+    "offerId": "scenepalette_sheet",
+    "cta": "dm_sheet",
+    "variant": "C",
+    "role": "やり方",
+    "theme": "やり方"
+  },
+  "media": [
+    "slide-1.jpg",
+    "slide-2.jpg",
+    "slide-3.jpg",
+    "slide-4.jpg",
+    "slide-5.jpg",
+    "slide-6.jpg"
+  ],
+  "coverFile": "cover.jpg",
+  "altText": {
+    "slide-1.jpg": "整体店のイラスト。施術後の報告「特になし」店長「何か変えた？」。「特になし」の中身。",
+    "slide-2.jpg": "店長が休みの日の報告は「特になし」新人「困ったことはなかったです」店長「お客様に頼まれて、いつもと変えたことはあった？」",
+    "slide-3.jpg": "「そういえば、音楽を小さくしました」お客様「今日は静かに過ごしたくて」新人「音楽を少し下げますね」お客様「このくらいがいいです」",
+    "slide-4.jpg": "「静かな方が好き」と決めつけずに残す店長「『今日』って言ってたんだね。次はどう聞く？」新人「今日の音量はいかがですか？」",
+    "slide-5.jpg": "続かないのは、決めたことが残らないからシートに、下げた音量とお客様の返事を残します。明日の施術後、店長「音量を聞けた？ どんな返事だった？」機会がなければ、店長と練習。",
+    "slide-6.jpg": "無料の振り返りシート。記入例・架空のお店。前回決めた一言 「音楽を少し下げますね」。その一言、試せた？ できた。実際に起きたこと 下げたら「このくらいがいいです」。次の施術で試す一言 「今日の音量はいかがですか？」。店長の欄 音量を聞けた？ どんな返事だった？。次に店長と話す日 明日の施術後。このシートを毎日アプリで回すのがシーンパレット。DMで「シート」と送ってください。手作業でお送りします。"
+  },
+  "source": "https://www.instagram.com/enovloom/"
+}
