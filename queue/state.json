@@ -1201,5 +1201,12 @@
     "mediaId": "18159081664556453",
     "attempts": 1,
     "containerId": "17887446159675689"
+  },
+  "2026-12-31-1800_studio_towel": {
+    "status": "publishing",
+    "attempts": 1,
+    "scheduledFor": "2026-12-31T09:00:00Z",
+    "startedAt": "2026-12-31T09:40:10.1985380+00:00",
+    "containerId": "17887624614675689"
   }
 }
