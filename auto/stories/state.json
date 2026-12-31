@@ -94,5 +94,12 @@
     "mediaId": "18084486395394806",
     "attempts": 1,
     "containerId": "17887445802675689"
+  },
+  "2026-12-31_scenepalette_story": {
+    "status": "publishing",
+    "attempts": 1,
+    "scheduledFor": "2026-12-31T09:00:00Z",
+    "startedAt": "2026-12-31T09:39:36.7650353+00:00",
+    "containerId": "17887624434675689"
   }
 }
