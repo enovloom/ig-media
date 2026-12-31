@@ -1203,10 +1203,13 @@
     "containerId": "17887446159675689"
   },
   "2026-12-31-1800_studio_towel": {
-    "status": "publishing",
-    "attempts": 1,
-    "scheduledFor": "2026-12-31T09:00:00Z",
+    "status": "published",
+    "postedAt": "2026-12-31T09:40:16.2050212+00:00",
+    "mediaId": "18099952943176129",
+    "containerId": "17887624614675689",
     "startedAt": "2026-12-31T09:40:10.1985380+00:00",
-    "containerId": "17887624614675689"
+    "permalink": "https://www.instagram.com/p/Dhm7T58pfKo/",
+    "attempts": 1,
+    "scheduledFor": "2026-12-31T09:00:00Z"
   }
 }
