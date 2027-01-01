@@ -1213,10 +1213,13 @@
     "scheduledFor": "2026-12-31T09:00:00Z"
   },
   "2027-01-01-1800_studio_machijikan": {
-    "status": "publishing",
-    "containerId": "17887907592675689",
-    "scheduledFor": "2027-01-01T09:00:00Z",
     "attempts": 1,
+    "postedAt": "2027-01-01T09:58:46.1960050+00:00",
+    "permalink": "https://www.instagram.com/p/DhpiOM4GYp-/",
+    "mediaId": "17919286986668029",
+    "containerId": "17887907592675689",
+    "status": "published",
+    "scheduledFor": "2027-01-01T09:00:00Z",
     "startedAt": "2027-01-01T09:58:39.7444123+00:00"
   }
 }
