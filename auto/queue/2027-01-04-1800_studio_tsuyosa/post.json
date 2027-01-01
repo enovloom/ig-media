@@ -1,0 +1,49 @@
+{
+  "publishAt": "2027-01-04T18:00:00+09:00",
+  "approved": false,
+  "autoApprove": true,
+  "captionFile": "caption.txt",
+  "painId": "P1",
+  "hookType": "C",
+  "shareReason": "言い方の見本",
+  "shareReasonDetail": "圧を変えた後の確認を、新人と店長が交代して練習できる。",
+  "saveReason": "手順",
+  "hypothesis": "圧を弱めた後という確認のタイミングを表紙に書くと、同じ経過時間のカルーセルより保存率が上がるか。",
+  "series": "店長の振り返り #10",
+  "type": "carousel",
+  "template": "scenepalette",
+  "brain": {
+    "painId": "P1",
+    "hookType": "C",
+    "shareReason": "言い方の見本",
+    "shareReasonDetail": "圧を変えた後の確認を、新人と店長が交代して練習できる。",
+    "saveReason": "手順",
+    "hypothesis": "圧を弱めた後という確認のタイミングを表紙に書くと、同じ経過時間のカルーセルより保存率が上がるか。",
+    "series": "店長の振り返り #10",
+    "planner": "codex",
+    "experiment": "SP_after_pressure",
+    "offerId": "scenepalette_sheet",
+    "cta": "dm_sheet",
+    "variant": "C",
+    "role": "やり方",
+    "theme": "やり方"
+  },
+  "media": [
+    "slide-1.jpg",
+    "slide-2.jpg",
+    "slide-3.jpg",
+    "slide-4.jpg",
+    "slide-5.jpg",
+    "slide-6.jpg"
+  ],
+  "coverFile": "cover.jpg",
+  "altText": {
+    "slide-1.jpg": "整体店で店長と新人が話すイラスト。圧を変えた、その後。新人「強さは聞きました」店長「弱めた後も？」",
+    "slide-2.jpg": "昨日決めたのは圧を変えたら、もう一度聞く　新人「強さはいかがですか？」　お客様「もう少し弱くできますか？」　新人「はい、弱めますね」",
+    "slide-3.jpg": "店長「弱めた後も聞けた？」　新人「いえ、最初に聞いただけです」　店長「じゃあ私がお客様役ね。弱めたところからやってみよう」",
+    "slide-4.jpg": "「これで大丈夫？」を言い換えてみる　新人「今の強さはいかがですか？」　店長がお客様役で「もう少しだけ弱く」　新人「はい。今はどうですか？」",
+    "slide-5.jpg": "続かないのは、決めたことが残らないから　シートに、圧を変えた後の一言を残します。　明日の施術後、店長「弱めた後、何て返ってきた？」　機会がなければ、また店長と練習。",
+    "slide-6.jpg": "無料の振り返りシート。記入例・架空のお店。前回決めた一言 「今の強さはいかがですか？」。その一言、試せた？ できなかった。実際に起きたこと 圧を弱めた後は聞かなかった。次の施術で試す一言 「今の強さはいかがですか？」。店長の欄 弱めた後、何て返ってきた？。次に店長と話す日 明日の施術後。このシートを毎日アプリで回すのがシーンパレット。DMで「シート」と送ってください。手作業でお送りします。"
+  },
+  "source": "https://www.instagram.com/enovloom/"
+}

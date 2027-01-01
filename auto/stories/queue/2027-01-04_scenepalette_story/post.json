@@ -1,0 +1,31 @@
+{
+  "publishAt": "2027-01-04T18:00:00+09:00",
+  "approved": false,
+  "autoApprove": true,
+  "captionFile": "caption.txt",
+  "painId": "P1",
+  "hookType": "C",
+  "shareReason": "言い方の見本",
+  "shareReasonDetail": "圧を変えた後の確認を、新人と店長が交代して練習できる。",
+  "saveReason": "手順",
+  "hypothesis": "圧を弱めた後という確認のタイミングを表紙に書くと、同じ経過時間のカルーセルより保存率が上がるか。",
+  "series": "店長の振り返り #10",
+  "type": "story",
+  "brain": {
+    "painId": "P1",
+    "hookType": "C",
+    "shareReason": "言い方の見本",
+    "shareReasonDetail": "圧を変えた後の確認を、新人と店長が交代して練習できる。",
+    "saveReason": "手順",
+    "hypothesis": "圧を弱めた後という確認のタイミングを表紙に書くと、同じ経過時間のカルーセルより保存率が上がるか。",
+    "series": "店長の振り返り #10",
+    "planner": "codex",
+    "experiment": "SP_after_pressure",
+    "offerId": "scenepalette_sheet",
+    "campaign": "scenepalette_monitor"
+  },
+  "media": [
+    "story.jpg"
+  ],
+  "sourcePost": "2027-01-04-1800_studio_tsuyosa"
+}
