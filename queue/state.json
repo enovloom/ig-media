@@ -1207,9 +1207,16 @@
     "postedAt": "2026-12-31T09:40:16.2050212+00:00",
     "mediaId": "18099952943176129",
     "containerId": "17887624614675689",
-    "startedAt": "2026-12-31T09:40:10.1985380+00:00",
+    "startedAt": "2026-12-31T09:40:10.198538+00:00",
     "permalink": "https://www.instagram.com/p/Dhm7T58pfKo/",
     "attempts": 1,
     "scheduledFor": "2026-12-31T09:00:00Z"
+  },
+  "2027-01-01-1800_studio_machijikan": {
+    "status": "publishing",
+    "containerId": "17887907592675689",
+    "scheduledFor": "2027-01-01T09:00:00Z",
+    "attempts": 1,
+    "startedAt": "2027-01-01T09:58:39.7444123+00:00"
   }
 }
