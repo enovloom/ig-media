@@ -1,0 +1,33 @@
+{
+  "publishAt": "2027-01-05T18:00:00+09:00",
+  "approved": false,
+  "autoApprove": true,
+  "captionFile": "caption.txt",
+  "painId": "P7",
+  "hookType": "C",
+  "shareReason": "言い方の見本",
+  "shareReasonDetail": "先輩同士で施術中の会話量の教え方をそろえるため。",
+  "saveReason": "手順",
+  "hypothesis": "表紙の返しで静かに過ごしたいお客様を具体的に示すと、同程度の経過時間のカルーセルよりシェア率が高くなるか。",
+  "series": "店長の振り返り #11",
+  "type": "story",
+  "brain": {
+    "painId": "P7",
+    "hookType": "C",
+    "shareReason": "言い方の見本",
+    "shareReasonDetail": "先輩同士で施術中の会話量の教え方をそろえるため。",
+    "saveReason": "手順",
+    "hypothesis": "表紙の返しで静かに過ごしたいお客様を具体的に示すと、同程度の経過時間のカルーセルよりシェア率が高くなるか。",
+    "series": "店長の振り返り #11",
+    "planner": "codex",
+    "experiment": "SP_shizuka",
+    "offerId": "scenepalette_sheet",
+    "variant": "C",
+    "campaign": "scenepalette_monitor"
+  },
+  "media": [
+    "story.jpg"
+  ],
+  "source": "https://www.instagram.com/enovloom/",
+  "sourcePost": "2027-01-05-1800_studio_shizuka"
+}

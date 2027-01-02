@@ -1,0 +1,21 @@
+{
+  "visualFormat": "scenepalette_v1",
+  "theme": "lantern",
+  "hook": [
+    "新人「施術中、話すべき？」",
+    "店長「休みたい方には？」"
+  ],
+  "alternativeHook": [
+    "新人「施術中、話すべき？」",
+    "店長「どう思う？」"
+  ],
+  "coverTitle": "施術中の会話",
+  "alternativeCoverTitle": "先輩で違う答え",
+  "series": "店長の振り返り #11",
+  "scene": 2,
+  "audio": "silent",
+  "type": "story",
+  "role": "story",
+  "sourcePost": "2027-01-05-1800_studio_shizuka",
+  "storyLine": "会話の量は、施術前にお客様に聞いてみる。"
+}
