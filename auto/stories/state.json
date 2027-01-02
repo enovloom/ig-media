@@ -114,5 +114,12 @@
     "status": "published",
     "scheduledFor": "2027-01-01T09:00:00Z",
     "startedAt": "2027-01-01T09:58:01.6726401+00:00"
+  },
+  "2027-01-02_scenepalette_story": {
+    "scheduledFor": "2027-01-02T09:00:00Z",
+    "attempts": 1,
+    "startedAt": "2027-01-02T09:25:59.2222412+00:00",
+    "containerId": "17888087544675689",
+    "status": "publishing"
   }
 }
