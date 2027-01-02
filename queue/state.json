@@ -1223,10 +1223,13 @@
     "startedAt": "2027-01-01T09:58:39.7444123+00:00"
   },
   "2027-01-02-1800_studio_hitotsudake": {
-    "scheduledFor": "2027-01-02T09:00:00Z",
-    "attempts": 1,
     "startedAt": "2027-01-02T09:26:46.8513637+00:00",
+    "permalink": "https://www.instagram.com/p/DhsDVnyjhuL/",
+    "status": "published",
+    "attempts": 1,
     "containerId": "17888087805675689",
-    "status": "publishing"
+    "postedAt": "2027-01-02T09:26:55.4369686+00:00",
+    "scheduledFor": "2027-01-02T09:00:00Z",
+    "mediaId": "18108600644652331"
   }
 }
