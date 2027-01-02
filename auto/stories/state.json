@@ -116,10 +116,13 @@
     "startedAt": "2027-01-01T09:58:01.6726401+00:00"
   },
   "2027-01-02_scenepalette_story": {
-    "scheduledFor": "2027-01-02T09:00:00Z",
-    "attempts": 1,
     "startedAt": "2027-01-02T09:25:59.2222412+00:00",
+    "permalink": "https://www.instagram.com/stories/enovloom/4065638849501533810",
+    "status": "published",
+    "attempts": 1,
     "containerId": "17888087544675689",
-    "status": "publishing"
+    "postedAt": "2027-01-02T09:26:03.0631429+00:00",
+    "scheduledFor": "2027-01-02T09:00:00Z",
+    "mediaId": "18122237192034772"
   }
 }
