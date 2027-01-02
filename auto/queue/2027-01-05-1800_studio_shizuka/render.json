@@ -1,0 +1,63 @@
+{
+  "hash": "e38fcadc56d6a4ce",
+  "assetHashes": {
+    "assets/scenepalette/clinic-scenes.png": "e5d1a78fbf78fe16c5147e95ba314e263a617d554d7c3126bee42c6f4eed8c20",
+    "assets/scenepalette/lantern.png": "1d25cf9f2b1a7217f8b04e3cb8d85a116347fe0c62acda6d163c6b22639ace40",
+    "fonts/NotoSansJP.ttf": "c2f3b4d463500a2ddcd3849cded1fceeb9fd6d1c32e6cbecd568453ba50fc68f"
+  },
+  "files": {
+    "cover.jpg": "5b481090dcd99983c60c9a678e51efdbd4c49e4ec7f87d30ee98f1c77f3b72c2",
+    "cover-b.jpg": "f24d890bb7f44f5bdb1207f06fa7a036f8126520ce7113cb12bfa159fd9de1dc",
+    "slide-1.jpg": "5b481090dcd99983c60c9a678e51efdbd4c49e4ec7f87d30ee98f1c77f3b72c2",
+    "slide-2.jpg": "454cc4d98f6caf917673fbada86e34224fec6a87758a3759486a11b04b56b805",
+    "slide-3.jpg": "c6aa459f5b5a3a50f9167eedd965394e29d8d169049c90c92b487670c473158d",
+    "slide-4.jpg": "11676dfee7966694c1c67d90244ba7af1c2525cbec772a1440258ee51d9baaa9",
+    "slide-5.jpg": "279bea06ff52b6f0c5abd428b080667cb687c63f688adcc43bc107a06fa9bfc1",
+    "slide-6.jpg": "b8dae69b97677bb276e399323cf366823ee719481f1bc19b1d2831670d45d108"
+  },
+  "geometry": [
+    {
+      "name": "cover.jpg",
+      "width": 1080,
+      "height": 1350,
+      "safe": true
+    },
+    {
+      "name": "cover-b.jpg",
+      "width": 1080,
+      "height": 1350,
+      "safe": true
+    },
+    {
+      "name": "slide-2.jpg",
+      "width": 1080,
+      "height": 1350,
+      "safe": true
+    },
+    {
+      "name": "slide-3.jpg",
+      "width": 1080,
+      "height": 1350,
+      "safe": true
+    },
+    {
+      "name": "slide-4.jpg",
+      "width": 1080,
+      "height": 1350,
+      "safe": true
+    },
+    {
+      "name": "slide-5.jpg",
+      "width": 1080,
+      "height": 1350,
+      "safe": true
+    },
+    {
+      "name": "slide-6.jpg",
+      "width": 1080,
+      "height": 1350,
+      "safe": true
+    }
+  ],
+  "renderedAt": "2027-01-02T09:09:40.483Z"
+}
